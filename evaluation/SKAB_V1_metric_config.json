@@ -1,0 +1,66 @@
+{
+    "average_precision_definition": "sklearn_average_precision",
+    "complementary_metrics": [
+        "precision",
+        "recall",
+        "specificity",
+        "F1_macro",
+        "accuracy",
+        "balanced_accuracy",
+        "MCC",
+        "average_precision",
+        "ROC_AUC"
+    ],
+    "confusion_matrix": [
+        "TP",
+        "TN",
+        "FP",
+        "FN"
+    ],
+    "default_require_full_coverage": true,
+    "git_commit": "b2c0d46c2971dcbfe71e26087b6d231998bb91c2",
+    "label_assisted_C2_requires_separate_reporting": true,
+    "leaderboard_reference_F1": 0.78,
+    "model_selection_metric_C1": "validation_F1",
+    "official_rates_unit": "percent",
+    "official_rounding_decimals": 2,
+    "official_source_sha256": "9d08a1bc655a044d911c7bb8bf258c59d43949b81532c84f5754ca0bee6ac7e7",
+    "optional_prediction_columns": [
+        "y_score"
+    ],
+    "partial_coverage_direct_comparison": false,
+    "partial_coverage_requires_separate_reporting": true,
+    "per_experiment_reporting": true,
+    "point_adjustment": false,
+    "positive_class": 1,
+    "primary_aggregation": "pooled_confusion_counts",
+    "primary_metric": "F1",
+    "primary_metrics": [
+        "F1",
+        "FAR_pct",
+        "MAR_pct"
+    ],
+    "protocol_id": "SKAB_V1",
+    "required_prediction_columns": [
+        "experiment",
+        "row_id",
+        "y_pred"
+    ],
+    "row_id_convention": "zero_based_original_csv_position",
+    "scenario_B_direct_leaderboard_equivalence": false,
+    "score_direction": "higher_means_more_anomalous",
+    "strict_unsupervised_C2_label_based_selection": false,
+    "temporal_evaluation": {
+        "explicit_changepoint_alignment_required": true,
+        "implementation": "official_core_metrics",
+        "metrics": [
+            "average_time",
+            "nab"
+        ],
+        "prediction_input": "binary_changepoint_series",
+        "window_destination": "righter",
+        "window_width": "60s"
+    },
+    "test_threshold_optimization": false,
+    "undefined_ratio_policy": "NaN"
+}

@@ -1,0 +1,15 @@
+{
+    "metric_status": "frozen",
+    "partition_lock_sha256": "a00238d189aef773654f519a43f43d08462d09af64c00606728683c8e263637e",
+    "products": {
+        "SKAB_V1_benchmark_reference.csv": "94ad7f90b268c87bfe627d6a7f955ed9b342ad1ec48c737ed726124320a78f91",
+        "SKAB_V1_evaluation.py": "e45f6f6ce12ebce2dc33b28bdd643126675feb1d313cf7fc25ec6ca533b2711e",
+        "SKAB_V1_evaluation_notes.md": "67791f9c6fb2b0775f09c8843460b258b7be9a5b8a46533cd85d9783912d1353",
+        "SKAB_V1_metric_config.json": "80a7c0ea00eecc3030c57425211d6a3901314fcc33111fad75d6d89f5fb77bc0",
+        "SKAB_V1_metric_protection_tests.csv": "c6c4eeeed685bc8320a31255a10289cc7f097689717d3491260146b6355f6d9e",
+        "SKAB_V1_metric_tests.csv": "359af052cdb8f635f7fa2999fb011ca092af387e074df2b91be1982eaa2a27ef",
+        "SKAB_V1_official_LICENSE.txt": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "SKAB_V1_official_metrics.py": "9d08a1bc655a044d911c7bb8bf258c59d43949b81532c84f5754ca0bee6ac7e7"
+    },
+    "protocol_id": "SKAB_V1"
+}

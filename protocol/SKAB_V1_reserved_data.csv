@@ -1,0 +1,2 @@
+experiment,n_samples,explicit_anomaly_labels,explicit_changepoint_labels,scenario_A,scenario_B,status
+anomaly-free/anomaly-free.csv,9405,False,False,excluded_from_main_protocol,excluded_from_main_protocol,reserved_for_separate_experiments

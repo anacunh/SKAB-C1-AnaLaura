@@ -1,0 +1,11 @@
+session,task,name,status
+SKAB_01,1,Configuração do ambiente computacional,Concluída
+SKAB_01,2,Aquisição e versionamento do dataset,Concluída
+SKAB_01,3,Investigação do benchmark oficial,Concluída
+SKAB_01,4,Inventário e caracterização dos dados,Concluída
+SKAB_01,5,Auditoria da qualidade dos dados,Concluída
+SKAB_01,6,Análise exploratória compartilhada,Concluída
+SKAB_01,7,Construção do protocolo experimental SKAB_V1,Concluída
+SKAB_01,8,Padronização das métricas de avaliação,Concluída
+SKAB_01,9,Auditoria final e compartilhamento dos produtos,Computacionalmente concluída; envio pendente
+SKAB_01,10,"Documentação, atualização do GitHub e encerramento",Documentação preparada; publicação pendente

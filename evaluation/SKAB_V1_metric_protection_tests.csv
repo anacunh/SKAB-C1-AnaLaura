@@ -1,0 +1,9 @@
+test,invalid_input_rejected,status
+invalid_label,True,OK
+invalid_prediction,True,OK
+unequal_lengths,True,OK
+empty_vectors,True,OK
+missing_prediction,True,OK
+incomplete_coverage,True,OK
+duplicate_row,True,OK
+outside_partition,True,OK

@@ -1,0 +1,15 @@
+{
+    "partition_status": "frozen",
+    "products": {
+        "SKAB_V1_A_split_manifest.csv": "fe9f13448f6415c58239f10100e19260c584bccba0747b72c86fc1d7addc80e2",
+        "SKAB_V1_B_split_manifest.csv": "71ea126948cc8f32b16b253ee0430b6bddb8fb8952f2b1a05285313594062c9a",
+        "SKAB_V1_methodological_notes.md": "ed3d045cab43cf60a6c3d59d8875837dca260302c9d7b59166df516d17a59ae3",
+        "SKAB_V1_original_data_hashes.csv": "534ffc53d6803d3274b1947a0e7c5a2c37908ff752f99cf0f815b0bc06cfe564",
+        "SKAB_V1_protocol_config.json": "82a0fa406d06e0d449801d2e738f9973b368adc4c0cc5b40b139a3818e0d7a96",
+        "SKAB_V1_reserved_data.csv": "cff82ea4d3b9ae312352250e0a33c63797d15661a1eef5fc7a6881a5742be5c7",
+        "SKAB_V1_split_audit.csv": "8a0b5e08040b2b5ec0a026e90ebd7ecda483fd084bcab019fa041b4d94450fd3",
+        "SKAB_V1_split_manifest.csv": "d27768a6c76eae7f0a82de06ad33a7982420e31672d26fe782a3dddbe8efad76",
+        "SKAB_V1_split_summary.csv": "f991b400c7a04da4d327f82b53e641c6967c2f9737c109455895932b79605253"
+    },
+    "protocol_id": "SKAB_V1"
+}

@@ -1,0 +1,6 @@
+scenario,split,experiments,samples,normal,anomaly,anomaly_pct
+A,test,34,23801,11030,12771,53.66
+A,train,34,13600,13304,296,2.18
+B,test,7,7935,5171,2764,34.83
+B,train,20,21805,14176,7629,34.99
+B,validation,7,7661,4987,2674,34.9

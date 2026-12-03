@@ -1,0 +1,7 @@
+test,F1,FAR_pct,MAR_pct,official_equivalence,status
+perfect_detector,1.0,0.0,0.0,True,OK
+null_detector,0.0,0.0,100.0,True,OK
+always_anomaly,0.67,100.0,0.0,True,OK
+mixed_errors,0.57,25.0,50.0,True,OK
+imbalanced_classes,0.7,5.56,20.0,True,OK
+pooled_experiment_aggregation,0.52,48.91,48.97,True,OK

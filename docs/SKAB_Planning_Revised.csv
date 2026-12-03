@@ -1,0 +1,6 @@
+session,id,name,status
+17,SKAB_01,Caracterização dos dados e protocolo compartilhado,Computação concluída; entrega e publicação pendentes
+18,SKAB_02,Pré-processamento e Machine Learning supervisionado,Pendente
+19,SKAB_03,Desenvolvimento dos modelos de Deep Learning,Pendente
+20,SKAB_04,"Otimização, robustez e interpretabilidade",Pendente
+21,SKAB_05,Avaliação final e comparação com o benchmark,Pendente

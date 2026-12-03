@@ -1,0 +1,11 @@
+algorithm,F1,FAR_pct,MAR_pct,source,git_commit,evaluation_scope
+Conv-AE,0.78,13.55,28.02,README.md — Proposed Leaderboard,b2c0d46c2971dcbfe71e26087b6d231998bb91c2,official_test_set
+MSET,0.78,39.73,14.13,README.md — Proposed Leaderboard,b2c0d46c2971dcbfe71e26087b6d231998bb91c2,official_test_set
+T-squared+Q (PCA-based),0.76,26.62,24.92,README.md — Proposed Leaderboard,b2c0d46c2971dcbfe71e26087b6d231998bb91c2,official_test_set
+LSTM-AE,0.74,29.96,25.92,README.md — Proposed Leaderboard,b2c0d46c2971dcbfe71e26087b6d231998bb91c2,official_test_set
+T-squared,0.66,19.21,42.6,README.md — Proposed Leaderboard,b2c0d46c2971dcbfe71e26087b6d231998bb91c2,official_test_set
+LSTM-VAE,0.56,9.13,55.03,README.md — Proposed Leaderboard,b2c0d46c2971dcbfe71e26087b6d231998bb91c2,official_test_set
+Vanilla LSTM,0.54,12.54,59.53,README.md — Proposed Leaderboard,b2c0d46c2971dcbfe71e26087b6d231998bb91c2,official_test_set
+Vanilla AE,0.39,2.59,75.15,README.md — Proposed Leaderboard,b2c0d46c2971dcbfe71e26087b6d231998bb91c2,official_test_set
+MSCRED,0.36,49.94,69.88,README.md — Proposed Leaderboard,b2c0d46c2971dcbfe71e26087b6d231998bb91c2,official_test_set
+Isolation forest,0.29,2.56,82.89,README.md — Proposed Leaderboard,b2c0d46c2971dcbfe71e26087b6d231998bb91c2,official_test_set
