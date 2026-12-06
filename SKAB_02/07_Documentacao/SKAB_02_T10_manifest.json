@@ -1,0 +1,62 @@
+{
+  "01_Auditoria/SKAB_02_final_record_audit.csv": {
+    "sha256": "4c2a6704bc8e80d67aa6bee99bef5350a7d9f4eae774c3afe004f493013317f2",
+    "size_bytes": 878
+  },
+  "01_Auditoria/SKAB_02_final_product_audit.csv": {
+    "sha256": "8d7b7110d88aaebf5fa70594397c97cae07cc68b75aeaf2df46ed05f97e828f1",
+    "size_bytes": 545389
+  },
+  "01_Auditoria/SKAB_02_final_consolidated_results.csv": {
+    "sha256": "47008add198c27cc8bec0fefc01e5aa2de9dcecbc96d9e4916a70a6536c671b1",
+    "size_bytes": 185931
+  },
+  "01_Auditoria/SKAB_02_final_validation_ranking.csv": {
+    "sha256": "3513bfab9810192771336303b4715718cf7f4c4daa286923cb5977b4040803fb",
+    "size_bytes": 188135
+  },
+  "01_Auditoria/SKAB_02_final_stage_comparison.csv": {
+    "sha256": "40dac6096d5114d7430caaaf5fd957afafa6911716034b7c3f78e2ded1f0b608",
+    "size_bytes": 2216
+  },
+  "01_Auditoria/SKAB_02_final_algorithm_comparison.csv": {
+    "sha256": "766155acc39fc62f15263b65baff788a4360e23defccca137f80435c2bb3d3ab",
+    "size_bytes": 3196
+  },
+  "01_Auditoria/SKAB_02_final_candidate_handoff.csv": {
+    "sha256": "10b42dff74807a0e077ab30ca6d36a847f192fe6a587effa722558ab1b161609",
+    "size_bytes": 6993
+  },
+  "01_Auditoria/SKAB_02_final_pareto.csv": {
+    "sha256": "afad80131eca4a2767d4696cbe00c6f32d05ae9f7bad7aaf015026b7049b5d3d",
+    "size_bytes": 28709
+  },
+  "01_Auditoria/SKAB_02_final_excluded.csv": {
+    "sha256": "7970c672d1ef6102fd3ddf5bfc8b5fabc74634382c0493bad8d283a927044817",
+    "size_bytes": 1567
+  },
+  "07_Documentacao/SKAB_02_methodological_limitations.csv": {
+    "sha256": "6863b45ec4e3fd5248ee4755e118d64486a9cdf6005de514c30a6d436bb79e54",
+    "size_bytes": 1337
+  },
+  "07_Documentacao/SKAB_02_final_environment.json": {
+    "sha256": "7487d6a62ac1335548bf7ad351dc89179fb2d792beda0b392fd6e97e42bb077d",
+    "size_bytes": 271
+  },
+  "07_Documentacao/SKAB_02_to_SKAB_03.json": {
+    "sha256": "d2c31b06324d98ba87c2649342c30002468572b83f4ccf936921a7ac40e72332",
+    "size_bytes": 1339
+  },
+  "07_Documentacao/SKAB_02_final_report.md": {
+    "sha256": "478aecac210a8061b34a88f955a168bc7ea9025f4e0d7c132e69a01b407cc4d4",
+    "size_bytes": 3338
+  },
+  "01_Auditoria/SKAB_02_final_checks.csv": {
+    "sha256": "f84121ddb98593402709cb1b5859597af5a493d614552c0f80a6851dc0b2d4c3",
+    "size_bytes": 681
+  },
+  "07_Documentacao/SKAB_02_T10_task_register.csv": {
+    "sha256": "c1c444ffcbba141d2ac7414db69628551ca43e5108ef4e9bf5f1afe5c3457894",
+    "size_bytes": 690
+  }
+}

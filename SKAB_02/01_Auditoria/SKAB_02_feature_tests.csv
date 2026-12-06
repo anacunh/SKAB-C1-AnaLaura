@@ -1,0 +1,11 @@
+test,status
+known_causal_mean,passed
+real_time_rate,passed
+gap_boundary_reset,passed
+past_only_reference,passed
+causal_prefix_invariance,passed
+label_independence,passed
+experiment_independence,passed
+split_independence,passed
+full_sample_coverage,passed
+finite_feature_values,passed

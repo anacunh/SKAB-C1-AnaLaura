@@ -1,0 +1,8 @@
+model_id,model_name,configuration,fit_seconds,converged,convergence_warnings,iterations,model_path,sha256
+REF01,Dummy Majority,GAP02_FE01_PP01,0.0020191090000025724,True,[],,Modelos_Referencia/Modelos/REF01.joblib,1d48952511c9fc2b5e42217ffff76c40891afbaaa728877f3fe8fc5fb2f5224d
+REF02,Dummy Anomaly,GAP02_FE01_PP01,0.0010110650000569876,True,[],,Modelos_Referencia/Modelos/REF02.joblib,cdb1c990b99368b30710bbea1e7c99c9783a1ac5ecd1871737832e8350909320
+REF03,Dummy Stratified,GAP02_FE01_PP01,0.0011371219998181914,True,[],,Modelos_Referencia/Modelos/REF03.joblib,4c9ee64151b2381c7a505527b89d95aa61464d25d60f7adf7fd37963392ece41
+REF04,LR Standard,GAP02_FE01_PP02,0.10680962399987948,True,[],34.0,Modelos_Referencia/Modelos/REF04.joblib,de27ac9739ea4fc5ec321709dd119daa5505b4da2ea75b372acb6f7ebf1307ce
+REF05,LR Standard Balanced,GAP02_FE01_PP02,0.21728617799999483,True,[],37.0,Modelos_Referencia/Modelos/REF05.joblib,60ef8af370e66348904b3040f336e8590a78392e6f4fe7efd639039d577ab53f
+REF06,LR Robust,GAP02_FE01_PP03,0.07895511000015176,True,[],39.0,Modelos_Referencia/Modelos/REF06.joblib,372a8356ed07648ac16c8863721767fd2dbd2a5382cdf35bac3c6fb9fea799f1
+REF07,LR Robust Balanced,GAP02_FE01_PP03,0.09829778800008171,True,[],41.0,Modelos_Referencia/Modelos/REF07.joblib,234f82b2f62083d0da738a572ca8e0c157eac7466555721f3c14ec746e8a15c7

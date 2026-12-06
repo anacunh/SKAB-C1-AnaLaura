@@ -1,0 +1,120 @@
+{
+    "session": "SKAB_02",
+    "protocol": "SKAB_V1",
+    "scenario": "B",
+    "feature_set": "FE01",
+    "policy": "GAP02",
+    "predictors": 8,
+    "seed": 42,
+    "fit_partition": "train",
+    "evaluation_partitions": [
+        "train",
+        "validation"
+    ],
+    "threshold": 0.5,
+    "threshold_rule": "score > 0.5",
+    "threshold_optimized": false,
+    "test_loaded": false,
+    "scenario_A_loaded": false,
+    "anomaly_free_loaded": false,
+    "hyperparameter_optimization": false,
+    "models": [
+        {
+            "model_id": "REF01",
+            "model_name": "Dummy Majority",
+            "algorithm": "Dummy",
+            "configuration": "GAP02_FE01_PP01",
+            "parameters": {
+                "strategy": "most_frequent",
+                "random_state": 42
+            }
+        },
+        {
+            "model_id": "REF02",
+            "model_name": "Dummy Anomaly",
+            "algorithm": "Dummy",
+            "configuration": "GAP02_FE01_PP01",
+            "parameters": {
+                "strategy": "constant",
+                "constant": 1,
+                "random_state": 42
+            }
+        },
+        {
+            "model_id": "REF03",
+            "model_name": "Dummy Stratified",
+            "algorithm": "Dummy",
+            "configuration": "GAP02_FE01_PP01",
+            "parameters": {
+                "strategy": "stratified",
+                "random_state": 42
+            }
+        },
+        {
+            "model_id": "REF04",
+            "model_name": "LR Standard",
+            "algorithm": "LR",
+            "configuration": "GAP02_FE01_PP02",
+            "parameters": {
+                "C": 1.0,
+                "solver": "lbfgs",
+                "max_iter": 3000,
+                "class_weight": null,
+                "random_state": 42
+            }
+        },
+        {
+            "model_id": "REF05",
+            "model_name": "LR Standard Balanced",
+            "algorithm": "LR",
+            "configuration": "GAP02_FE01_PP02",
+            "parameters": {
+                "C": 1.0,
+                "solver": "lbfgs",
+                "max_iter": 3000,
+                "class_weight": "balanced",
+                "random_state": 42
+            }
+        },
+        {
+            "model_id": "REF06",
+            "model_name": "LR Robust",
+            "algorithm": "LR",
+            "configuration": "GAP02_FE01_PP03",
+            "parameters": {
+                "C": 1.0,
+                "solver": "lbfgs",
+                "max_iter": 3000,
+                "class_weight": null,
+                "random_state": 42
+            }
+        },
+        {
+            "model_id": "REF07",
+            "model_name": "LR Robust Balanced",
+            "algorithm": "LR",
+            "configuration": "GAP02_FE01_PP03",
+            "parameters": {
+                "C": 1.0,
+                "solver": "lbfgs",
+                "max_iter": 3000,
+                "class_weight": "balanced",
+                "random_state": 42
+            }
+        }
+    ],
+    "final_model_selected": false,
+    "evaluation": {
+        "aggregation": [
+            "pooled_observations",
+            "per_experiment"
+        ],
+        "F1_positive_class": 1,
+        "FAR_unit": "percent",
+        "MAR_unit": "percent",
+        "PR_AUC_definition": "average_precision",
+        "official_leaderboard_direct_comparison": false,
+        "temporal_metrics_computed": false,
+        "evaluation_status": "preliminary_pointwise_reference"
+    }
+}

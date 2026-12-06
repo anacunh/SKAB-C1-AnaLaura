@@ -1,0 +1,10 @@
+test,status
+standard_train_mean,passed
+standard_centering,passed
+standard_validation_no_refit,passed
+robust_train_median,passed
+robust_train_iqr,passed
+robust_validation_no_refit,passed
+identity_transformation,passed
+standard_constant_feature,passed
+robust_constant_feature,passed

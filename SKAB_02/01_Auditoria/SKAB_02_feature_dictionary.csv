@@ -1,0 +1,553 @@
+feature,sensor,group,window_samples,statistic
+accelerometer1rms__raw,Accelerometer1RMS,instantaneous,1,raw
+accelerometer1rms__diff1,Accelerometer1RMS,dynamic,2,diff1
+accelerometer1rms__rate1,Accelerometer1RMS,dynamic,2,rate1
+accelerometer1rms__w5__mean,Accelerometer1RMS,temporal,5,mean
+accelerometer1rms__w5__std,Accelerometer1RMS,temporal,5,std
+accelerometer1rms__w5__min,Accelerometer1RMS,temporal,5,min
+accelerometer1rms__w5__max,Accelerometer1RMS,temporal,5,max
+accelerometer1rms__w5__median,Accelerometer1RMS,temporal,5,median
+accelerometer1rms__w5__p10,Accelerometer1RMS,temporal,5,p10
+accelerometer1rms__w5__p90,Accelerometer1RMS,temporal,5,p90
+accelerometer1rms__w5__range,Accelerometer1RMS,temporal,5,range
+accelerometer1rms__w5__trend_rate,Accelerometer1RMS,temporal,5,trend_rate
+accelerometer1rms__w5__previous_mean_deviation,Accelerometer1RMS,relative,5,previous_mean_deviation
+accelerometer1rms__w5__previous_zscore,Accelerometer1RMS,relative,5,previous_zscore
+accelerometer1rms__w10__mean,Accelerometer1RMS,temporal,10,mean
+accelerometer1rms__w10__std,Accelerometer1RMS,temporal,10,std
+accelerometer1rms__w10__min,Accelerometer1RMS,temporal,10,min
+accelerometer1rms__w10__max,Accelerometer1RMS,temporal,10,max
+accelerometer1rms__w10__median,Accelerometer1RMS,temporal,10,median
+accelerometer1rms__w10__p10,Accelerometer1RMS,temporal,10,p10
+accelerometer1rms__w10__p90,Accelerometer1RMS,temporal,10,p90
+accelerometer1rms__w10__range,Accelerometer1RMS,temporal,10,range
+accelerometer1rms__w10__trend_rate,Accelerometer1RMS,temporal,10,trend_rate
+accelerometer1rms__w10__previous_mean_deviation,Accelerometer1RMS,relative,10,previous_mean_deviation
+accelerometer1rms__w10__previous_zscore,Accelerometer1RMS,relative,10,previous_zscore
+accelerometer1rms__w20__mean,Accelerometer1RMS,temporal,20,mean
+accelerometer1rms__w20__std,Accelerometer1RMS,temporal,20,std
+accelerometer1rms__w20__min,Accelerometer1RMS,temporal,20,min
+accelerometer1rms__w20__max,Accelerometer1RMS,temporal,20,max
+accelerometer1rms__w20__median,Accelerometer1RMS,temporal,20,median
+accelerometer1rms__w20__p10,Accelerometer1RMS,temporal,20,p10
+accelerometer1rms__w20__p90,Accelerometer1RMS,temporal,20,p90
+accelerometer1rms__w20__range,Accelerometer1RMS,temporal,20,range
+accelerometer1rms__w20__trend_rate,Accelerometer1RMS,temporal,20,trend_rate
+accelerometer1rms__w20__previous_mean_deviation,Accelerometer1RMS,relative,20,previous_mean_deviation
+accelerometer1rms__w20__previous_zscore,Accelerometer1RMS,relative,20,previous_zscore
+accelerometer1rms__w30__mean,Accelerometer1RMS,temporal,30,mean
+accelerometer1rms__w30__std,Accelerometer1RMS,temporal,30,std
+accelerometer1rms__w30__min,Accelerometer1RMS,temporal,30,min
+accelerometer1rms__w30__max,Accelerometer1RMS,temporal,30,max
+accelerometer1rms__w30__median,Accelerometer1RMS,temporal,30,median
+accelerometer1rms__w30__p10,Accelerometer1RMS,temporal,30,p10
+accelerometer1rms__w30__p90,Accelerometer1RMS,temporal,30,p90
+accelerometer1rms__w30__range,Accelerometer1RMS,temporal,30,range
+accelerometer1rms__w30__trend_rate,Accelerometer1RMS,temporal,30,trend_rate
+accelerometer1rms__w30__previous_mean_deviation,Accelerometer1RMS,relative,30,previous_mean_deviation
+accelerometer1rms__w30__previous_zscore,Accelerometer1RMS,relative,30,previous_zscore
+accelerometer1rms__w60__mean,Accelerometer1RMS,temporal,60,mean
+accelerometer1rms__w60__std,Accelerometer1RMS,temporal,60,std
+accelerometer1rms__w60__min,Accelerometer1RMS,temporal,60,min
+accelerometer1rms__w60__max,Accelerometer1RMS,temporal,60,max
+accelerometer1rms__w60__median,Accelerometer1RMS,temporal,60,median
+accelerometer1rms__w60__p10,Accelerometer1RMS,temporal,60,p10
+accelerometer1rms__w60__p90,Accelerometer1RMS,temporal,60,p90
+accelerometer1rms__w60__range,Accelerometer1RMS,temporal,60,range
+accelerometer1rms__w60__trend_rate,Accelerometer1RMS,temporal,60,trend_rate
+accelerometer1rms__w60__previous_mean_deviation,Accelerometer1RMS,relative,60,previous_mean_deviation
+accelerometer1rms__w60__previous_zscore,Accelerometer1RMS,relative,60,previous_zscore
+accelerometer1rms__w100__mean,Accelerometer1RMS,temporal,100,mean
+accelerometer1rms__w100__std,Accelerometer1RMS,temporal,100,std
+accelerometer1rms__w100__min,Accelerometer1RMS,temporal,100,min
+accelerometer1rms__w100__max,Accelerometer1RMS,temporal,100,max
+accelerometer1rms__w100__median,Accelerometer1RMS,temporal,100,median
+accelerometer1rms__w100__p10,Accelerometer1RMS,temporal,100,p10
+accelerometer1rms__w100__p90,Accelerometer1RMS,temporal,100,p90
+accelerometer1rms__w100__range,Accelerometer1RMS,temporal,100,range
+accelerometer1rms__w100__trend_rate,Accelerometer1RMS,temporal,100,trend_rate
+accelerometer1rms__w100__previous_mean_deviation,Accelerometer1RMS,relative,100,previous_mean_deviation
+accelerometer1rms__w100__previous_zscore,Accelerometer1RMS,relative,100,previous_zscore
+accelerometer2rms__raw,Accelerometer2RMS,instantaneous,1,raw
+accelerometer2rms__diff1,Accelerometer2RMS,dynamic,2,diff1
+accelerometer2rms__rate1,Accelerometer2RMS,dynamic,2,rate1
+accelerometer2rms__w5__mean,Accelerometer2RMS,temporal,5,mean
+accelerometer2rms__w5__std,Accelerometer2RMS,temporal,5,std
+accelerometer2rms__w5__min,Accelerometer2RMS,temporal,5,min
+accelerometer2rms__w5__max,Accelerometer2RMS,temporal,5,max
+accelerometer2rms__w5__median,Accelerometer2RMS,temporal,5,median
+accelerometer2rms__w5__p10,Accelerometer2RMS,temporal,5,p10
+accelerometer2rms__w5__p90,Accelerometer2RMS,temporal,5,p90
+accelerometer2rms__w5__range,Accelerometer2RMS,temporal,5,range
+accelerometer2rms__w5__trend_rate,Accelerometer2RMS,temporal,5,trend_rate
+accelerometer2rms__w5__previous_mean_deviation,Accelerometer2RMS,relative,5,previous_mean_deviation
+accelerometer2rms__w5__previous_zscore,Accelerometer2RMS,relative,5,previous_zscore
+accelerometer2rms__w10__mean,Accelerometer2RMS,temporal,10,mean
+accelerometer2rms__w10__std,Accelerometer2RMS,temporal,10,std
+accelerometer2rms__w10__min,Accelerometer2RMS,temporal,10,min
+accelerometer2rms__w10__max,Accelerometer2RMS,temporal,10,max
+accelerometer2rms__w10__median,Accelerometer2RMS,temporal,10,median
+accelerometer2rms__w10__p10,Accelerometer2RMS,temporal,10,p10
+accelerometer2rms__w10__p90,Accelerometer2RMS,temporal,10,p90
+accelerometer2rms__w10__range,Accelerometer2RMS,temporal,10,range
+accelerometer2rms__w10__trend_rate,Accelerometer2RMS,temporal,10,trend_rate
+accelerometer2rms__w10__previous_mean_deviation,Accelerometer2RMS,relative,10,previous_mean_deviation
+accelerometer2rms__w10__previous_zscore,Accelerometer2RMS,relative,10,previous_zscore
+accelerometer2rms__w20__mean,Accelerometer2RMS,temporal,20,mean
+accelerometer2rms__w20__std,Accelerometer2RMS,temporal,20,std
+accelerometer2rms__w20__min,Accelerometer2RMS,temporal,20,min
+accelerometer2rms__w20__max,Accelerometer2RMS,temporal,20,max
+accelerometer2rms__w20__median,Accelerometer2RMS,temporal,20,median
+accelerometer2rms__w20__p10,Accelerometer2RMS,temporal,20,p10
+accelerometer2rms__w20__p90,Accelerometer2RMS,temporal,20,p90
+accelerometer2rms__w20__range,Accelerometer2RMS,temporal,20,range
+accelerometer2rms__w20__trend_rate,Accelerometer2RMS,temporal,20,trend_rate
+accelerometer2rms__w20__previous_mean_deviation,Accelerometer2RMS,relative,20,previous_mean_deviation
+accelerometer2rms__w20__previous_zscore,Accelerometer2RMS,relative,20,previous_zscore
+accelerometer2rms__w30__mean,Accelerometer2RMS,temporal,30,mean
+accelerometer2rms__w30__std,Accelerometer2RMS,temporal,30,std
+accelerometer2rms__w30__min,Accelerometer2RMS,temporal,30,min
+accelerometer2rms__w30__max,Accelerometer2RMS,temporal,30,max
+accelerometer2rms__w30__median,Accelerometer2RMS,temporal,30,median
+accelerometer2rms__w30__p10,Accelerometer2RMS,temporal,30,p10
+accelerometer2rms__w30__p90,Accelerometer2RMS,temporal,30,p90
+accelerometer2rms__w30__range,Accelerometer2RMS,temporal,30,range
+accelerometer2rms__w30__trend_rate,Accelerometer2RMS,temporal,30,trend_rate
+accelerometer2rms__w30__previous_mean_deviation,Accelerometer2RMS,relative,30,previous_mean_deviation
+accelerometer2rms__w30__previous_zscore,Accelerometer2RMS,relative,30,previous_zscore
+accelerometer2rms__w60__mean,Accelerometer2RMS,temporal,60,mean
+accelerometer2rms__w60__std,Accelerometer2RMS,temporal,60,std
+accelerometer2rms__w60__min,Accelerometer2RMS,temporal,60,min
+accelerometer2rms__w60__max,Accelerometer2RMS,temporal,60,max
+accelerometer2rms__w60__median,Accelerometer2RMS,temporal,60,median
+accelerometer2rms__w60__p10,Accelerometer2RMS,temporal,60,p10
+accelerometer2rms__w60__p90,Accelerometer2RMS,temporal,60,p90
+accelerometer2rms__w60__range,Accelerometer2RMS,temporal,60,range
+accelerometer2rms__w60__trend_rate,Accelerometer2RMS,temporal,60,trend_rate
+accelerometer2rms__w60__previous_mean_deviation,Accelerometer2RMS,relative,60,previous_mean_deviation
+accelerometer2rms__w60__previous_zscore,Accelerometer2RMS,relative,60,previous_zscore
+accelerometer2rms__w100__mean,Accelerometer2RMS,temporal,100,mean
+accelerometer2rms__w100__std,Accelerometer2RMS,temporal,100,std
+accelerometer2rms__w100__min,Accelerometer2RMS,temporal,100,min
+accelerometer2rms__w100__max,Accelerometer2RMS,temporal,100,max
+accelerometer2rms__w100__median,Accelerometer2RMS,temporal,100,median
+accelerometer2rms__w100__p10,Accelerometer2RMS,temporal,100,p10
+accelerometer2rms__w100__p90,Accelerometer2RMS,temporal,100,p90
+accelerometer2rms__w100__range,Accelerometer2RMS,temporal,100,range
+accelerometer2rms__w100__trend_rate,Accelerometer2RMS,temporal,100,trend_rate
+accelerometer2rms__w100__previous_mean_deviation,Accelerometer2RMS,relative,100,previous_mean_deviation
+accelerometer2rms__w100__previous_zscore,Accelerometer2RMS,relative,100,previous_zscore
+current__raw,Current,instantaneous,1,raw
+current__diff1,Current,dynamic,2,diff1
+current__rate1,Current,dynamic,2,rate1
+current__w5__mean,Current,temporal,5,mean
+current__w5__std,Current,temporal,5,std
+current__w5__min,Current,temporal,5,min
+current__w5__max,Current,temporal,5,max
+current__w5__median,Current,temporal,5,median
+current__w5__p10,Current,temporal,5,p10
+current__w5__p90,Current,temporal,5,p90
+current__w5__range,Current,temporal,5,range
+current__w5__trend_rate,Current,temporal,5,trend_rate
+current__w5__previous_mean_deviation,Current,relative,5,previous_mean_deviation
+current__w5__previous_zscore,Current,relative,5,previous_zscore
+current__w10__mean,Current,temporal,10,mean
+current__w10__std,Current,temporal,10,std
+current__w10__min,Current,temporal,10,min
+current__w10__max,Current,temporal,10,max
+current__w10__median,Current,temporal,10,median
+current__w10__p10,Current,temporal,10,p10
+current__w10__p90,Current,temporal,10,p90
+current__w10__range,Current,temporal,10,range
+current__w10__trend_rate,Current,temporal,10,trend_rate
+current__w10__previous_mean_deviation,Current,relative,10,previous_mean_deviation
+current__w10__previous_zscore,Current,relative,10,previous_zscore
+current__w20__mean,Current,temporal,20,mean
+current__w20__std,Current,temporal,20,std
+current__w20__min,Current,temporal,20,min
+current__w20__max,Current,temporal,20,max
+current__w20__median,Current,temporal,20,median
+current__w20__p10,Current,temporal,20,p10
+current__w20__p90,Current,temporal,20,p90
+current__w20__range,Current,temporal,20,range
+current__w20__trend_rate,Current,temporal,20,trend_rate
+current__w20__previous_mean_deviation,Current,relative,20,previous_mean_deviation
+current__w20__previous_zscore,Current,relative,20,previous_zscore
+current__w30__mean,Current,temporal,30,mean
+current__w30__std,Current,temporal,30,std
+current__w30__min,Current,temporal,30,min
+current__w30__max,Current,temporal,30,max
+current__w30__median,Current,temporal,30,median
+current__w30__p10,Current,temporal,30,p10
+current__w30__p90,Current,temporal,30,p90
+current__w30__range,Current,temporal,30,range
+current__w30__trend_rate,Current,temporal,30,trend_rate
+current__w30__previous_mean_deviation,Current,relative,30,previous_mean_deviation
+current__w30__previous_zscore,Current,relative,30,previous_zscore
+current__w60__mean,Current,temporal,60,mean
+current__w60__std,Current,temporal,60,std
+current__w60__min,Current,temporal,60,min
+current__w60__max,Current,temporal,60,max
+current__w60__median,Current,temporal,60,median
+current__w60__p10,Current,temporal,60,p10
+current__w60__p90,Current,temporal,60,p90
+current__w60__range,Current,temporal,60,range
+current__w60__trend_rate,Current,temporal,60,trend_rate
+current__w60__previous_mean_deviation,Current,relative,60,previous_mean_deviation
+current__w60__previous_zscore,Current,relative,60,previous_zscore
+current__w100__mean,Current,temporal,100,mean
+current__w100__std,Current,temporal,100,std
+current__w100__min,Current,temporal,100,min
+current__w100__max,Current,temporal,100,max
+current__w100__median,Current,temporal,100,median
+current__w100__p10,Current,temporal,100,p10
+current__w100__p90,Current,temporal,100,p90
+current__w100__range,Current,temporal,100,range
+current__w100__trend_rate,Current,temporal,100,trend_rate
+current__w100__previous_mean_deviation,Current,relative,100,previous_mean_deviation
+current__w100__previous_zscore,Current,relative,100,previous_zscore
+pressure__raw,Pressure,instantaneous,1,raw
+pressure__diff1,Pressure,dynamic,2,diff1
+pressure__rate1,Pressure,dynamic,2,rate1
+pressure__w5__mean,Pressure,temporal,5,mean
+pressure__w5__std,Pressure,temporal,5,std
+pressure__w5__min,Pressure,temporal,5,min
+pressure__w5__max,Pressure,temporal,5,max
+pressure__w5__median,Pressure,temporal,5,median
+pressure__w5__p10,Pressure,temporal,5,p10
+pressure__w5__p90,Pressure,temporal,5,p90
+pressure__w5__range,Pressure,temporal,5,range
+pressure__w5__trend_rate,Pressure,temporal,5,trend_rate
+pressure__w5__previous_mean_deviation,Pressure,relative,5,previous_mean_deviation
+pressure__w5__previous_zscore,Pressure,relative,5,previous_zscore
+pressure__w10__mean,Pressure,temporal,10,mean
+pressure__w10__std,Pressure,temporal,10,std
+pressure__w10__min,Pressure,temporal,10,min
+pressure__w10__max,Pressure,temporal,10,max
+pressure__w10__median,Pressure,temporal,10,median
+pressure__w10__p10,Pressure,temporal,10,p10
+pressure__w10__p90,Pressure,temporal,10,p90
+pressure__w10__range,Pressure,temporal,10,range
+pressure__w10__trend_rate,Pressure,temporal,10,trend_rate
+pressure__w10__previous_mean_deviation,Pressure,relative,10,previous_mean_deviation
+pressure__w10__previous_zscore,Pressure,relative,10,previous_zscore
+pressure__w20__mean,Pressure,temporal,20,mean
+pressure__w20__std,Pressure,temporal,20,std
+pressure__w20__min,Pressure,temporal,20,min
+pressure__w20__max,Pressure,temporal,20,max
+pressure__w20__median,Pressure,temporal,20,median
+pressure__w20__p10,Pressure,temporal,20,p10
+pressure__w20__p90,Pressure,temporal,20,p90
+pressure__w20__range,Pressure,temporal,20,range
+pressure__w20__trend_rate,Pressure,temporal,20,trend_rate
+pressure__w20__previous_mean_deviation,Pressure,relative,20,previous_mean_deviation
+pressure__w20__previous_zscore,Pressure,relative,20,previous_zscore
+pressure__w30__mean,Pressure,temporal,30,mean
+pressure__w30__std,Pressure,temporal,30,std
+pressure__w30__min,Pressure,temporal,30,min
+pressure__w30__max,Pressure,temporal,30,max
+pressure__w30__median,Pressure,temporal,30,median
+pressure__w30__p10,Pressure,temporal,30,p10
+pressure__w30__p90,Pressure,temporal,30,p90
+pressure__w30__range,Pressure,temporal,30,range
+pressure__w30__trend_rate,Pressure,temporal,30,trend_rate
+pressure__w30__previous_mean_deviation,Pressure,relative,30,previous_mean_deviation
+pressure__w30__previous_zscore,Pressure,relative,30,previous_zscore
+pressure__w60__mean,Pressure,temporal,60,mean
+pressure__w60__std,Pressure,temporal,60,std
+pressure__w60__min,Pressure,temporal,60,min
+pressure__w60__max,Pressure,temporal,60,max
+pressure__w60__median,Pressure,temporal,60,median
+pressure__w60__p10,Pressure,temporal,60,p10
+pressure__w60__p90,Pressure,temporal,60,p90
+pressure__w60__range,Pressure,temporal,60,range
+pressure__w60__trend_rate,Pressure,temporal,60,trend_rate
+pressure__w60__previous_mean_deviation,Pressure,relative,60,previous_mean_deviation
+pressure__w60__previous_zscore,Pressure,relative,60,previous_zscore
+pressure__w100__mean,Pressure,temporal,100,mean
+pressure__w100__std,Pressure,temporal,100,std
+pressure__w100__min,Pressure,temporal,100,min
+pressure__w100__max,Pressure,temporal,100,max
+pressure__w100__median,Pressure,temporal,100,median
+pressure__w100__p10,Pressure,temporal,100,p10
+pressure__w100__p90,Pressure,temporal,100,p90
+pressure__w100__range,Pressure,temporal,100,range
+pressure__w100__trend_rate,Pressure,temporal,100,trend_rate
+pressure__w100__previous_mean_deviation,Pressure,relative,100,previous_mean_deviation
+pressure__w100__previous_zscore,Pressure,relative,100,previous_zscore
+temperature__raw,Temperature,instantaneous,1,raw
+temperature__diff1,Temperature,dynamic,2,diff1
+temperature__rate1,Temperature,dynamic,2,rate1
+temperature__w5__mean,Temperature,temporal,5,mean
+temperature__w5__std,Temperature,temporal,5,std
+temperature__w5__min,Temperature,temporal,5,min
+temperature__w5__max,Temperature,temporal,5,max
+temperature__w5__median,Temperature,temporal,5,median
+temperature__w5__p10,Temperature,temporal,5,p10
+temperature__w5__p90,Temperature,temporal,5,p90
+temperature__w5__range,Temperature,temporal,5,range
+temperature__w5__trend_rate,Temperature,temporal,5,trend_rate
+temperature__w5__previous_mean_deviation,Temperature,relative,5,previous_mean_deviation
+temperature__w5__previous_zscore,Temperature,relative,5,previous_zscore
+temperature__w10__mean,Temperature,temporal,10,mean
+temperature__w10__std,Temperature,temporal,10,std
+temperature__w10__min,Temperature,temporal,10,min
+temperature__w10__max,Temperature,temporal,10,max
+temperature__w10__median,Temperature,temporal,10,median
+temperature__w10__p10,Temperature,temporal,10,p10
+temperature__w10__p90,Temperature,temporal,10,p90
+temperature__w10__range,Temperature,temporal,10,range
+temperature__w10__trend_rate,Temperature,temporal,10,trend_rate
+temperature__w10__previous_mean_deviation,Temperature,relative,10,previous_mean_deviation
+temperature__w10__previous_zscore,Temperature,relative,10,previous_zscore
+temperature__w20__mean,Temperature,temporal,20,mean
+temperature__w20__std,Temperature,temporal,20,std
+temperature__w20__min,Temperature,temporal,20,min
+temperature__w20__max,Temperature,temporal,20,max
+temperature__w20__median,Temperature,temporal,20,median
+temperature__w20__p10,Temperature,temporal,20,p10
+temperature__w20__p90,Temperature,temporal,20,p90
+temperature__w20__range,Temperature,temporal,20,range
+temperature__w20__trend_rate,Temperature,temporal,20,trend_rate
+temperature__w20__previous_mean_deviation,Temperature,relative,20,previous_mean_deviation
+temperature__w20__previous_zscore,Temperature,relative,20,previous_zscore
+temperature__w30__mean,Temperature,temporal,30,mean
+temperature__w30__std,Temperature,temporal,30,std
+temperature__w30__min,Temperature,temporal,30,min
+temperature__w30__max,Temperature,temporal,30,max
+temperature__w30__median,Temperature,temporal,30,median
+temperature__w30__p10,Temperature,temporal,30,p10
+temperature__w30__p90,Temperature,temporal,30,p90
+temperature__w30__range,Temperature,temporal,30,range
+temperature__w30__trend_rate,Temperature,temporal,30,trend_rate
+temperature__w30__previous_mean_deviation,Temperature,relative,30,previous_mean_deviation
+temperature__w30__previous_zscore,Temperature,relative,30,previous_zscore
+temperature__w60__mean,Temperature,temporal,60,mean
+temperature__w60__std,Temperature,temporal,60,std
+temperature__w60__min,Temperature,temporal,60,min
+temperature__w60__max,Temperature,temporal,60,max
+temperature__w60__median,Temperature,temporal,60,median
+temperature__w60__p10,Temperature,temporal,60,p10
+temperature__w60__p90,Temperature,temporal,60,p90
+temperature__w60__range,Temperature,temporal,60,range
+temperature__w60__trend_rate,Temperature,temporal,60,trend_rate
+temperature__w60__previous_mean_deviation,Temperature,relative,60,previous_mean_deviation
+temperature__w60__previous_zscore,Temperature,relative,60,previous_zscore
+temperature__w100__mean,Temperature,temporal,100,mean
+temperature__w100__std,Temperature,temporal,100,std
+temperature__w100__min,Temperature,temporal,100,min
+temperature__w100__max,Temperature,temporal,100,max
+temperature__w100__median,Temperature,temporal,100,median
+temperature__w100__p10,Temperature,temporal,100,p10
+temperature__w100__p90,Temperature,temporal,100,p90
+temperature__w100__range,Temperature,temporal,100,range
+temperature__w100__trend_rate,Temperature,temporal,100,trend_rate
+temperature__w100__previous_mean_deviation,Temperature,relative,100,previous_mean_deviation
+temperature__w100__previous_zscore,Temperature,relative,100,previous_zscore
+thermocouple__raw,Thermocouple,instantaneous,1,raw
+thermocouple__diff1,Thermocouple,dynamic,2,diff1
+thermocouple__rate1,Thermocouple,dynamic,2,rate1
+thermocouple__w5__mean,Thermocouple,temporal,5,mean
+thermocouple__w5__std,Thermocouple,temporal,5,std
+thermocouple__w5__min,Thermocouple,temporal,5,min
+thermocouple__w5__max,Thermocouple,temporal,5,max
+thermocouple__w5__median,Thermocouple,temporal,5,median
+thermocouple__w5__p10,Thermocouple,temporal,5,p10
+thermocouple__w5__p90,Thermocouple,temporal,5,p90
+thermocouple__w5__range,Thermocouple,temporal,5,range
+thermocouple__w5__trend_rate,Thermocouple,temporal,5,trend_rate
+thermocouple__w5__previous_mean_deviation,Thermocouple,relative,5,previous_mean_deviation
+thermocouple__w5__previous_zscore,Thermocouple,relative,5,previous_zscore
+thermocouple__w10__mean,Thermocouple,temporal,10,mean
+thermocouple__w10__std,Thermocouple,temporal,10,std
+thermocouple__w10__min,Thermocouple,temporal,10,min
+thermocouple__w10__max,Thermocouple,temporal,10,max
+thermocouple__w10__median,Thermocouple,temporal,10,median
+thermocouple__w10__p10,Thermocouple,temporal,10,p10
+thermocouple__w10__p90,Thermocouple,temporal,10,p90
+thermocouple__w10__range,Thermocouple,temporal,10,range
+thermocouple__w10__trend_rate,Thermocouple,temporal,10,trend_rate
+thermocouple__w10__previous_mean_deviation,Thermocouple,relative,10,previous_mean_deviation
+thermocouple__w10__previous_zscore,Thermocouple,relative,10,previous_zscore
+thermocouple__w20__mean,Thermocouple,temporal,20,mean
+thermocouple__w20__std,Thermocouple,temporal,20,std
+thermocouple__w20__min,Thermocouple,temporal,20,min
+thermocouple__w20__max,Thermocouple,temporal,20,max
+thermocouple__w20__median,Thermocouple,temporal,20,median
+thermocouple__w20__p10,Thermocouple,temporal,20,p10
+thermocouple__w20__p90,Thermocouple,temporal,20,p90
+thermocouple__w20__range,Thermocouple,temporal,20,range
+thermocouple__w20__trend_rate,Thermocouple,temporal,20,trend_rate
+thermocouple__w20__previous_mean_deviation,Thermocouple,relative,20,previous_mean_deviation
+thermocouple__w20__previous_zscore,Thermocouple,relative,20,previous_zscore
+thermocouple__w30__mean,Thermocouple,temporal,30,mean
+thermocouple__w30__std,Thermocouple,temporal,30,std
+thermocouple__w30__min,Thermocouple,temporal,30,min
+thermocouple__w30__max,Thermocouple,temporal,30,max
+thermocouple__w30__median,Thermocouple,temporal,30,median
+thermocouple__w30__p10,Thermocouple,temporal,30,p10
+thermocouple__w30__p90,Thermocouple,temporal,30,p90
+thermocouple__w30__range,Thermocouple,temporal,30,range
+thermocouple__w30__trend_rate,Thermocouple,temporal,30,trend_rate
+thermocouple__w30__previous_mean_deviation,Thermocouple,relative,30,previous_mean_deviation
+thermocouple__w30__previous_zscore,Thermocouple,relative,30,previous_zscore
+thermocouple__w60__mean,Thermocouple,temporal,60,mean
+thermocouple__w60__std,Thermocouple,temporal,60,std
+thermocouple__w60__min,Thermocouple,temporal,60,min
+thermocouple__w60__max,Thermocouple,temporal,60,max
+thermocouple__w60__median,Thermocouple,temporal,60,median
+thermocouple__w60__p10,Thermocouple,temporal,60,p10
+thermocouple__w60__p90,Thermocouple,temporal,60,p90
+thermocouple__w60__range,Thermocouple,temporal,60,range
+thermocouple__w60__trend_rate,Thermocouple,temporal,60,trend_rate
+thermocouple__w60__previous_mean_deviation,Thermocouple,relative,60,previous_mean_deviation
+thermocouple__w60__previous_zscore,Thermocouple,relative,60,previous_zscore
+thermocouple__w100__mean,Thermocouple,temporal,100,mean
+thermocouple__w100__std,Thermocouple,temporal,100,std
+thermocouple__w100__min,Thermocouple,temporal,100,min
+thermocouple__w100__max,Thermocouple,temporal,100,max
+thermocouple__w100__median,Thermocouple,temporal,100,median
+thermocouple__w100__p10,Thermocouple,temporal,100,p10
+thermocouple__w100__p90,Thermocouple,temporal,100,p90
+thermocouple__w100__range,Thermocouple,temporal,100,range
+thermocouple__w100__trend_rate,Thermocouple,temporal,100,trend_rate
+thermocouple__w100__previous_mean_deviation,Thermocouple,relative,100,previous_mean_deviation
+thermocouple__w100__previous_zscore,Thermocouple,relative,100,previous_zscore
+voltage__raw,Voltage,instantaneous,1,raw
+voltage__diff1,Voltage,dynamic,2,diff1
+voltage__rate1,Voltage,dynamic,2,rate1
+voltage__w5__mean,Voltage,temporal,5,mean
+voltage__w5__std,Voltage,temporal,5,std
+voltage__w5__min,Voltage,temporal,5,min
+voltage__w5__max,Voltage,temporal,5,max
+voltage__w5__median,Voltage,temporal,5,median
+voltage__w5__p10,Voltage,temporal,5,p10
+voltage__w5__p90,Voltage,temporal,5,p90
+voltage__w5__range,Voltage,temporal,5,range
+voltage__w5__trend_rate,Voltage,temporal,5,trend_rate
+voltage__w5__previous_mean_deviation,Voltage,relative,5,previous_mean_deviation
+voltage__w5__previous_zscore,Voltage,relative,5,previous_zscore
+voltage__w10__mean,Voltage,temporal,10,mean
+voltage__w10__std,Voltage,temporal,10,std
+voltage__w10__min,Voltage,temporal,10,min
+voltage__w10__max,Voltage,temporal,10,max
+voltage__w10__median,Voltage,temporal,10,median
+voltage__w10__p10,Voltage,temporal,10,p10
+voltage__w10__p90,Voltage,temporal,10,p90
+voltage__w10__range,Voltage,temporal,10,range
+voltage__w10__trend_rate,Voltage,temporal,10,trend_rate
+voltage__w10__previous_mean_deviation,Voltage,relative,10,previous_mean_deviation
+voltage__w10__previous_zscore,Voltage,relative,10,previous_zscore
+voltage__w20__mean,Voltage,temporal,20,mean
+voltage__w20__std,Voltage,temporal,20,std
+voltage__w20__min,Voltage,temporal,20,min
+voltage__w20__max,Voltage,temporal,20,max
+voltage__w20__median,Voltage,temporal,20,median
+voltage__w20__p10,Voltage,temporal,20,p10
+voltage__w20__p90,Voltage,temporal,20,p90
+voltage__w20__range,Voltage,temporal,20,range
+voltage__w20__trend_rate,Voltage,temporal,20,trend_rate
+voltage__w20__previous_mean_deviation,Voltage,relative,20,previous_mean_deviation
+voltage__w20__previous_zscore,Voltage,relative,20,previous_zscore
+voltage__w30__mean,Voltage,temporal,30,mean
+voltage__w30__std,Voltage,temporal,30,std
+voltage__w30__min,Voltage,temporal,30,min
+voltage__w30__max,Voltage,temporal,30,max
+voltage__w30__median,Voltage,temporal,30,median
+voltage__w30__p10,Voltage,temporal,30,p10
+voltage__w30__p90,Voltage,temporal,30,p90
+voltage__w30__range,Voltage,temporal,30,range
+voltage__w30__trend_rate,Voltage,temporal,30,trend_rate
+voltage__w30__previous_mean_deviation,Voltage,relative,30,previous_mean_deviation
+voltage__w30__previous_zscore,Voltage,relative,30,previous_zscore
+voltage__w60__mean,Voltage,temporal,60,mean
+voltage__w60__std,Voltage,temporal,60,std
+voltage__w60__min,Voltage,temporal,60,min
+voltage__w60__max,Voltage,temporal,60,max
+voltage__w60__median,Voltage,temporal,60,median
+voltage__w60__p10,Voltage,temporal,60,p10
+voltage__w60__p90,Voltage,temporal,60,p90
+voltage__w60__range,Voltage,temporal,60,range
+voltage__w60__trend_rate,Voltage,temporal,60,trend_rate
+voltage__w60__previous_mean_deviation,Voltage,relative,60,previous_mean_deviation
+voltage__w60__previous_zscore,Voltage,relative,60,previous_zscore
+voltage__w100__mean,Voltage,temporal,100,mean
+voltage__w100__std,Voltage,temporal,100,std
+voltage__w100__min,Voltage,temporal,100,min
+voltage__w100__max,Voltage,temporal,100,max
+voltage__w100__median,Voltage,temporal,100,median
+voltage__w100__p10,Voltage,temporal,100,p10
+voltage__w100__p90,Voltage,temporal,100,p90
+voltage__w100__range,Voltage,temporal,100,range
+voltage__w100__trend_rate,Voltage,temporal,100,trend_rate
+voltage__w100__previous_mean_deviation,Voltage,relative,100,previous_mean_deviation
+voltage__w100__previous_zscore,Voltage,relative,100,previous_zscore
+volume_flow_raterms__raw,Volume Flow RateRMS,instantaneous,1,raw
+volume_flow_raterms__diff1,Volume Flow RateRMS,dynamic,2,diff1
+volume_flow_raterms__rate1,Volume Flow RateRMS,dynamic,2,rate1
+volume_flow_raterms__w5__mean,Volume Flow RateRMS,temporal,5,mean
+volume_flow_raterms__w5__std,Volume Flow RateRMS,temporal,5,std
+volume_flow_raterms__w5__min,Volume Flow RateRMS,temporal,5,min
+volume_flow_raterms__w5__max,Volume Flow RateRMS,temporal,5,max
+volume_flow_raterms__w5__median,Volume Flow RateRMS,temporal,5,median
+volume_flow_raterms__w5__p10,Volume Flow RateRMS,temporal,5,p10
+volume_flow_raterms__w5__p90,Volume Flow RateRMS,temporal,5,p90
+volume_flow_raterms__w5__range,Volume Flow RateRMS,temporal,5,range
+volume_flow_raterms__w5__trend_rate,Volume Flow RateRMS,temporal,5,trend_rate
+volume_flow_raterms__w5__previous_mean_deviation,Volume Flow RateRMS,relative,5,previous_mean_deviation
+volume_flow_raterms__w5__previous_zscore,Volume Flow RateRMS,relative,5,previous_zscore
+volume_flow_raterms__w10__mean,Volume Flow RateRMS,temporal,10,mean
+volume_flow_raterms__w10__std,Volume Flow RateRMS,temporal,10,std
+volume_flow_raterms__w10__min,Volume Flow RateRMS,temporal,10,min
+volume_flow_raterms__w10__max,Volume Flow RateRMS,temporal,10,max
+volume_flow_raterms__w10__median,Volume Flow RateRMS,temporal,10,median
+volume_flow_raterms__w10__p10,Volume Flow RateRMS,temporal,10,p10
+volume_flow_raterms__w10__p90,Volume Flow RateRMS,temporal,10,p90
+volume_flow_raterms__w10__range,Volume Flow RateRMS,temporal,10,range
+volume_flow_raterms__w10__trend_rate,Volume Flow RateRMS,temporal,10,trend_rate
+volume_flow_raterms__w10__previous_mean_deviation,Volume Flow RateRMS,relative,10,previous_mean_deviation
+volume_flow_raterms__w10__previous_zscore,Volume Flow RateRMS,relative,10,previous_zscore
+volume_flow_raterms__w20__mean,Volume Flow RateRMS,temporal,20,mean
+volume_flow_raterms__w20__std,Volume Flow RateRMS,temporal,20,std
+volume_flow_raterms__w20__min,Volume Flow RateRMS,temporal,20,min
+volume_flow_raterms__w20__max,Volume Flow RateRMS,temporal,20,max
+volume_flow_raterms__w20__median,Volume Flow RateRMS,temporal,20,median
+volume_flow_raterms__w20__p10,Volume Flow RateRMS,temporal,20,p10
+volume_flow_raterms__w20__p90,Volume Flow RateRMS,temporal,20,p90
+volume_flow_raterms__w20__range,Volume Flow RateRMS,temporal,20,range
+volume_flow_raterms__w20__trend_rate,Volume Flow RateRMS,temporal,20,trend_rate
+volume_flow_raterms__w20__previous_mean_deviation,Volume Flow RateRMS,relative,20,previous_mean_deviation
+volume_flow_raterms__w20__previous_zscore,Volume Flow RateRMS,relative,20,previous_zscore
+volume_flow_raterms__w30__mean,Volume Flow RateRMS,temporal,30,mean
+volume_flow_raterms__w30__std,Volume Flow RateRMS,temporal,30,std
+volume_flow_raterms__w30__min,Volume Flow RateRMS,temporal,30,min
+volume_flow_raterms__w30__max,Volume Flow RateRMS,temporal,30,max
+volume_flow_raterms__w30__median,Volume Flow RateRMS,temporal,30,median
+volume_flow_raterms__w30__p10,Volume Flow RateRMS,temporal,30,p10
+volume_flow_raterms__w30__p90,Volume Flow RateRMS,temporal,30,p90
+volume_flow_raterms__w30__range,Volume Flow RateRMS,temporal,30,range
+volume_flow_raterms__w30__trend_rate,Volume Flow RateRMS,temporal,30,trend_rate
+volume_flow_raterms__w30__previous_mean_deviation,Volume Flow RateRMS,relative,30,previous_mean_deviation
+volume_flow_raterms__w30__previous_zscore,Volume Flow RateRMS,relative,30,previous_zscore
+volume_flow_raterms__w60__mean,Volume Flow RateRMS,temporal,60,mean
+volume_flow_raterms__w60__std,Volume Flow RateRMS,temporal,60,std
+volume_flow_raterms__w60__min,Volume Flow RateRMS,temporal,60,min
+volume_flow_raterms__w60__max,Volume Flow RateRMS,temporal,60,max
+volume_flow_raterms__w60__median,Volume Flow RateRMS,temporal,60,median
+volume_flow_raterms__w60__p10,Volume Flow RateRMS,temporal,60,p10
+volume_flow_raterms__w60__p90,Volume Flow RateRMS,temporal,60,p90
+volume_flow_raterms__w60__range,Volume Flow RateRMS,temporal,60,range
+volume_flow_raterms__w60__trend_rate,Volume Flow RateRMS,temporal,60,trend_rate
+volume_flow_raterms__w60__previous_mean_deviation,Volume Flow RateRMS,relative,60,previous_mean_deviation
+volume_flow_raterms__w60__previous_zscore,Volume Flow RateRMS,relative,60,previous_zscore
+volume_flow_raterms__w100__mean,Volume Flow RateRMS,temporal,100,mean
+volume_flow_raterms__w100__std,Volume Flow RateRMS,temporal,100,std
+volume_flow_raterms__w100__min,Volume Flow RateRMS,temporal,100,min
+volume_flow_raterms__w100__max,Volume Flow RateRMS,temporal,100,max
+volume_flow_raterms__w100__median,Volume Flow RateRMS,temporal,100,median
+volume_flow_raterms__w100__p10,Volume Flow RateRMS,temporal,100,p10
+volume_flow_raterms__w100__p90,Volume Flow RateRMS,temporal,100,p90
+volume_flow_raterms__w100__range,Volume Flow RateRMS,temporal,100,range
+volume_flow_raterms__w100__trend_rate,Volume Flow RateRMS,temporal,100,trend_rate
+volume_flow_raterms__w100__previous_mean_deviation,Volume Flow RateRMS,relative,100,previous_mean_deviation
+volume_flow_raterms__w100__previous_zscore,Volume Flow RateRMS,relative,100,previous_zscore

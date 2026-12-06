@@ -1,0 +1,7 @@
+scenario,policy,split,experiments,samples,predictors,metadata_columns,total_columns,missing_values,infinite_values,file_size_mb,elapsed_seconds,status
+B,GAP01,train,20,21805,552,8,560,0,0,96.876,109.196,OK
+B,GAP01,validation,7,7661,552,8,560,0,0,34.048,33.699,OK
+B,GAP02,train,20,21805,552,8,560,0,0,96.876,8.78,OK
+B,GAP02,validation,7,7661,552,8,560,0,0,34.048,7.573,OK
+B,GAP03,train,20,21805,552,8,560,0,0,96.876,8.592,OK
+B,GAP03,validation,7,7661,552,8,560,0,0,34.048,11.434,OK

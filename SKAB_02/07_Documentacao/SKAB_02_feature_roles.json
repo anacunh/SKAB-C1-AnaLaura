@@ -1,0 +1,40 @@
+{
+    "predictors": [
+        "Accelerometer1RMS",
+        "Accelerometer2RMS",
+        "Current",
+        "Pressure",
+        "Temperature",
+        "Thermocouple",
+        "Voltage",
+        "Volume Flow RateRMS"
+    ],
+    "primary_target": "anomaly",
+    "secondary_evaluation_target": "changepoint",
+    "temporal_metadata": [
+        "datetime"
+    ],
+    "identification_metadata": [
+        "scenario",
+        "experiment",
+        "family",
+        "split",
+        "row_index"
+    ],
+    "excluded_from_direct_model_input": [
+        "datetime",
+        "scenario",
+        "experiment",
+        "family",
+        "split",
+        "row_index",
+        "anomaly",
+        "changepoint"
+    ],
+    "initial_sensor_count": 8,
+    "feature_selection_performed": false,
+    "normalization_performed": false,
+    "imputation_performed": false,
+    "resampling_performed": false,
+    "augmentation_performed": false
+}

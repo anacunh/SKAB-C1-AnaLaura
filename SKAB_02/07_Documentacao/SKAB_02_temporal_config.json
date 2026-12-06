@@ -1,0 +1,39 @@
+{
+    "session": "SKAB_02",
+    "protocol": "SKAB_V1",
+    "scenario": "B",
+    "nominal_sampling_interval_seconds": 1.0,
+    "gap_policies_seconds": {
+        "GAP01": 1.0,
+        "GAP02": 2.0,
+        "GAP03": 5.0
+    },
+    "initial_policy": "GAP02",
+    "final_policy_selected": false,
+    "window_candidates_samples": [
+        5,
+        10,
+        20,
+        30,
+        60,
+        100
+    ],
+    "segmentation_rule": "New segment when delta_t exceeds threshold",
+    "first_observation_delta_t_marker": 0,
+    "causal_processing": true,
+    "cross_experiment_windows": false,
+    "cross_split_windows": false,
+    "cross_policy_gap_windows": false,
+    "interpolation_performed": false,
+    "resampling_performed": false,
+    "samples_removed": 0,
+    "samples_added": 0,
+    "sensor_values_modified": false,
+    "test_loaded": false,
+    "scenario_A_loaded": false,
+    "anomaly_free_loaded": false,
+    "temporal_metadata_is_direct_predictor": false,
+    "window_size_unit": "observations",
+    "warmup_policy_for_next_task": "Causal partial windows with minimum one observation; preserve full evaluation coverage",
+    "note": "Windows with equal observation counts may have different elapsed durations when intervals exceed one second."
+}

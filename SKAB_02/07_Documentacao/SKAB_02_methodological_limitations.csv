@@ -1,0 +1,10 @@
+topic,description
+Generalization,"O F1 de treinamento do melhor Random Forest foi igual a 1, indicando possível sobreajuste quando comparado ao F1 de validação."
+Experiment variability,O desempenho agregado não garante desempenho uniforme entre os experimentos independentes.
+Optimization,A otimização não aumentou o melhor F1 global. O melhor modelo anterior foi preservado. Os resultados inferiores permanecem registrados para garantir transparência e reprodutibilidade.
+Validation selection,A comparação de múltiplas configurações na mesma validação pode introduzir viés de seleção.
+Global exploratory analysis,A análise exploratória global anterior incluiu informações dos experimentos reservados. O teste não é absolutamente cego.
+Benchmark comparability,O Cenário B possui particionamento distinto do benchmark original do SKAB. Não cabe afirmar superioridade direta.
+Nominal configurations,As configurações nominais incluem reutilizações de modelos e não constituem réplicas independentes.
+Historical documentation,Tarefas iniciais sem registro individual foram confirmadas pelo registro de progresso da T09. A auditoria criptográfica foi limitada aos produtos com hashes recuperáveis.
+Final evaluation,A seleção é preliminar. O modelo definitivo será definido antes da avaliação em teste.

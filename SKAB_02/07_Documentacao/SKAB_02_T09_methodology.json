@@ -1,0 +1,43 @@
+{
+  "session": "SKAB_02",
+  "task": 9,
+  "version": 2,
+  "scenario": "B",
+  "evaluation_partition": "validation",
+  "validation_observations": 7661,
+  "validation_experiments": 7,
+  "selection_type": "preliminary",
+  "primary_metric": "F1",
+  "reference_F1_floor": 0.7726638772663877,
+  "compact_representation_max_predictors": 112,
+  "pareto_objectives": {
+    "maximize": [
+      "F1",
+      "minimum_experiment_F1"
+    ],
+    "minimize": [
+      "FAR_pct",
+      "MAR_pct",
+      "std_experiment_F1"
+    ]
+  },
+  "missing_metrics_imputed": false,
+  "weighted_composite_score": false,
+  "failed_convergence_excluded": true,
+  "unknown_convergence_preserved": true,
+  "new_training": false,
+  "test_loaded": false,
+  "scenario_A_loaded": false,
+  "final_model_selected": false,
+  "unavailable_selection_criteria": [],
+  "limitations": [
+    "Validation results were previously used during model investigation.",
+    "Selection is exploratory and preliminary.",
+    "Pooled F1 may conceal individual experiment failures.",
+    "Predictor count is not a direct measurement of computational cost.",
+    "Nominal configurations may reuse models.",
+    "Configurations are not independent statistical replicates.",
+    "Incomplete configurations are excluded from Pareto analysis.",
+    "Scenario B differs from the original SKAB benchmark protocol."
+  ]
+}

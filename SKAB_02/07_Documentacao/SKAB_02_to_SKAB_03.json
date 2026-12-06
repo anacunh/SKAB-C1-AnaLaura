@@ -1,0 +1,42 @@
+{
+  "source_session": "SKAB_02",
+  "next_session": "SKAB_03",
+  "dataset": "SKAB",
+  "scenario": "B",
+  "random_seed": 42,
+  "training_rows": 21805,
+  "validation_rows": 7661,
+  "reserved_test_rows": 7935,
+  "training_experiments": 20,
+  "validation_experiments": 7,
+  "reserved_test_experiments": 7,
+  "best_classical_candidate": {
+    "candidate_id": "T07::ML_GAP02_FE09_PP01_RF_unweighted::default::nan",
+    "model_id": "ML_GAP02_FE09_PP01_RF_unweighted",
+    "algorithm": "RF",
+    "F1": 0.9016360331246212,
+    "FAR_pct": 0.9023460998596352,
+    "MAR_pct": 16.529543754674645,
+    "n_predictors": 552
+  },
+  "candidate_table": "01_Auditoria/SKAB_02_final_candidate_handoff.csv",
+  "candidate_count": 11,
+  "planned_architectures": [
+    "CNN 1D",
+    "LSTM",
+    "InceptionTime"
+  ],
+  "constraints": [
+    "Preservar o particionamento SKAB_V1.",
+    "Manter o Cenário B como cenário principal.",
+    "Não utilizar o teste durante a seleção.",
+    "Não cruzar experimentos ou partições nas janelas.",
+    "Não utilizar informações futuras.",
+    "Ajustar transformações exclusivamente no treino.",
+    "Preservar a cobertura das observações.",
+    "Comparar os modelos no mesmo conjunto de validação.",
+    "Preservar os melhores candidatos clássicos."
+  ],
+  "test_loaded": false,
+  "final_model_selected": false
+}

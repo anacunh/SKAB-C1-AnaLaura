@@ -1,0 +1,7 @@
+split,policy,threshold_seconds,experiments,segments,temporal_breaks,minimum_segment_samples,median_segment_samples,maximum_segment_samples,singleton_segments,samples_preserved
+train,GAP01,1.0,20,1121,1101,2,20.0,28,0,21805
+train,GAP02,2.0,20,23,3,93,1139.0,1191,0,21805
+train,GAP03,5.0,20,23,3,93,1139.0,1191,0,21805
+validation,GAP01,1.0,7,420,413,1,20.0,27,6,7661
+validation,GAP02,2.0,7,38,31,3,7.5,1154,0,7661
+validation,GAP03,5.0,7,11,4,4,995.0,1154,0,7661

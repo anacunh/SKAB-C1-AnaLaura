@@ -1,0 +1,6 @@
+test,status
+perfect_prediction,passed
+always_normal,passed
+always_anomaly,passed
+mixed_prediction,passed
+confusion_matrix_coverage,passed

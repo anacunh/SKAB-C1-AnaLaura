@@ -1,0 +1,527 @@
+{
+  "seed": 42,
+  "folds": 3,
+  "thresholds": [
+    0.1,
+    0.125,
+    0.15,
+    0.175,
+    0.2,
+    0.225,
+    0.25,
+    0.275,
+    0.3,
+    0.325,
+    0.35,
+    0.375,
+    0.4,
+    0.425,
+    0.45,
+    0.475,
+    0.5,
+    0.525,
+    0.55,
+    0.575,
+    0.6,
+    0.625,
+    0.65,
+    0.675,
+    0.7,
+    0.725,
+    0.75,
+    0.775,
+    0.8,
+    0.825,
+    0.85,
+    0.875,
+    0.9
+  ],
+  "plan": [
+    {
+      "model_id": "OPT_GAP02_FE07_PP01_RF01_unweighted",
+      "configuration": "GAP02_FE07_PP01",
+      "algorithm": "RF",
+      "weighting": "unweighted",
+      "parameters": {
+        "variant": "RF01",
+        "n_estimators": 100,
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "max_features": "sqrt"
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE07_PP01_RF01_balanced",
+      "configuration": "GAP02_FE07_PP01",
+      "algorithm": "RF",
+      "weighting": "balanced",
+      "parameters": {
+        "variant": "RF01",
+        "n_estimators": 100,
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "max_features": "sqrt"
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE07_PP01_RF02_unweighted",
+      "configuration": "GAP02_FE07_PP01",
+      "algorithm": "RF",
+      "weighting": "unweighted",
+      "parameters": {
+        "variant": "RF02",
+        "n_estimators": 150,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt"
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE07_PP01_RF02_balanced",
+      "configuration": "GAP02_FE07_PP01",
+      "algorithm": "RF",
+      "weighting": "balanced",
+      "parameters": {
+        "variant": "RF02",
+        "n_estimators": 150,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt"
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE07_PP01_RF03_unweighted",
+      "configuration": "GAP02_FE07_PP01",
+      "algorithm": "RF",
+      "weighting": "unweighted",
+      "parameters": {
+        "variant": "RF03",
+        "n_estimators": 150,
+        "max_depth": 12,
+        "min_samples_leaf": 4,
+        "max_features": "sqrt"
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE07_PP01_RF03_balanced",
+      "configuration": "GAP02_FE07_PP01",
+      "algorithm": "RF",
+      "weighting": "balanced",
+      "parameters": {
+        "variant": "RF03",
+        "n_estimators": 150,
+        "max_depth": 12,
+        "min_samples_leaf": 4,
+        "max_features": "sqrt"
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE07_PP01_RF04_unweighted",
+      "configuration": "GAP02_FE07_PP01",
+      "algorithm": "RF",
+      "weighting": "unweighted",
+      "parameters": {
+        "variant": "RF04",
+        "n_estimators": 150,
+        "max_depth": 20,
+        "min_samples_leaf": 2,
+        "max_features": 0.25
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE07_PP01_RF04_balanced",
+      "configuration": "GAP02_FE07_PP01",
+      "algorithm": "RF",
+      "weighting": "balanced",
+      "parameters": {
+        "variant": "RF04",
+        "n_estimators": 150,
+        "max_depth": 20,
+        "min_samples_leaf": 2,
+        "max_features": 0.25
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE07_PP01_XGB01_unweighted",
+      "configuration": "GAP02_FE07_PP01",
+      "algorithm": "XGB",
+      "weighting": "unweighted",
+      "parameters": {
+        "variant": "XGB01",
+        "n_estimators": 150,
+        "max_depth": 6,
+        "learning_rate": 0.1,
+        "min_child_weight": 1,
+        "subsample": 1.0,
+        "colsample_bytree": 1.0,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE07_PP01_XGB01_balanced",
+      "configuration": "GAP02_FE07_PP01",
+      "algorithm": "XGB",
+      "weighting": "balanced",
+      "parameters": {
+        "variant": "XGB01",
+        "n_estimators": 150,
+        "max_depth": 6,
+        "learning_rate": 0.1,
+        "min_child_weight": 1,
+        "subsample": 1.0,
+        "colsample_bytree": 1.0,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE07_PP01_XGB02_unweighted",
+      "configuration": "GAP02_FE07_PP01",
+      "algorithm": "XGB",
+      "weighting": "unweighted",
+      "parameters": {
+        "variant": "XGB02",
+        "n_estimators": 150,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_child_weight": 3,
+        "subsample": 0.85,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.1,
+        "reg_lambda": 2.0
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE07_PP01_XGB02_balanced",
+      "configuration": "GAP02_FE07_PP01",
+      "algorithm": "XGB",
+      "weighting": "balanced",
+      "parameters": {
+        "variant": "XGB02",
+        "n_estimators": 150,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_child_weight": 3,
+        "subsample": 0.85,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.1,
+        "reg_lambda": 2.0
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE07_PP01_XGB03_unweighted",
+      "configuration": "GAP02_FE07_PP01",
+      "algorithm": "XGB",
+      "weighting": "unweighted",
+      "parameters": {
+        "variant": "XGB03",
+        "n_estimators": 200,
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "min_child_weight": 5,
+        "subsample": 0.85,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 5.0
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE07_PP01_XGB03_balanced",
+      "configuration": "GAP02_FE07_PP01",
+      "algorithm": "XGB",
+      "weighting": "balanced",
+      "parameters": {
+        "variant": "XGB03",
+        "n_estimators": 200,
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "min_child_weight": 5,
+        "subsample": 0.85,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 5.0
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE07_PP01_XGB04_unweighted",
+      "configuration": "GAP02_FE07_PP01",
+      "algorithm": "XGB",
+      "weighting": "unweighted",
+      "parameters": {
+        "variant": "XGB04",
+        "n_estimators": 200,
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "min_child_weight": 3,
+        "subsample": 0.9,
+        "colsample_bytree": 0.7,
+        "reg_alpha": 0.1,
+        "reg_lambda": 3.0
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE07_PP01_XGB04_balanced",
+      "configuration": "GAP02_FE07_PP01",
+      "algorithm": "XGB",
+      "weighting": "balanced",
+      "parameters": {
+        "variant": "XGB04",
+        "n_estimators": 200,
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "min_child_weight": 3,
+        "subsample": 0.9,
+        "colsample_bytree": 0.7,
+        "reg_alpha": 0.1,
+        "reg_lambda": 3.0
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE09_PP01_RF01_unweighted",
+      "configuration": "GAP02_FE09_PP01",
+      "algorithm": "RF",
+      "weighting": "unweighted",
+      "parameters": {
+        "variant": "RF01",
+        "n_estimators": 100,
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "max_features": "sqrt"
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE09_PP01_RF01_balanced",
+      "configuration": "GAP02_FE09_PP01",
+      "algorithm": "RF",
+      "weighting": "balanced",
+      "parameters": {
+        "variant": "RF01",
+        "n_estimators": 100,
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "max_features": "sqrt"
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE09_PP01_RF02_unweighted",
+      "configuration": "GAP02_FE09_PP01",
+      "algorithm": "RF",
+      "weighting": "unweighted",
+      "parameters": {
+        "variant": "RF02",
+        "n_estimators": 150,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt"
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE09_PP01_RF02_balanced",
+      "configuration": "GAP02_FE09_PP01",
+      "algorithm": "RF",
+      "weighting": "balanced",
+      "parameters": {
+        "variant": "RF02",
+        "n_estimators": 150,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt"
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE09_PP01_RF03_unweighted",
+      "configuration": "GAP02_FE09_PP01",
+      "algorithm": "RF",
+      "weighting": "unweighted",
+      "parameters": {
+        "variant": "RF03",
+        "n_estimators": 150,
+        "max_depth": 12,
+        "min_samples_leaf": 4,
+        "max_features": "sqrt"
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE09_PP01_RF03_balanced",
+      "configuration": "GAP02_FE09_PP01",
+      "algorithm": "RF",
+      "weighting": "balanced",
+      "parameters": {
+        "variant": "RF03",
+        "n_estimators": 150,
+        "max_depth": 12,
+        "min_samples_leaf": 4,
+        "max_features": "sqrt"
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE09_PP01_RF04_unweighted",
+      "configuration": "GAP02_FE09_PP01",
+      "algorithm": "RF",
+      "weighting": "unweighted",
+      "parameters": {
+        "variant": "RF04",
+        "n_estimators": 150,
+        "max_depth": 20,
+        "min_samples_leaf": 2,
+        "max_features": 0.25
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE09_PP01_RF04_balanced",
+      "configuration": "GAP02_FE09_PP01",
+      "algorithm": "RF",
+      "weighting": "balanced",
+      "parameters": {
+        "variant": "RF04",
+        "n_estimators": 150,
+        "max_depth": 20,
+        "min_samples_leaf": 2,
+        "max_features": 0.25
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE09_PP01_XGB01_unweighted",
+      "configuration": "GAP02_FE09_PP01",
+      "algorithm": "XGB",
+      "weighting": "unweighted",
+      "parameters": {
+        "variant": "XGB01",
+        "n_estimators": 150,
+        "max_depth": 6,
+        "learning_rate": 0.1,
+        "min_child_weight": 1,
+        "subsample": 1.0,
+        "colsample_bytree": 1.0,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE09_PP01_XGB01_balanced",
+      "configuration": "GAP02_FE09_PP01",
+      "algorithm": "XGB",
+      "weighting": "balanced",
+      "parameters": {
+        "variant": "XGB01",
+        "n_estimators": 150,
+        "max_depth": 6,
+        "learning_rate": 0.1,
+        "min_child_weight": 1,
+        "subsample": 1.0,
+        "colsample_bytree": 1.0,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE09_PP01_XGB02_unweighted",
+      "configuration": "GAP02_FE09_PP01",
+      "algorithm": "XGB",
+      "weighting": "unweighted",
+      "parameters": {
+        "variant": "XGB02",
+        "n_estimators": 150,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_child_weight": 3,
+        "subsample": 0.85,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.1,
+        "reg_lambda": 2.0
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE09_PP01_XGB02_balanced",
+      "configuration": "GAP02_FE09_PP01",
+      "algorithm": "XGB",
+      "weighting": "balanced",
+      "parameters": {
+        "variant": "XGB02",
+        "n_estimators": 150,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_child_weight": 3,
+        "subsample": 0.85,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.1,
+        "reg_lambda": 2.0
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE09_PP01_XGB03_unweighted",
+      "configuration": "GAP02_FE09_PP01",
+      "algorithm": "XGB",
+      "weighting": "unweighted",
+      "parameters": {
+        "variant": "XGB03",
+        "n_estimators": 200,
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "min_child_weight": 5,
+        "subsample": 0.85,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 5.0
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE09_PP01_XGB03_balanced",
+      "configuration": "GAP02_FE09_PP01",
+      "algorithm": "XGB",
+      "weighting": "balanced",
+      "parameters": {
+        "variant": "XGB03",
+        "n_estimators": 200,
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "min_child_weight": 5,
+        "subsample": 0.85,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 5.0
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE09_PP01_XGB04_unweighted",
+      "configuration": "GAP02_FE09_PP01",
+      "algorithm": "XGB",
+      "weighting": "unweighted",
+      "parameters": {
+        "variant": "XGB04",
+        "n_estimators": 200,
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "min_child_weight": 3,
+        "subsample": 0.9,
+        "colsample_bytree": 0.7,
+        "reg_alpha": 0.1,
+        "reg_lambda": 3.0
+      }
+    },
+    {
+      "model_id": "OPT_GAP02_FE09_PP01_XGB04_balanced",
+      "configuration": "GAP02_FE09_PP01",
+      "algorithm": "XGB",
+      "weighting": "balanced",
+      "parameters": {
+        "variant": "XGB04",
+        "n_estimators": 200,
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "min_child_weight": 3,
+        "subsample": 0.9,
+        "colsample_bytree": 0.7,
+        "reg_alpha": 0.1,
+        "reg_lambda": 3.0
+      }
+    }
+  ],
+  "t07_record_sha256": "df39427b205c7e064f0fb7af41f3b5545e36a4d82682551844f48ce3120ea54d",
+  "selection": [
+    "OOF_F1",
+    "OOF_minimum_experiment_F1",
+    "OOF_FAR"
+  ]
+}

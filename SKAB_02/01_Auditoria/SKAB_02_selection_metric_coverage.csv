@@ -1,0 +1,4 @@
+stage,F1,FAR_pct,MAR_pct,train_F1,F1_gap,mean_experiment_F1,minimum_experiment_F1,std_experiment_F1,n_predictors
+T06,7,7,7,7,7,7,7,7,7
+T07,324,324,324,324,324,324,324,324,324
+T08,12,12,12,12,12,12,12,12,12

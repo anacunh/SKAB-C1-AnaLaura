@@ -1,0 +1,188 @@
+[
+  {
+    "configuration": "GAP02_FE07_PP01",
+    "fold": 1,
+    "fit_samples": 15315,
+    "oof_samples": 6490,
+    "fit_experiments": [
+      "other/1.csv",
+      "other/14.csv",
+      "other/4.csv",
+      "other/5.csv",
+      "other/7.csv",
+      "other/8.csv",
+      "valve1/10.csv",
+      "valve1/11.csv",
+      "valve1/12.csv",
+      "valve1/14.csv",
+      "valve1/4.csv",
+      "valve1/8.csv",
+      "valve1/9.csv",
+      "valve2/2.csv"
+    ],
+    "oof_experiments": [
+      "other/11.csv",
+      "other/2.csv",
+      "valve1/0.csv",
+      "valve1/6.csv",
+      "valve1/7.csv",
+      "valve2/0.csv"
+    ],
+    "overlap": 0
+  },
+  {
+    "configuration": "GAP02_FE07_PP01",
+    "fold": 2,
+    "fit_samples": 13862,
+    "oof_samples": 7943,
+    "fit_experiments": [
+      "other/1.csv",
+      "other/11.csv",
+      "other/14.csv",
+      "other/2.csv",
+      "other/5.csv",
+      "valve1/0.csv",
+      "valve1/10.csv",
+      "valve1/6.csv",
+      "valve1/7.csv",
+      "valve1/8.csv",
+      "valve1/9.csv",
+      "valve2/0.csv",
+      "valve2/2.csv"
+    ],
+    "oof_experiments": [
+      "other/4.csv",
+      "other/7.csv",
+      "other/8.csv",
+      "valve1/11.csv",
+      "valve1/12.csv",
+      "valve1/14.csv",
+      "valve1/4.csv"
+    ],
+    "overlap": 0
+  },
+  {
+    "configuration": "GAP02_FE07_PP01",
+    "fold": 3,
+    "fit_samples": 14433,
+    "oof_samples": 7372,
+    "fit_experiments": [
+      "other/11.csv",
+      "other/2.csv",
+      "other/4.csv",
+      "other/7.csv",
+      "other/8.csv",
+      "valve1/0.csv",
+      "valve1/11.csv",
+      "valve1/12.csv",
+      "valve1/14.csv",
+      "valve1/4.csv",
+      "valve1/6.csv",
+      "valve1/7.csv",
+      "valve2/0.csv"
+    ],
+    "oof_experiments": [
+      "other/1.csv",
+      "other/14.csv",
+      "other/5.csv",
+      "valve1/10.csv",
+      "valve1/8.csv",
+      "valve1/9.csv",
+      "valve2/2.csv"
+    ],
+    "overlap": 0
+  },
+  {
+    "configuration": "GAP02_FE09_PP01",
+    "fold": 1,
+    "fit_samples": 15315,
+    "oof_samples": 6490,
+    "fit_experiments": [
+      "other/1.csv",
+      "other/14.csv",
+      "other/4.csv",
+      "other/5.csv",
+      "other/7.csv",
+      "other/8.csv",
+      "valve1/10.csv",
+      "valve1/11.csv",
+      "valve1/12.csv",
+      "valve1/14.csv",
+      "valve1/4.csv",
+      "valve1/8.csv",
+      "valve1/9.csv",
+      "valve2/2.csv"
+    ],
+    "oof_experiments": [
+      "other/11.csv",
+      "other/2.csv",
+      "valve1/0.csv",
+      "valve1/6.csv",
+      "valve1/7.csv",
+      "valve2/0.csv"
+    ],
+    "overlap": 0
+  },
+  {
+    "configuration": "GAP02_FE09_PP01",
+    "fold": 2,
+    "fit_samples": 13862,
+    "oof_samples": 7943,
+    "fit_experiments": [
+      "other/1.csv",
+      "other/11.csv",
+      "other/14.csv",
+      "other/2.csv",
+      "other/5.csv",
+      "valve1/0.csv",
+      "valve1/10.csv",
+      "valve1/6.csv",
+      "valve1/7.csv",
+      "valve1/8.csv",
+      "valve1/9.csv",
+      "valve2/0.csv",
+      "valve2/2.csv"
+    ],
+    "oof_experiments": [
+      "other/4.csv",
+      "other/7.csv",
+      "other/8.csv",
+      "valve1/11.csv",
+      "valve1/12.csv",
+      "valve1/14.csv",
+      "valve1/4.csv"
+    ],
+    "overlap": 0
+  },
+  {
+    "configuration": "GAP02_FE09_PP01",
+    "fold": 3,
+    "fit_samples": 14433,
+    "oof_samples": 7372,
+    "fit_experiments": [
+      "other/11.csv",
+      "other/2.csv",
+      "other/4.csv",
+      "other/7.csv",
+      "other/8.csv",
+      "valve1/0.csv",
+      "valve1/11.csv",
+      "valve1/12.csv",
+      "valve1/14.csv",
+      "valve1/4.csv",
+      "valve1/6.csv",
+      "valve1/7.csv",
+      "valve2/0.csv"
+    ],
+    "oof_experiments": [
+      "other/1.csv",
+      "other/14.csv",
+      "other/5.csv",
+      "valve1/10.csv",
+      "valve1/8.csv",
+      "valve1/9.csv",
+      "valve2/2.csv"
+    ],
+    "overlap": 0
+  }
+]

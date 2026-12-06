@@ -1,0 +1,32 @@
+{
+    "session": "SKAB_02",
+    "protocol": "SKAB_V1",
+    "scenario": "B",
+    "methods": {
+        "PP01": "Identity",
+        "PP02": "StandardScaler",
+        "PP03": "RobustScaler"
+    },
+    "robust_quantile_range": [
+        25,
+        75
+    ],
+    "fit_partition": "train",
+    "validation_refit": false,
+    "test_loaded": false,
+    "scenario_A_loaded": false,
+    "anomaly_free_loaded": false,
+    "nominal_configurations": 81,
+    "unique_fitted_transformers": 34,
+    "training_equivalence_reuse": true,
+    "feature_selection_performed": false,
+    "outlier_removal_performed": false,
+    "balancing_performed": false,
+    "dimensionality_reduction_performed": false,
+    "samples_removed": 0,
+    "samples_added": 0,
+    "transformed_matrices_persisted": false,
+    "transformation_on_demand": true,
+    "zero_iqr_policy": "Use sklearn RobustScaler safe scale",
+    "final_preprocessing_selected": false
+}
