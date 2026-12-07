@@ -1,0 +1,330 @@
+{
+  "session": "SKAB_03",
+  "task": 8,
+  "scenario": "B",
+  "seed": 42,
+  "batch_size": 256,
+  "folds": 3,
+  "fixed_epochs": 10,
+  "weight_decay": 0.0001,
+  "optimizer": "AdamW",
+  "learning_rates": {
+    "LR01": 0.001,
+    "LR02": 0.0003
+  },
+  "thresholds": [
+    0.1,
+    0.125,
+    0.15,
+    0.175,
+    0.2,
+    0.225,
+    0.25,
+    0.275,
+    0.3,
+    0.325,
+    0.35,
+    0.375,
+    0.4,
+    0.425,
+    0.45,
+    0.475,
+    0.5,
+    0.525,
+    0.55,
+    0.575,
+    0.6,
+    0.625,
+    0.65,
+    0.675,
+    0.7,
+    0.725,
+    0.75,
+    0.775,
+    0.8,
+    0.825,
+    0.85,
+    0.875,
+    0.9
+  ],
+  "specs": [
+    {
+      "architecture": "CNN1D",
+      "config_id": "DL001",
+      "policy": "GAP02",
+      "window": 10,
+      "preprocessing": "PP02",
+      "weighting": "unweighted",
+      "source_model": "CNN1D_DL001",
+      "source_validation_F1": 0.8169464428457234,
+      "source_validation_F1_min": 0.1481481481481481,
+      "selection_origin": "global",
+      "candidate_id": "OPT_CNN1D_DL001_LR01",
+      "learning_rate_id": "LR01",
+      "learning_rate": 0.001
+    },
+    {
+      "architecture": "CNN1D",
+      "config_id": "DL001",
+      "policy": "GAP02",
+      "window": 10,
+      "preprocessing": "PP02",
+      "weighting": "unweighted",
+      "source_model": "CNN1D_DL001",
+      "source_validation_F1": 0.8169464428457234,
+      "source_validation_F1_min": 0.1481481481481481,
+      "selection_origin": "global",
+      "candidate_id": "OPT_CNN1D_DL001_LR02",
+      "learning_rate_id": "LR02",
+      "learning_rate": 0.0003
+    },
+    {
+      "architecture": "CNN1D",
+      "config_id": "DL034",
+      "policy": "GAP02",
+      "window": 30,
+      "preprocessing": "PP01",
+      "weighting": "balanced",
+      "source_model": "CNN1D_DL034",
+      "source_validation_F1": 0.6527497840483731,
+      "source_validation_F1_min": 0.446343779677113,
+      "selection_origin": "stability",
+      "candidate_id": "OPT_CNN1D_DL034_LR01",
+      "learning_rate_id": "LR01",
+      "learning_rate": 0.001
+    },
+    {
+      "architecture": "CNN1D",
+      "config_id": "DL034",
+      "policy": "GAP02",
+      "window": 30,
+      "preprocessing": "PP01",
+      "weighting": "balanced",
+      "source_model": "CNN1D_DL034",
+      "source_validation_F1": 0.6527497840483731,
+      "source_validation_F1_min": 0.446343779677113,
+      "selection_origin": "stability",
+      "candidate_id": "OPT_CNN1D_DL034_LR02",
+      "learning_rate_id": "LR02",
+      "learning_rate": 0.0003
+    },
+    {
+      "architecture": "LSTM",
+      "config_id": "DL014",
+      "policy": "GAP02",
+      "window": 100,
+      "preprocessing": "PP02",
+      "weighting": "balanced",
+      "source_model": "LSTM_DL014",
+      "source_validation_F1": 0.8594122319301033,
+      "source_validation_F1_min": 0.1525773195876288,
+      "selection_origin": "global",
+      "candidate_id": "OPT_LSTM_DL014_LR01",
+      "learning_rate_id": "LR01",
+      "learning_rate": 0.001
+    },
+    {
+      "architecture": "LSTM",
+      "config_id": "DL014",
+      "policy": "GAP02",
+      "window": 100,
+      "preprocessing": "PP02",
+      "weighting": "balanced",
+      "source_model": "LSTM_DL014",
+      "source_validation_F1": 0.8594122319301033,
+      "source_validation_F1_min": 0.1525773195876288,
+      "selection_origin": "global",
+      "candidate_id": "OPT_LSTM_DL014_LR02",
+      "learning_rate_id": "LR02",
+      "learning_rate": 0.0003
+    },
+    {
+      "architecture": "LSTM",
+      "config_id": "DL008",
+      "policy": "GAP02",
+      "window": 30,
+      "preprocessing": "PP03",
+      "weighting": "balanced",
+      "source_model": "LSTM_DL008",
+      "source_validation_F1": 0.8363277393879566,
+      "source_validation_F1_min": 0.1985294117647058,
+      "selection_origin": "stability",
+      "candidate_id": "OPT_LSTM_DL008_LR01",
+      "learning_rate_id": "LR01",
+      "learning_rate": 0.001
+    },
+    {
+      "architecture": "LSTM",
+      "config_id": "DL008",
+      "policy": "GAP02",
+      "window": 30,
+      "preprocessing": "PP03",
+      "weighting": "balanced",
+      "source_model": "LSTM_DL008",
+      "source_validation_F1": 0.8363277393879566,
+      "source_validation_F1_min": 0.1985294117647058,
+      "selection_origin": "stability",
+      "candidate_id": "OPT_LSTM_DL008_LR02",
+      "learning_rate_id": "LR02",
+      "learning_rate": 0.0003
+    },
+    {
+      "architecture": "InceptionTime",
+      "config_id": "DL029",
+      "policy": "GAP01",
+      "window": 10,
+      "preprocessing": "PP02",
+      "weighting": "unweighted",
+      "source_model": "InceptionTime_DL029",
+      "source_validation_F1": 0.8122665618242579,
+      "source_validation_F1_min": 0.1886120996441281,
+      "selection_origin": "global|stability",
+      "candidate_id": "OPT_InceptionTime_DL029_LR01",
+      "learning_rate_id": "LR01",
+      "learning_rate": 0.001
+    },
+    {
+      "architecture": "InceptionTime",
+      "config_id": "DL029",
+      "policy": "GAP01",
+      "window": 10,
+      "preprocessing": "PP02",
+      "weighting": "unweighted",
+      "source_model": "InceptionTime_DL029",
+      "source_validation_F1": 0.8122665618242579,
+      "source_validation_F1_min": 0.1886120996441281,
+      "selection_origin": "global|stability",
+      "candidate_id": "OPT_InceptionTime_DL029_LR02",
+      "learning_rate_id": "LR02",
+      "learning_rate": 0.0003
+    }
+  ],
+  "fold_manifest": [
+    {
+      "fold": 1,
+      "experiment": "other/11.csv",
+      "role": "holdout"
+    },
+    {
+      "fold": 1,
+      "experiment": "other/2.csv",
+      "role": "holdout"
+    },
+    {
+      "fold": 1,
+      "experiment": "valve1/0.csv",
+      "role": "holdout"
+    },
+    {
+      "fold": 1,
+      "experiment": "valve1/6.csv",
+      "role": "holdout"
+    },
+    {
+      "fold": 1,
+      "experiment": "valve1/7.csv",
+      "role": "holdout"
+    },
+    {
+      "fold": 1,
+      "experiment": "valve2/0.csv",
+      "role": "holdout"
+    },
+    {
+      "fold": 2,
+      "experiment": "other/4.csv",
+      "role": "holdout"
+    },
+    {
+      "fold": 2,
+      "experiment": "other/7.csv",
+      "role": "holdout"
+    },
+    {
+      "fold": 2,
+      "experiment": "other/8.csv",
+      "role": "holdout"
+    },
+    {
+      "fold": 2,
+      "experiment": "valve1/11.csv",
+      "role": "holdout"
+    },
+    {
+      "fold": 2,
+      "experiment": "valve1/12.csv",
+      "role": "holdout"
+    },
+    {
+      "fold": 2,
+      "experiment": "valve1/14.csv",
+      "role": "holdout"
+    },
+    {
+      "fold": 2,
+      "experiment": "valve1/4.csv",
+      "role": "holdout"
+    },
+    {
+      "fold": 3,
+      "experiment": "other/1.csv",
+      "role": "holdout"
+    },
+    {
+      "fold": 3,
+      "experiment": "other/14.csv",
+      "role": "holdout"
+    },
+    {
+      "fold": 3,
+      "experiment": "other/5.csv",
+      "role": "holdout"
+    },
+    {
+      "fold": 3,
+      "experiment": "valve1/10.csv",
+      "role": "holdout"
+    },
+    {
+      "fold": 3,
+      "experiment": "valve1/8.csv",
+      "role": "holdout"
+    },
+    {
+      "fold": 3,
+      "experiment": "valve1/9.csv",
+      "role": "holdout"
+    },
+    {
+      "fold": 3,
+      "experiment": "valve2/2.csv",
+      "role": "holdout"
+    }
+  ],
+  "previous_record_hashes": {
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/07_Documentacao/SKAB_03_T04_record.json": "51802f4f48a0c8d97fae295d503a777e648d1edc4edb1d9a898f44e16052948b",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/07_Documentacao/SKAB_03_T05_record.json": "98e14fbbc98e737e699dfc1e61bf1badc3b61b3e2b176112100ed2d602c9a884",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/07_Documentacao/SKAB_03_T06_record.json": "870d7273c41f117d3c3df7b90306c372bec2a5a6826c035b82c9cbe0e385f7d3",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/07_Documentacao/SKAB_03_T07_record.json": "7f8c9e7b3cc4be452422abc4f70bc297060ed6b4db73959875a19b68e994bef4"
+  },
+  "input_hashes": {
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_02/02_Pre_Processamento/SKAB_02_B_train_raw.pkl": "1f1d8d44a80caefa969ab1e20441f06b8cb0a9c5994244acec23f2ee8a65dff9",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/02_Dados_Preparados/SKAB_03_B_train_PP01_sensors.npy": "da45c3c4e8c91963ac62a760b42f20656ed0625dec55424b078edd664fa3965c",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/02_Dados_Preparados/SKAB_03_B_train_GAP01_indices.npz": "5728bd5633bb8332e822d1c12b6a93bf45cef3466079b08c64c5329f3c3fd01b",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/02_Dados_Preparados/SKAB_03_B_train_GAP02_indices.npz": "c5978e6dd38e7c4aa5afdbdebf24cdb19005b6f54cebf2aab6e53fc518b9d652",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/02_Dados_Preparados/SKAB_03_B_train_GAP03_indices.npz": "c5978e6dd38e7c4aa5afdbdebf24cdb19005b6f54cebf2aab6e53fc518b9d652",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_02/02_Pre_Processamento/SKAB_02_B_validation_raw.pkl": "738b1cf7d6ec9cd832953d6d0f4f7c6039ffd8657068c2d258c8de2da7528b35",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/02_Dados_Preparados/SKAB_03_B_validation_PP01_sensors.npy": "949f33e7777e1ae555e5b3ab60242fcac29654ab33767d9a453b2d766dc96a76",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/02_Dados_Preparados/SKAB_03_B_validation_GAP01_indices.npz": "5e8947bc7a2e82b1ca7ce0c0c130d8d4bc5c91053c323cf05883255b087e7f6d",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/02_Dados_Preparados/SKAB_03_B_validation_GAP02_indices.npz": "fa493cf1e33474b0144ba5e26e33c91bca4fbe38757277904a8f4f50df12b406",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/02_Dados_Preparados/SKAB_03_B_validation_GAP03_indices.npz": "a3eb2e0df178e7258b6dc77aaf8fa6bce37be197870365b64e12fc8738c99873"
+  },
+  "architecture_source_sha256": "aa2e64561fb0833fb7e97fb00bb410952491ada3d2624b67c7e8784f6b6a457f",
+  "fold_preprocessing": "fit_only_on_inner_training",
+  "selection_objectives": [
+    "pooled_F1",
+    "worst_experiment_F1"
+  ],
+  "test_loaded": false,
+  "signature": "1256e938eb0a9b17c36a4f6d8d3570bb1bbd5c4047b45f7eadabe04ac278bba4"
+}

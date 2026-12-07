@@ -1,0 +1,66 @@
+{
+  "session": "SKAB_03",
+  "session_number": 19,
+  "protocol": "SKAB_V1",
+  "scenario": "B",
+  "seed": 42,
+  "architectures": [
+    "CNN1D",
+    "LSTM",
+    "InceptionTime"
+  ],
+  "candidate_window_lengths": [
+    5,
+    10,
+    20,
+    30,
+    60,
+    100
+  ],
+  "candidate_gap_policies": {
+    "GAP01": 1,
+    "GAP02": 2,
+    "GAP03": 5
+  },
+  "partitions": {
+    "train": {
+      "experiments": 20,
+      "observations": 21805
+    },
+    "validation": {
+      "experiments": 7,
+      "observations": 7661
+    },
+    "reserved_test": {
+      "experiments": 7,
+      "observations": 7935
+    }
+  },
+  "reference_classical": {
+    "model": "ML_GAP02_FE09_PP01_RF_unweighted",
+    "F1": 0.9016360331246212,
+    "FAR_pct": 0.9023460998596352,
+    "MAR_pct": 16.529543754674645
+  },
+  "primary_metric": "F1",
+  "secondary_metrics": [
+    "FAR_pct",
+    "MAR_pct",
+    "experiment_mean_F1",
+    "experiment_min_F1",
+    "experiment_std_F1"
+  ],
+  "causal_sequences": true,
+  "cross_experiment_sequences": false,
+  "cross_partition_sequences": false,
+  "future_information_allowed": false,
+  "fit_preprocessing_on_train_only": true,
+  "full_observation_coverage_required": true,
+  "absolute_timestamp_as_predictor": false,
+  "experiment_id_as_predictor": false,
+  "changepoint_as_predictor": false,
+  "labels_as_predictors": false,
+  "test_loaded": false,
+  "final_model_selected": false,
+  "architecture_search_frozen": false
+}

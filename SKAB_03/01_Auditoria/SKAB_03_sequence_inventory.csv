@@ -1,0 +1,7 @@
+split,policy,threshold_seconds,samples,max_window,sensors,valid_positions,padding_positions,coverage_pct,file,size_MB
+train,GAP01,1.0,21805,100,8,231509,1948991,100.0,SKAB_03_B_train_GAP01_indices.npz,0.1400299072265625
+train,GAP02,2.0,21805,100,8,2066671,113829,100.0,SKAB_03_B_train_GAP02_indices.npz,0.11071205139160156
+train,GAP03,5.0,21805,100,8,2066671,113829,100.0,SKAB_03_B_train_GAP03_indices.npz,0.11071205139160156
+validation,GAP01,1.0,7661,100,8,82546,683554,100.0,SKAB_03_B_validation_GAP01_indices.npz,0.050353050231933594
+validation,GAP02,2.0,7661,100,8,703531,62569,100.0,SKAB_03_B_validation_GAP02_indices.npz,0.03987598419189453
+validation,GAP03,5.0,7661,100,8,720581,45519,100.0,SKAB_03_B_validation_GAP03_indices.npz,0.039389610290527344

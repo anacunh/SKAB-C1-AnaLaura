@@ -1,0 +1,6 @@
+architecture,config_id,policy,window,preprocessing,weighting,source_model,source_validation_F1,source_validation_F1_min,selection_origin
+CNN1D,DL001,GAP02,10,PP02,unweighted,CNN1D_DL001,0.8169464428457234,0.1481481481481481,global
+CNN1D,DL034,GAP02,30,PP01,balanced,CNN1D_DL034,0.6527497840483731,0.446343779677113,stability
+LSTM,DL014,GAP02,100,PP02,balanced,LSTM_DL014,0.8594122319301033,0.1525773195876288,global
+LSTM,DL008,GAP02,30,PP03,balanced,LSTM_DL008,0.8363277393879566,0.1985294117647058,stability
+InceptionTime,DL029,GAP01,10,PP02,unweighted,InceptionTime_DL029,0.8122665618242579,0.1886120996441281,global|stability

@@ -1,0 +1,10 @@
+topic,description
+Experimental budget,Classical ML and neural searches have different numbers of configurations and effective training budgets.
+Nominal configurations,Some configurations reuse fitted models or differ only by decision threshold; they are not independent repetitions.
+Validation selection,Validation results are used for preliminary selection and therefore are not final unbiased estimates.
+Experiment variability,Original standard deviations are preserved. SKAB_02 contains potentially different ddof conventions; these are excluded from cross-family Pareto selection.
+Matched partitions,"All consolidated results correspond to Scenario B validation with 7,661 observations and seven experiments."
+Restricted neural optimization,"T08 assessed two learning rates, ten fixed epochs and OOF thresholds. This does not constitute an exhaustive search."
+Statistical inference,No statistical significance or causal architectural effect is claimed in T09.
+Final testing,Test observations were not loaded in T09. Prior global descriptive EDA limits strictly blind interpretation.
+Benchmark,Scenario B validation scores do not establish superiority over the official SKAB leaderboard under different evaluation protocols.

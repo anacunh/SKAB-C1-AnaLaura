@@ -1,0 +1,206 @@
+{
+  "session": "SKAB_03",
+  "task": 7,
+  "status": "completed",
+  "scenario": "B",
+  "architectures": 3,
+  "configurations": 102,
+  "matched_configurations": 34,
+  "previous_products_verified": 543,
+  "prediction_files_verified": 204,
+  "predictions_verified": 3005532,
+  "global_results": 204,
+  "experiment_results": 2754,
+  "metrics_reproduced": 1122,
+  "validation_experiments": 7,
+  "training_experiments": 20,
+  "factor_pairs": 267,
+  "best_global_model": "LSTM_DL014",
+  "best_global_F1": 0.8594122319301033,
+  "best_global_F1_macro": 0.8952904052903481,
+  "best_global_FAR_pct": 3.970322839382394,
+  "best_global_MAR_pct": 19.072550486163053,
+  "best_global_experiment_F1_mean": 0.8221214839999368,
+  "best_global_experiment_F1_min": 0.15257731958762888,
+  "best_global_experiment_F1_std": 0.27499215379141523,
+  "best_worst_experiment_model": "CNN1D_DL034",
+  "best_worst_experiment_F1_min": 0.44634377967711303,
+  "classical_reference": {
+    "model": "ML_GAP02_FE09_PP01_RF_unweighted",
+    "F1": 0.9016360331246212,
+    "FAR_pct": 0.9023460998596352,
+    "MAR_pct": 16.529543754674645
+  },
+  "checks": {
+    "previous_products_verified": true,
+    "previous_products_preserved": true,
+    "previous_records_preserved": true,
+    "input_products_preserved": true,
+    "raw_data_hashes_verified": true,
+    "sensor_order_verified": true,
+    "labels_verified": true,
+    "experiment_boundaries_verified": true,
+    "causality_verified": true,
+    "train_validation_disjoint": true,
+    "all_architectures": true,
+    "all_configurations": true,
+    "matched_configurations": true,
+    "all_prediction_files": true,
+    "all_predictions_preserved": true,
+    "all_global_results": true,
+    "all_experiment_results": true,
+    "metrics_reproduced": true,
+    "seven_validation_experiments": true,
+    "all_metrics_finite": true,
+    "factor_analysis_completed": true,
+    "figures_available": true,
+    "test_not_loaded": true
+  },
+  "checks_approved": 23,
+  "checks_total": 23,
+  "products": {
+    "01_Auditoria/SKAB_03_T07_alignment.csv": {
+      "sha256": "852accc71ba04ad96463f9ee4e922ab17184553b0e65a70ea4f116b6e4cd35c7",
+      "size_bytes": 253
+    },
+    "01_Auditoria/SKAB_03_T07_architecture_summary.csv": {
+      "sha256": "d2c50e1de3808a54f6ffa88ae9daef5ee0a601670417825334f863d1640a8989",
+      "size_bytes": 1132
+    },
+    "01_Auditoria/SKAB_03_T07_architecture_wins.csv": {
+      "sha256": "1cb69699be4c1c5cf0dd1cdbd6d47c5bc3cde16a6eba1d1231d1a0c0ba02a597",
+      "size_bytes": 57
+    },
+    "01_Auditoria/SKAB_03_T07_best_by_architecture.csv": {
+      "sha256": "f09712fdd01896b026d0339300aeb25c27d2e4fe662623db15065ac79440a9cd",
+      "size_bytes": 2399
+    },
+    "01_Auditoria/SKAB_03_T07_checks.csv": {
+      "sha256": "0f64519974b0e21886b0a169fd0a1ecd6995a9b8bf3305dbde502f314d4ebc83",
+      "size_bytes": 753
+    },
+    "01_Auditoria/SKAB_03_T07_classical_comparison.csv": {
+      "sha256": "302dfd935728fe68a384a04e8816e65d38d134a533a3aa4e73d3960b1be454c6",
+      "size_bytes": 565
+    },
+    "01_Auditoria/SKAB_03_T07_computational_cost.csv": {
+      "sha256": "afb549a4b7755123e562699549000c1ce55c5d44173375f8011b7a69a7b88dbf",
+      "size_bytes": 6336
+    },
+    "01_Auditoria/SKAB_03_T07_experiment_results.csv": {
+      "sha256": "36d36460f325bcbca04ba01beb682a1b96e6e65f82698b939dc794de12d326f5",
+      "size_bytes": 696756
+    },
+    "01_Auditoria/SKAB_03_T07_experiment_summary.csv": {
+      "sha256": "14777b1103404a70c6ede0051ed6391ebed2d376dcafd16ca5cefcdf42fd812d",
+      "size_bytes": 21077
+    },
+    "01_Auditoria/SKAB_03_T07_factor_pair_summary.csv": {
+      "sha256": "39cb3341700351c746206899988278b4660e978b565e6975c7ca2d4d8a886247",
+      "size_bytes": 4148
+    },
+    "01_Auditoria/SKAB_03_T07_factor_pairs.csv": {
+      "sha256": "5ad9dfec2205fc035fc3bcaae1ede8338fe55b9649cc9dba7fa97d586fcb604a",
+      "size_bytes": 43448
+    },
+    "01_Auditoria/SKAB_03_T07_factor_summary.csv": {
+      "sha256": "dec01c5d07ce7af3a305d84a7783af7b12b0e9ef279eb71ed89467f8c090aa41",
+      "size_bytes": 7986
+    },
+    "01_Auditoria/SKAB_03_T07_global_results.csv": {
+      "sha256": "095894bd6fc09ff57071b15467d33f7489e51c682af8a4375a1fb2ae9044c7bb",
+      "size_bytes": 56042
+    },
+    "01_Auditoria/SKAB_03_T07_matched_comparison.csv": {
+      "sha256": "e9e9d0665d2e7853600359c8fd4b28767f1e9597ba66a1fd878b8aa09c9be406",
+      "size_bytes": 551
+    },
+    "01_Auditoria/SKAB_03_T07_matched_configurations.csv": {
+      "sha256": "01e9d5441211569ce43c333bec92bb71188184b89ece18003aaa6db45f20e142",
+      "size_bytes": 19958
+    },
+    "01_Auditoria/SKAB_03_T07_metric_reproduction.csv": {
+      "sha256": "b6fb33f0f13c1a78d2d9314f9d4f5461aefef5031340b2c7087978dc86270c6c",
+      "size_bytes": 89411
+    },
+    "01_Auditoria/SKAB_03_T07_ranking.csv": {
+      "sha256": "bf9a1adc8e848a63ca0b13fdf34134c100233da0d3581a70743a71e6bffa0dc5",
+      "size_bytes": 62176
+    },
+    "01_Auditoria/SKAB_03_T07_stable_by_architecture.csv": {
+      "sha256": "c96636ff64712583bd1bedbb80e7020afb5d6cd86e99032b7c491bb8cee35a82",
+      "size_bytes": 2406
+    },
+    "03_Modelos/T07_Comparison/figures/SKAB_03_T07_best_models_by_experiment.png": {
+      "sha256": "9a158c916492c0eac4185e03952a78b995e2319dc96d74feb9e669cebde0c325",
+      "size_bytes": 393718
+    },
+    "03_Modelos/T07_Comparison/figures/SKAB_03_T07_best_models_by_experiment.svg": {
+      "sha256": "2b490bcdcd2d159be92ed7c6b4e3b295733955182ec3c5259ccb1c2168ba6b49",
+      "size_bytes": 29324
+    },
+    "03_Modelos/T07_Comparison/figures/SKAB_03_T07_far_mar.png": {
+      "sha256": "208840fc5fbf8b35e74d7f2aff0c25f3bda71f2784dbc096cd00db1430a453c4",
+      "size_bytes": 516879
+    },
+    "03_Modelos/T07_Comparison/figures/SKAB_03_T07_far_mar.svg": {
+      "sha256": "fcdbfd6f32085412fd01b505887e9ce2de34577bca6fc475d4c74f56b9ca3535",
+      "size_bytes": 31592
+    },
+    "03_Modelos/T07_Comparison/figures/SKAB_03_T07_generalization.png": {
+      "sha256": "962b156be3ec02008a10f2b7ea57160d8c6d57cdcd24f54040082184f450c9e2",
+      "size_bytes": 415311
+    },
+    "03_Modelos/T07_Comparison/figures/SKAB_03_T07_generalization.svg": {
+      "sha256": "e3128c58e0478a73821e43c60fa203a3640b537f8b34eaa850918b064a098c51",
+      "size_bytes": 29249
+    },
+    "03_Modelos/T07_Comparison/figures/SKAB_03_T07_global_and_experiment_performance.png": {
+      "sha256": "2501d61ba9e34b7168340868df8fdedb3cf36933bbbd0375d99d8f932e93f0cb",
+      "size_bytes": 173336
+    },
+    "03_Modelos/T07_Comparison/figures/SKAB_03_T07_global_and_experiment_performance.svg": {
+      "sha256": "80668dbaac7dff2b53c822baf16fd753bf7ce6dc95971ccb1f5e062ab0dbb83e",
+      "size_bytes": 10903
+    },
+    "03_Modelos/T07_Comparison/figures/SKAB_03_T07_matched_configuration_heatmap.png": {
+      "sha256": "8c786bb422c568022514cd9eeaebd7ba72967f3303d6f5a0928faf7177b307a8",
+      "size_bytes": 949115
+    },
+    "03_Modelos/T07_Comparison/figures/SKAB_03_T07_matched_configuration_heatmap.svg": {
+      "sha256": "f48fc26b03ca81abccbdc2e770aa786695247c531ca2379cca20301b890eaea4",
+      "size_bytes": 90080
+    },
+    "03_Modelos/T07_Comparison/figures/SKAB_03_T07_window_comparison.png": {
+      "sha256": "1a3165eb9039ad6cfa6d98b4444673a554b5706e15ea9871b1da8b9ca613a1db",
+      "size_bytes": 209642
+    },
+    "03_Modelos/T07_Comparison/figures/SKAB_03_T07_window_comparison.svg": {
+      "sha256": "fd262ee1ab48352111fc4897fbb33ba39cfb23b282b94149b0bfc32c38934778",
+      "size_bytes": 28210
+    },
+    "07_Documentacao/SKAB_03_T07_plan.json": {
+      "sha256": "72b4b3e6bd2b56296758d42e93455e2c764be244e522f1c08cb060a5e121e321",
+      "size_bytes": 3619
+    }
+  },
+  "per_experiment_evaluation_completed": true,
+  "new_models_trained": 0,
+  "test_loaded": false,
+  "final_model_selected": false,
+  "plan_signature": "f2277ec148611901ede0d5a424c69cb42954a1ef278951a4e552b001c30c2ab9",
+  "limitations": [
+    "Validation results are preliminary.",
+    "The experimental grid is not a full factorial design.",
+    "Factor comparisons remain descriptive.",
+    "Screening and refinement budgets differ between configurations.",
+    "Matched configurations do not imply equal actual training epochs.",
+    "Training time is confounded by architecture and hardware.",
+    "CNN1D was trained on CPU; LSTM used CPU and CUDA; InceptionTime used CUDA.",
+    "The InceptionTime implementation is a compact individual network.",
+    "Only seven independent validation experiments are available.",
+    "Formal robustness and uncertainty analyses remain pending.",
+    "The final test partition was not accessed."
+  ],
+  "execution_minutes": 1.2323792530166657
+}

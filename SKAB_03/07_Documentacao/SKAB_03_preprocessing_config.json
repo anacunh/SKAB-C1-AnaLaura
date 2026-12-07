@@ -1,0 +1,63 @@
+{
+  "session": "SKAB_03",
+  "scenario": "B",
+  "preprocessors": {
+    "PP01": "Identity",
+    "PP02": "StandardScaler",
+    "PP03": "RobustScaler"
+  },
+  "fit_split": "train",
+  "fit_observations": 21805,
+  "fit_on_unique_observations": true,
+  "fit_on_overlapping_windows": false,
+  "validation_refitted": false,
+  "padding_in_scaler_fit": false,
+  "padding_after_normalization": 0.0,
+  "mask_channel_index": 8,
+  "input_channels": 9,
+  "tensor_layout": "N,T,C",
+  "dtype": "float32",
+  "clipping_applied": false,
+  "imputation_applied": false,
+  "resampling_applied": false,
+  "augmentation_applied": false,
+  "samples_removed": 0,
+  "samples_added": 0,
+  "test_loaded": false,
+  "scaler_files": {
+    "PP02": "03_Modelos/SKAB_03_PP02_scaler.joblib",
+    "PP03": "03_Modelos/SKAB_03_PP03_scaler.joblib"
+  },
+  "normalized_sensor_files": [
+    {
+      "split": "train",
+      "preprocessing": "PP01",
+      "file": "02_Dados_Preparados/SKAB_03_B_train_PP01_sensors.npy"
+    },
+    {
+      "split": "train",
+      "preprocessing": "PP02",
+      "file": "02_Dados_Preparados/SKAB_03_B_train_PP02_sensors.npy"
+    },
+    {
+      "split": "train",
+      "preprocessing": "PP03",
+      "file": "02_Dados_Preparados/SKAB_03_B_train_PP03_sensors.npy"
+    },
+    {
+      "split": "validation",
+      "preprocessing": "PP01",
+      "file": "02_Dados_Preparados/SKAB_03_B_validation_PP01_sensors.npy"
+    },
+    {
+      "split": "validation",
+      "preprocessing": "PP02",
+      "file": "02_Dados_Preparados/SKAB_03_B_validation_PP02_sensors.npy"
+    },
+    {
+      "split": "validation",
+      "preprocessing": "PP03",
+      "file": "02_Dados_Preparados/SKAB_03_B_validation_PP03_sensors.npy"
+    }
+  ]
+}

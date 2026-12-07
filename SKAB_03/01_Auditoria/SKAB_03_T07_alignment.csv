@@ -1,0 +1,3 @@
+split,samples,experiments,normal,anomalous,raw_hash_verified,sensor_order_verified,labels_verified,experiment_boundaries_verified,causality_verified
+train,21805,20,14176,7629,True,True,True,True,True
+validation,7661,7,4987,2674,True,True,True,True,True

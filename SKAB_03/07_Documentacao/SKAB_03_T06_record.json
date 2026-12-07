@@ -1,0 +1,792 @@
+{
+  "session": "SKAB_03",
+  "task": 6,
+  "architecture": "InceptionTime",
+  "architecture_version": "Masked_InceptionTime_compact_v1",
+  "status": "completed",
+  "scenario": "B",
+  "device": "cuda",
+  "devices_used": [
+    "cuda"
+  ],
+  "initial_configurations": 34,
+  "refined_configurations": 8,
+  "completed_configurations": 34,
+  "total_epochs": 148,
+  "parameters": 123361,
+  "best_model": "InceptionTime_DL029",
+  "best_configuration": "DL029",
+  "best_validation_F1": 0.8122665618242579,
+  "best_validation_F1_macro": 0.8594796414397303,
+  "best_FAR_pct": 6.958091036695408,
+  "best_MAR_pct": 22.73747195213164,
+  "references": {
+    "CNN1D_F1": 0.8169464428457234,
+    "LSTM_F1": 0.8594122319301033,
+    "RandomForest_F1": 0.9016360331246212
+  },
+  "prediction_files": 68,
+  "predictions_preserved": 1001844,
+  "checkpoints": 34,
+  "total_training_minutes": 6.611911781266652,
+  "checks": {
+    "previous_products_verified": true,
+    "previous_products_preserved": true,
+    "previous_records_preserved": true,
+    "prepared_inputs_preserved": true,
+    "all_screening_configurations": true,
+    "all_final_configurations": true,
+    "refinement_completed": true,
+    "checkpoints_available": true,
+    "prediction_files_available": true,
+    "full_prediction_coverage": true,
+    "all_metrics_finite": true,
+    "best_weights_preserved": true,
+    "labels_preserved": true,
+    "probabilities_valid": true,
+    "metrics_reproduced": true,
+    "training_budget_respected": true,
+    "test_not_loaded": true
+  },
+  "checks_approved": 17,
+  "checks_total": 17,
+  "per_experiment_evaluation_completed": false,
+  "test_loaded": false,
+  "final_model_selected": false,
+  "plan_signature": "7e561498d3848c44102b755ce867cac71a263b915e1350e1635ee359277d01dd",
+  "products": {
+    "01_Auditoria/SKAB_03_InceptionTime_checks.csv": {
+      "sha256": "399b463b5e041f90bc259a91b197f6fd9819ee6f5ab08c2e76c3794ac734bd41",
+      "size_bytes": 574
+    },
+    "01_Auditoria/SKAB_03_InceptionTime_ranking.csv": {
+      "sha256": "f0e7b7d11fab3c66f44dcb0c81073cbad16bad687a5e480b1bc2ad9dfb9d9317",
+      "size_bytes": 13930
+    },
+    "01_Auditoria/SKAB_03_InceptionTime_refinement.csv": {
+      "sha256": "a7027807e9a8bcaf2d7edd32b2b124633d7d19dbc246ede0c65ed8d780e86b86",
+      "size_bytes": 913
+    },
+    "01_Auditoria/SKAB_03_InceptionTime_screening.csv": {
+      "sha256": "c400e15b4bb066392f0276b1c93b2705a2a847950bc1b08b4226488f4ce5abaa",
+      "size_bytes": 3480
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL001.pt": {
+      "sha256": "f8c13c0936be32ca26e6a68d31dbf718d52566b6c62f1ff8710ab5c5c5ddfb5f",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL002.pt": {
+      "sha256": "fc192fc1ebb2349c6886bc121d18ec04a6118075ef4515b5f049110cd4e3729d",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL003.pt": {
+      "sha256": "f364bc265ecf6f4b20ce3659a20fcb4f6327b95b5ca03f5d9ff44f01d36fe11b",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL004.pt": {
+      "sha256": "fa7f2f1435be44b43f24a6a41c6096d7016ceb87fddb267c46091b0ec65ca04b",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL005.pt": {
+      "sha256": "112aa685cf1df2f0726e7816a1fef21475bf05062cbe92556d316399562bd727",
+      "size_bytes": 2072407
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL006.pt": {
+      "sha256": "c10579138799fb955730289f59382a4af94d8d53b09b84dfd0053c4f14d9d7a8",
+      "size_bytes": 2072407
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL007.pt": {
+      "sha256": "36d2c894ebb45f07e574ac323fd48df8f378a2cbfae5d11ac46720e2a671c153",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL008.pt": {
+      "sha256": "ec9ae635346090527a93ee56511533433d75ba7a3a6fa2834da4298c95c4bb94",
+      "size_bytes": 2072279
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL009.pt": {
+      "sha256": "4bc4a2557ef74e33cbbad3b134e382afb294c9e4dc82e60a5a0e2b8551c83577",
+      "size_bytes": 2073431
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL010.pt": {
+      "sha256": "b90c6ae49047373b7b81128692b10156b166ec2da3ae10e21186ef6a9513a3f6",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL011.pt": {
+      "sha256": "acef85465c283593c790747eb390cbced071ae404c4c2e630b87f248b4ad2b45",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL012.pt": {
+      "sha256": "d9bba934d5bc9bdca945fc437bd7157c6155f5bd4ac07a5426bd0b86bb862365",
+      "size_bytes": 2072663
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL013.pt": {
+      "sha256": "9c98de37620260939ab66097d5c8db2fe362f64316ad138b6e7722f98396146b",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL014.pt": {
+      "sha256": "b4d8d7e71912b75c0fa732de2fe266c4bbe5f4d743406169aa23501f902e85b2",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL015.pt": {
+      "sha256": "e7743900556baf2435b497252026c9d3d5a01f7b6de43ec1a9282fa245b43558",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL016.pt": {
+      "sha256": "c55b0ca220e27794ec6b02e96cb8093dd0bb54471ecc5342978c4856223bb45c",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL017.pt": {
+      "sha256": "09776665c8bc524e2ee4c160ef20e6d63e35c496c4381954a14615ddacd0e670",
+      "size_bytes": 2072407
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL018.pt": {
+      "sha256": "8e729afbcb47e77ae8cd491232e578a3de568337e50b7047ec03a84358ff9fa9",
+      "size_bytes": 2072407
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL019.pt": {
+      "sha256": "adb7bf56bd14869d6ba19574580f0044668a76d091c0fc27a08b0481fb9cf058",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL020.pt": {
+      "sha256": "1836d3f8de6cdddb6929dbb208c6ca8745f88b1f9e137f067b3da5e873c79cfd",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL021.pt": {
+      "sha256": "b7134f5d3d36c74d77daaba04724825e2b470e965b2714435d563192f33a9a72",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL022.pt": {
+      "sha256": "5dc9af11b7578b06aefd0870045ab1887e67800817ca0e321118977810b7792f",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL023.pt": {
+      "sha256": "478aad7b48bfec1887944a101f1b7ff125d4b793ff4a6f86e61ae7f50e2e6196",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL024.pt": {
+      "sha256": "2d597facf669a9c1bae48d042dd171b4c6a767a87ba8e091271940bf519a6501",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL025.pt": {
+      "sha256": "281a9194821f0d9d70c492b8010df9edc90ceba8ad42489e9e2b516ba2703085",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL026.pt": {
+      "sha256": "c4714ba5ab666dea1717fe9d4f65206abf8cf22fa7670e8ce8f8c253d3a30461",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL027.pt": {
+      "sha256": "a4cfe2f0880cfc0383d3e825e5f0eaaa9b4fbc2e2905d11306c717b289320ba1",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL028.pt": {
+      "sha256": "816d497582daded34670c76cb1d8864d1a85193c108cd70970d5d6792fc83de8",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL029.pt": {
+      "sha256": "18cc5448c50a98ed620e9aaecdc2f7f9db99dba70bd301ce8f7c50fd2b371600",
+      "size_bytes": 2072855
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL030.pt": {
+      "sha256": "f499f84193932909e0aa51250f00b40b65eadca0869357d6bbd1d08ca29fc4cb",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL031.pt": {
+      "sha256": "12d32d1bd5b69d0a07570a6ae7ca21986d50d514bf62e7c24c0e4061228a04d8",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL032.pt": {
+      "sha256": "20307aff96a647f1612e501ea6babc6f93d4c49f75e5d7442abe5c2856b8ac16",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL033.pt": {
+      "sha256": "c7e8b56284efc790414fec3f6ce60a6a726ac73510d23fa35139dd6443c9d546",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/checkpoints/DL034.pt": {
+      "sha256": "ccf4ead6a1bfedeffb8da7ba47a6c4178b30c02ce1e952e9984296c5aff2b859",
+      "size_bytes": 2071767
+    },
+    "03_Modelos/T06_InceptionTime/figures/SKAB_03_InceptionTime_far_mar.png": {
+      "sha256": "2a51fbe6a28574c82b534acfac17fa3a2a9a957383a3af9f6e6baff469469112",
+      "size_bytes": 312427
+    },
+    "03_Modelos/T06_InceptionTime/figures/SKAB_03_InceptionTime_far_mar.svg": {
+      "sha256": "cd03f420d79cb5cb7685c59a8b4cb0528a5e3be9932ed9584666c625b3ed9c15",
+      "size_bytes": 32785
+    },
+    "03_Modelos/T06_InceptionTime/figures/SKAB_03_InceptionTime_learning_curve.png": {
+      "sha256": "99d21785f6322714305dc32e82dd01d3d3921823bb7f0578ae223ae134e8e7c9",
+      "size_bytes": 202269
+    },
+    "03_Modelos/T06_InceptionTime/figures/SKAB_03_InceptionTime_learning_curve.svg": {
+      "sha256": "dea66d4131d6c3c28dc0e2b334f70f7945a220855ce835e4748044b6f6ea75f0",
+      "size_bytes": 15985
+    },
+    "03_Modelos/T06_InceptionTime/figures/SKAB_03_InceptionTime_ranking.png": {
+      "sha256": "e1d26dd87af72a405d5844827825dbda9e277f851bf3b9e638275cb3dbb6aa0a",
+      "size_bytes": 241279
+    },
+    "03_Modelos/T06_InceptionTime/figures/SKAB_03_InceptionTime_ranking.svg": {
+      "sha256": "e2359df230e9ff5d7672f7584ac6ea97f85e71dacea7f54b8ca4fb3a25007325",
+      "size_bytes": 16876
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL001_train.csv": {
+      "sha256": "7573f2c75d0c59ec518595ef7a902cfaa53f9773f0f360911b16bc5046d21359",
+      "size_bytes": 439515
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL001_validation.csv": {
+      "sha256": "d00e01d2cccd8d0c34619d0325a13e4d10b507537d89943707601807e37f1b0d",
+      "size_bytes": 149569
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL002_train.csv": {
+      "sha256": "f4ddefff28599411fa895eb17985160b1aef7e17603d7330237c96040110f4a9",
+      "size_bytes": 441583
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL002_validation.csv": {
+      "sha256": "87e2448fb6b97ee54805754ad6f61c6a0617651662080da2c2df689c3a24ff07",
+      "size_bytes": 149149
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL003_train.csv": {
+      "sha256": "0f1f8cffe3dea7ee251ea150d67e03cfb9e02e7f99078faf909aad0157454d48",
+      "size_bytes": 441586
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL003_validation.csv": {
+      "sha256": "6722d5c212989f0cf40d1b67af553eda2ca3c70b2cc37724500219217ec92663",
+      "size_bytes": 149435
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL004_train.csv": {
+      "sha256": "32e2c18513993055218948301807c2d2aca6a20a03584b452029de3b10724791",
+      "size_bytes": 440518
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL004_validation.csv": {
+      "sha256": "a10a3b4945b9de622859266160dc7740f0ed81c199280083e8320051f620247d",
+      "size_bytes": 149734
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL005_train.csv": {
+      "sha256": "26369b8946f37872ae8ab13948d76dd2ceed56dfeee59f491be978ae171528df",
+      "size_bytes": 460250
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL005_validation.csv": {
+      "sha256": "58230db64a73bc217cdd257e56abcfbfe21be602fa27f774cb19a685aa4ede3f",
+      "size_bytes": 156396
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL006_train.csv": {
+      "sha256": "016f1d898b938aa85d271cfdaf3061dae4448954333c0647a555a6c1c5c13c5d",
+      "size_bytes": 457292
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL006_validation.csv": {
+      "sha256": "b2a83321b1f3cf03254c3ec7446064b720f18fa76fda0e770078c523692197ce",
+      "size_bytes": 153468
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL007_train.csv": {
+      "sha256": "45c55292d797e7ffec156e21a245b1dfd61d56cc42a2a707ebe6401cc88e45e1",
+      "size_bytes": 475805
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL007_validation.csv": {
+      "sha256": "0351afbe8bf480f0a4a3040faea4b1f2a43a6a34f4313d22feb6b7c8d377969c",
+      "size_bytes": 161806
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL008_train.csv": {
+      "sha256": "fb00632fd5a2c7cee0d57eb8632d2fe2afd2245edda984a95777d8ecfd6fe389",
+      "size_bytes": 451918
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL008_validation.csv": {
+      "sha256": "fa0d895a243cd723de3580819cb159b9263ed4a5a30435d3656d7b31001a6560",
+      "size_bytes": 153376
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL009_train.csv": {
+      "sha256": "e4921c816447b00144c7f910d0b823720d23ae45b714d37d0c27dd26e7aaaa29",
+      "size_bytes": 478283
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL009_validation.csv": {
+      "sha256": "a219af4abb3bb9eca591f629b1f6a1e7ab954879756e0f7df500d3fe8bc7309b",
+      "size_bytes": 159689
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL010_train.csv": {
+      "sha256": "e0becefddcc6d951076454eadbe54e1a5367f848203fb7678480e077eb664843",
+      "size_bytes": 457111
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL010_validation.csv": {
+      "sha256": "f29b6c55e9b0eca1ac573261c47c57746b4d9eecec0d57125333263974fe9d5b",
+      "size_bytes": 153835
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL011_train.csv": {
+      "sha256": "d1f383b68da2b94e1d752ad7a232793753501086af31a0e423a6b382911a568f",
+      "size_bytes": 479202
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL011_validation.csv": {
+      "sha256": "6ab1d56373472837288224d8e8ca3f930a390119af3fff224aaf8f3483aa3a70",
+      "size_bytes": 160494
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL012_train.csv": {
+      "sha256": "4b109d23e4cce24b2d9540e55aa44d6a2fdf799439a4c63bb2003e8d8a12a4ba",
+      "size_bytes": 477797
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL012_validation.csv": {
+      "sha256": "ef8bdd4b8b4f7cc0a5142f8190ea4ab8e0b46a6eca5021b0c393b004891f2720",
+      "size_bytes": 162335
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL013_train.csv": {
+      "sha256": "eb1c8a62e7c91737a063d86cecc6f06f4671f85f3785eda528114957fb092a5c",
+      "size_bytes": 464592
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL013_validation.csv": {
+      "sha256": "5a7eb3d2b63dca5fb36cba5f5b5e309ad41d08a49e7c5eac717368a2c7c14564",
+      "size_bytes": 156664
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL014_train.csv": {
+      "sha256": "3a9e1cfcec5fd359584c06f9170fd29a20488435eb75baf98fc5d7f5ef2ecebb",
+      "size_bytes": 452698
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL014_validation.csv": {
+      "sha256": "a3e122bd26223f059df84896733d71b5e133938ecbb3ff33064e7e24b16e4de9",
+      "size_bytes": 154386
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL015_train.csv": {
+      "sha256": "c640ca147daac4b59d84d6b96e810e8e6120545a63ac6be03b429eb34fd22561",
+      "size_bytes": 477549
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL015_validation.csv": {
+      "sha256": "02576b24dfe926198abc2751249e05dfc455222a056500f2888968970e59459e",
+      "size_bytes": 160753
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL016_train.csv": {
+      "sha256": "620aa079b4445159831009b6c843a32cd912cfb4dda16950112e124d9e703fa5",
+      "size_bytes": 475165
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL016_validation.csv": {
+      "sha256": "c3356891b5eeb25af886a76ac4028101c6053271c8f3bb4fbef787bc47dc71f8",
+      "size_bytes": 159456
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL017_train.csv": {
+      "sha256": "26369b8946f37872ae8ab13948d76dd2ceed56dfeee59f491be978ae171528df",
+      "size_bytes": 460250
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL017_validation.csv": {
+      "sha256": "e830a0a0b0a64f8d0f18340c8196fa91b59b10a56a9a0e3265ee7367c05ec011",
+      "size_bytes": 156352
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL018_train.csv": {
+      "sha256": "016f1d898b938aa85d271cfdaf3061dae4448954333c0647a555a6c1c5c13c5d",
+      "size_bytes": 457292
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL018_validation.csv": {
+      "sha256": "1fbd9aae5d60e048d29f38fef095b3fc84814e839da087ed75088810895304ae",
+      "size_bytes": 153232
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL019_train.csv": {
+      "sha256": "45c55292d797e7ffec156e21a245b1dfd61d56cc42a2a707ebe6401cc88e45e1",
+      "size_bytes": 475805
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL019_validation.csv": {
+      "sha256": "d563c6e29311e8b97a5014615ffd1532faa9811f6ab031b082705dc800849e66",
+      "size_bytes": 160659
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL020_train.csv": {
+      "sha256": "fb00632fd5a2c7cee0d57eb8632d2fe2afd2245edda984a95777d8ecfd6fe389",
+      "size_bytes": 451918
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL020_validation.csv": {
+      "sha256": "fc3f45bb9824e2703fea474639886167cc275ba293cdcf6dec7b6b6c3bc918a2",
+      "size_bytes": 153335
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL021_train.csv": {
+      "sha256": "d3b1053d830d35cebcfd937f52e9efea8de142fa4b69bad83b60af08f10625ae",
+      "size_bytes": 477499
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL021_validation.csv": {
+      "sha256": "1e3936f4392d0da3d457bb25e1201cee028d2457715d0801e66cf38a3cbdefef",
+      "size_bytes": 159538
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL022_train.csv": {
+      "sha256": "e0becefddcc6d951076454eadbe54e1a5367f848203fb7678480e077eb664843",
+      "size_bytes": 457111
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL022_validation.csv": {
+      "sha256": "52224e78f73aad949e6ab82ee79c143bd6162555d1f124f3dc499be3278a18c8",
+      "size_bytes": 153786
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL023_train.csv": {
+      "sha256": "d1f383b68da2b94e1d752ad7a232793753501086af31a0e423a6b382911a568f",
+      "size_bytes": 479202
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL023_validation.csv": {
+      "sha256": "a405a8baa39ba6cbe4b4c0430fe59d77243123cb9dfae5d8810a30176111e356",
+      "size_bytes": 159406
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL024_train.csv": {
+      "sha256": "de4f36f5a45437d9eeb65c19cc683aee688280c5512dcefa2bab3275675daacc",
+      "size_bytes": 474604
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL024_validation.csv": {
+      "sha256": "7f52a805d010e2bccbf551b35c77c35121af6b02403e3f45576ca7a3798a4b68",
+      "size_bytes": 157427
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL025_train.csv": {
+      "sha256": "eb1c8a62e7c91737a063d86cecc6f06f4671f85f3785eda528114957fb092a5c",
+      "size_bytes": 464592
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL025_validation.csv": {
+      "sha256": "0fb0a8127c212715ff8759269dc28bad952d98f5d3bbf6cd91c39ccaf58aed02",
+      "size_bytes": 155595
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL026_train.csv": {
+      "sha256": "3a9e1cfcec5fd359584c06f9170fd29a20488435eb75baf98fc5d7f5ef2ecebb",
+      "size_bytes": 452698
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL026_validation.csv": {
+      "sha256": "1aba9ef6fd8093982635ba6beec939bb1df8bd2d195e4e5dd175055feb85d0af",
+      "size_bytes": 154253
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL027_train.csv": {
+      "sha256": "c640ca147daac4b59d84d6b96e810e8e6120545a63ac6be03b429eb34fd22561",
+      "size_bytes": 477549
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL027_validation.csv": {
+      "sha256": "5793d77ff27c949a10bb40f6833f38c41716e84e1d45756862510be8be3eb982",
+      "size_bytes": 160650
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL028_train.csv": {
+      "sha256": "620aa079b4445159831009b6c843a32cd912cfb4dda16950112e124d9e703fa5",
+      "size_bytes": 475165
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL028_validation.csv": {
+      "sha256": "394bad274afe1f99dd1f830549f17f8712ab2eab955e756d23eff14da7a6bac3",
+      "size_bytes": 157963
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL029_train.csv": {
+      "sha256": "abc9b21b179b9f2cda0ee4f2171fa02e397274e029469d1a7f6a110c09f263a2",
+      "size_bytes": 453000
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL029_validation.csv": {
+      "sha256": "358a19a1d1b143bb0d0ab5723603e050f219631377ab51d92247f3fa85ed8aba",
+      "size_bytes": 150773
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL030_train.csv": {
+      "sha256": "29d230611873d745997e648e46d6225755cb5c60124becd0a40d5b253c37893b",
+      "size_bytes": 440721
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL030_validation.csv": {
+      "sha256": "0e09a89e6a1c2cc6befaa17775dc9e4867bbe259f91b1af05bfc0137fcfbf060",
+      "size_bytes": 150642
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL031_train.csv": {
+      "sha256": "f1529dfbdd6a0cdaec3e89852331a8a08118f3b5138d389139757700ab0b30f6",
+      "size_bytes": 440482
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL031_validation.csv": {
+      "sha256": "ebe944f7d888a9a51166dcf459196d2fe389574a1ba2fc22924afc3810c3ff1f",
+      "size_bytes": 148910
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL032_train.csv": {
+      "sha256": "4735a6179ac4107b0666b1a22360ca14994d323fa71b5afe7e7199de674319f1",
+      "size_bytes": 441012
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL032_validation.csv": {
+      "sha256": "71ae76fb128e560e199baf08dc4cd7e93811829e91948873f1dfc53a2c3dff5b",
+      "size_bytes": 148518
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL033_train.csv": {
+      "sha256": "5803754ff277d8b269d6741618d0bfe0e7a856b7fe93ddfd39691abfd9394bec",
+      "size_bytes": 465341
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL033_validation.csv": {
+      "sha256": "3296eded9263c5c9bb1cacd333ab26eb9aebf1dbb758172c97796e2808407994",
+      "size_bytes": 157535
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL034_train.csv": {
+      "sha256": "a116c68b944fce1b588c18524279ec631e92308b930d8577acfd0b406b3962df",
+      "size_bytes": 433397
+    },
+    "03_Modelos/T06_InceptionTime/predictions/DL034_validation.csv": {
+      "sha256": "08abc302dd54b68cf4da454804630c17acb6ceb38a97df3bc3832b28bbe1028d",
+      "size_bytes": 147975
+    },
+    "03_Modelos/T06_InceptionTime/results/DL001_history.csv": {
+      "sha256": "8a90c0dec190a852b1b676234c48055bf760aaffdf4e07aeab61678036f9a09b",
+      "size_bytes": 460
+    },
+    "03_Modelos/T06_InceptionTime/results/DL001_result.json": {
+      "sha256": "8b321463e92c115da953862604c132cf8f67dd8587bb744cf7f56ec7c84c4900",
+      "size_bytes": 960
+    },
+    "03_Modelos/T06_InceptionTime/results/DL002_history.csv": {
+      "sha256": "f605e038671914a853184d26fb621c959cfc766d59a809171691b8eed8a7195f",
+      "size_bytes": 458
+    },
+    "03_Modelos/T06_InceptionTime/results/DL002_result.json": {
+      "sha256": "004bfeddedb15c5ded83f30c137773a0b785ffadd64c9e3bad10bf5335d06433",
+      "size_bytes": 972
+    },
+    "03_Modelos/T06_InceptionTime/results/DL003_history.csv": {
+      "sha256": "0fb81a3cad85141be4e17f285986c907fd9aa7a2b66f75977f9c414e4ac2fa47",
+      "size_bytes": 457
+    },
+    "03_Modelos/T06_InceptionTime/results/DL003_result.json": {
+      "sha256": "17b3cef8e07c8b90002376c3555e1d492aebb10c181a6a9c2908d7c520e6f958",
+      "size_bytes": 958
+    },
+    "03_Modelos/T06_InceptionTime/results/DL004_history.csv": {
+      "sha256": "7a7f958bf9b20f36b5f8b913511893c719b3408ffef93c1fa9fd676f9ea1e158",
+      "size_bytes": 459
+    },
+    "03_Modelos/T06_InceptionTime/results/DL004_result.json": {
+      "sha256": "698f9f019e03fd80dc9a188c1321d14e990b07024cf6832678b0d75d6c0baad7",
+      "size_bytes": 971
+    },
+    "03_Modelos/T06_InceptionTime/results/DL005_history.csv": {
+      "sha256": "103ed62823812db2851f0e62010a524d5d3a22eae34589c24127a3c595acbcb8",
+      "size_bytes": 943
+    },
+    "03_Modelos/T06_InceptionTime/results/DL005_result.json": {
+      "sha256": "d8da72c1ad4cf554b437a042436670f77ce27c056d6bba4aa0358353a059c6ea",
+      "size_bytes": 959
+    },
+    "03_Modelos/T06_InceptionTime/results/DL006_history.csv": {
+      "sha256": "20f1e8d27138ad15cff1a02664ccf914ded6b983766756b0f6d06a35d4112f0a",
+      "size_bytes": 938
+    },
+    "03_Modelos/T06_InceptionTime/results/DL006_result.json": {
+      "sha256": "afdada100675b479a46479ab06e1225f148527bd2524107d2164a0a94d52961a",
+      "size_bytes": 969
+    },
+    "03_Modelos/T06_InceptionTime/results/DL007_history.csv": {
+      "sha256": "63e7fc72ea5958efef8cae8a6c55542b7258019b97050a41f72c25e3ec143ae3",
+      "size_bytes": 460
+    },
+    "03_Modelos/T06_InceptionTime/results/DL007_result.json": {
+      "sha256": "3cd5f25ac1fa50037552aa12519dde50a3ef84c4b50ef37b1e1d83b00ed10622",
+      "size_bytes": 957
+    },
+    "03_Modelos/T06_InceptionTime/results/DL008_history.csv": {
+      "sha256": "c26ea656122ae2db3384de3d9457b2d090e4f3901db1d2c52f6ff56f7f534155",
+      "size_bytes": 822
+    },
+    "03_Modelos/T06_InceptionTime/results/DL008_result.json": {
+      "sha256": "5d81d2717328849074e2a2ea2bf73934295281f3cfdd81d7ab1244935e69a8e7",
+      "size_bytes": 965
+    },
+    "03_Modelos/T06_InceptionTime/results/DL009_history.csv": {
+      "sha256": "ad0a5800c9a71a2af13128f38f522b062dc0ed8f568f5050b8f3a48c1b76a070",
+      "size_bytes": 2028
+    },
+    "03_Modelos/T06_InceptionTime/results/DL009_result.json": {
+      "sha256": "410df894acd69048713875df38d4eba3b7d1857a0106cc0d14ac975ac8fedb94",
+      "size_bytes": 958
+    },
+    "03_Modelos/T06_InceptionTime/results/DL010_history.csv": {
+      "sha256": "d64a016a288a561235c1b2c47ff6b9f0b4c82e615dd1d807134bdd4d08b7f5ce",
+      "size_bytes": 459
+    },
+    "03_Modelos/T06_InceptionTime/results/DL010_result.json": {
+      "sha256": "9d8d56529dd5868ee44c28fb45b5fcdd2b697d574cf211a5e2dbb4d0e3a63e86",
+      "size_bytes": 966
+    },
+    "03_Modelos/T06_InceptionTime/results/DL011_history.csv": {
+      "sha256": "9fb02ba93cc75ec5e2b02ad4d615093b3fd2ccf23a157f9eb5ccb00a6139529a",
+      "size_bytes": 456
+    },
+    "03_Modelos/T06_InceptionTime/results/DL011_result.json": {
+      "sha256": "b777b7f8e6148461d1d866c78d8b94b5fa4fd04f3ad3484691ffe49fb1a87e06",
+      "size_bytes": 957
+    },
+    "03_Modelos/T06_InceptionTime/results/DL012_history.csv": {
+      "sha256": "8ccbb9122aa9be618cfb1b3b6830b22fb312aa28121b0f596c231735c3d00a02",
+      "size_bytes": 1193
+    },
+    "03_Modelos/T06_InceptionTime/results/DL012_result.json": {
+      "sha256": "0743568827657c47b91e341f43013d29cf50760bf55d3e672755f26c10c6dda3",
+      "size_bytes": 968
+    },
+    "03_Modelos/T06_InceptionTime/results/DL013_history.csv": {
+      "sha256": "783bea519c04833f70f296f4620a3271d12597d16a3fb47f7c2e814292669836",
+      "size_bytes": 458
+    },
+    "03_Modelos/T06_InceptionTime/results/DL013_result.json": {
+      "sha256": "5881d8a3d0a7edf10bc6a08cb25200f4adaed4f1323c4ecee78262065c90ca06",
+      "size_bytes": 955
+    },
+    "03_Modelos/T06_InceptionTime/results/DL014_history.csv": {
+      "sha256": "6983d507382cc3f5b000edbccc59972f19a53dc2ac31f9c7c3240b3865fbc6c8",
+      "size_bytes": 462
+    },
+    "03_Modelos/T06_InceptionTime/results/DL014_result.json": {
+      "sha256": "cf8308e12c3c71d437986b6c085d899c07a5b53b56cfdfd22e04eb2fde768dea",
+      "size_bytes": 971
+    },
+    "03_Modelos/T06_InceptionTime/results/DL015_history.csv": {
+      "sha256": "978e2e7b817054f9851d490a05f32d909f2bba6f5b37fae1d08941ecc3dfe77a",
+      "size_bytes": 456
+    },
+    "03_Modelos/T06_InceptionTime/results/DL015_result.json": {
+      "sha256": "ce70090005f95f3556d122dcdc5922872ed13d079040039abe962a3c276d3616",
+      "size_bytes": 954
+    },
+    "03_Modelos/T06_InceptionTime/results/DL016_history.csv": {
+      "sha256": "ad0257c205a5f92f98a6867d8574534ddc1c40d63ec3668040e3297f94f1c8ed",
+      "size_bytes": 462
+    },
+    "03_Modelos/T06_InceptionTime/results/DL016_result.json": {
+      "sha256": "050cbcba96f3c78d41c38971fb22ecc1f2ae5267b7700a4532c8c4b4f96efd6a",
+      "size_bytes": 967
+    },
+    "03_Modelos/T06_InceptionTime/results/DL017_history.csv": {
+      "sha256": "060ae0020c9c16d546a6f77523c1a6c2dea8c07430159955579a1765b85d8e56",
+      "size_bytes": 940
+    },
+    "03_Modelos/T06_InceptionTime/results/DL017_result.json": {
+      "sha256": "2764be3f5b1aa63079165a28e4ea43998397329aacfcfb62059f9e9d254f91e6",
+      "size_bytes": 956
+    },
+    "03_Modelos/T06_InceptionTime/results/DL018_history.csv": {
+      "sha256": "cdbf5c7c467aa8472fe2b04804ad3917c1e2c9e933872ffe3d9b8bc6b47ddf74",
+      "size_bytes": 939
+    },
+    "03_Modelos/T06_InceptionTime/results/DL018_result.json": {
+      "sha256": "8b2ddf04556f094c65c84fa7e16cc99995d755dfc20d21567210e731598714e0",
+      "size_bytes": 968
+    },
+    "03_Modelos/T06_InceptionTime/results/DL019_history.csv": {
+      "sha256": "2b1555930b00c842bc738ff2731873a1e7e5298d5d8d4b4b0f26dd1cbd42fdd4",
+      "size_bytes": 457
+    },
+    "03_Modelos/T06_InceptionTime/results/DL019_result.json": {
+      "sha256": "d8ca33265d074b0eb7d2e8b3f1f5d63bdf36241f1985c32894e122590a98a1ab",
+      "size_bytes": 955
+    },
+    "03_Modelos/T06_InceptionTime/results/DL020_history.csv": {
+      "sha256": "f93c3ec717a303fd880118d176b19383b8c272d9c6f180526f9095b97708a8b1",
+      "size_bytes": 459
+    },
+    "03_Modelos/T06_InceptionTime/results/DL020_result.json": {
+      "sha256": "cce7b2eda8a6f7012f545bc583f9cb928dc7ba3c7a238301be51dbab39fd546b",
+      "size_bytes": 969
+    },
+    "03_Modelos/T06_InceptionTime/results/DL021_history.csv": {
+      "sha256": "b63f3a9ced7015d44d4302b455ac3af4b2837144a6c9e33be30f705dc2b4fc68",
+      "size_bytes": 461
+    },
+    "03_Modelos/T06_InceptionTime/results/DL021_result.json": {
+      "sha256": "472c7580b0fd198cb17cc59e25615fcb938c698ef45cae55af9e1e1cdbc8debc",
+      "size_bytes": 959
+    },
+    "03_Modelos/T06_InceptionTime/results/DL022_history.csv": {
+      "sha256": "c5f297d857c2abab19b62a8d04c86df76a837655d7f18b54e794e673eb75b274",
+      "size_bytes": 456
+    },
+    "03_Modelos/T06_InceptionTime/results/DL022_result.json": {
+      "sha256": "410ad773537acd8dfb4f3737b5cca189c78a00a0ff124d9c3efcdfac739b495c",
+      "size_bytes": 958
+    },
+    "03_Modelos/T06_InceptionTime/results/DL023_history.csv": {
+      "sha256": "fe13d56eac1e108c93417e3e0efb0ecdf1dc13478041e49e7c2c29ce9302a900",
+      "size_bytes": 460
+    },
+    "03_Modelos/T06_InceptionTime/results/DL023_result.json": {
+      "sha256": "e9396b437fcd0ab97db0800e337cdd3293d03cf77cb6a119494e62ec2ca899fd",
+      "size_bytes": 956
+    },
+    "03_Modelos/T06_InceptionTime/results/DL024_history.csv": {
+      "sha256": "61f0b4c10cca96aa5353064f2e626d33dda30398f4012528574354b873e38932",
+      "size_bytes": 459
+    },
+    "03_Modelos/T06_InceptionTime/results/DL024_result.json": {
+      "sha256": "5b6922d400feceab2bee5a347ee14762043d75e9e8b6d253063a6b6b10ae336b",
+      "size_bytes": 971
+    },
+    "03_Modelos/T06_InceptionTime/results/DL025_history.csv": {
+      "sha256": "72d63cf47a1280bfbe2653b53c356a7cf773b67178a8f3972e873736ec1e8fbd",
+      "size_bytes": 460
+    },
+    "03_Modelos/T06_InceptionTime/results/DL025_result.json": {
+      "sha256": "dcb9d111030e029c9cf6f67ecf98275e69c0fa4a1ea4714b1223faaf1803d72f",
+      "size_bytes": 958
+    },
+    "03_Modelos/T06_InceptionTime/results/DL026_history.csv": {
+      "sha256": "b6820ac6ac1d64e056bc08fafb580b8bb6dc48288f4d34c9263bd4c8fbd31f3e",
+      "size_bytes": 462
+    },
+    "03_Modelos/T06_InceptionTime/results/DL026_result.json": {
+      "sha256": "374b5d03272ab3b8b54dc95b544b79932604667383fc765bed30d16ebcf9c57d",
+      "size_bytes": 972
+    },
+    "03_Modelos/T06_InceptionTime/results/DL027_history.csv": {
+      "sha256": "fdacb2201929766084febd5890151a59af4f705c2383726f1ed8e813c8834b82",
+      "size_bytes": 455
+    },
+    "03_Modelos/T06_InceptionTime/results/DL027_result.json": {
+      "sha256": "584ab3eff2cc3d8e3ddad23f93babcedd1e9333d28b9c847586dd019a99d39b0",
+      "size_bytes": 954
+    },
+    "03_Modelos/T06_InceptionTime/results/DL028_history.csv": {
+      "sha256": "36a5e38eff6ac10b9a5eabac0df004c0b94e49e58121df4f28ae6556ce5f7c22",
+      "size_bytes": 460
+    },
+    "03_Modelos/T06_InceptionTime/results/DL028_result.json": {
+      "sha256": "20c7105d5b17115f0319daac0145ecb5172b7e324045b8bb4d397ffe7b9433c9",
+      "size_bytes": 968
+    },
+    "03_Modelos/T06_InceptionTime/results/DL029_history.csv": {
+      "sha256": "da02ad47f56aaf52b5b34f6d941db4e56a2618f65197be9ed3a8c381b7c1a7a2",
+      "size_bytes": 1423
+    },
+    "03_Modelos/T06_InceptionTime/results/DL029_result.json": {
+      "sha256": "e6a01f7b7f93b8d7231e239bdd8a6d6b5796d282f27fa62c12ea8b9308662ee1",
+      "size_bytes": 954
+    },
+    "03_Modelos/T06_InceptionTime/results/DL030_history.csv": {
+      "sha256": "5d3f72bab1e89e9c09d233cac0a8b3492e253a12994d405b48818222286da49c",
+      "size_bytes": 460
+    },
+    "03_Modelos/T06_InceptionTime/results/DL030_result.json": {
+      "sha256": "758f9c7fddb911776957a5307935b09e8f507d25534854dbaebcf92e86ab1d1e",
+      "size_bytes": 970
+    },
+    "03_Modelos/T06_InceptionTime/results/DL031_history.csv": {
+      "sha256": "82bd4dbb2533a2fd375bc5418faa59132fbfbfd279477ab0d9361d237a5a41b6",
+      "size_bytes": 460
+    },
+    "03_Modelos/T06_InceptionTime/results/DL031_result.json": {
+      "sha256": "b0189e43821463ace1a4af48098d61eac69fca7bd761e4b77d23c06572bc37bc",
+      "size_bytes": 958
+    },
+    "03_Modelos/T06_InceptionTime/results/DL032_history.csv": {
+      "sha256": "89dded66f62a96f8ca349f64a8be9e513abcfb4155df1e63fcf0b003608c60eb",
+      "size_bytes": 459
+    },
+    "03_Modelos/T06_InceptionTime/results/DL032_result.json": {
+      "sha256": "997d0817fa38446338511c4daa4d145ae3a12642ce166d60d0b37643fd0ee1a5",
+      "size_bytes": 968
+    },
+    "03_Modelos/T06_InceptionTime/results/DL033_history.csv": {
+      "sha256": "39828361e1b13a5093be1f67958263f54742533fb23eac7f23132276a7fdd76a",
+      "size_bytes": 458
+    },
+    "03_Modelos/T06_InceptionTime/results/DL033_result.json": {
+      "sha256": "f82b1ba67162c501f3f060498aca982ed83b731c73298e151bca391da62ed239",
+      "size_bytes": 959
+    },
+    "03_Modelos/T06_InceptionTime/results/DL034_history.csv": {
+      "sha256": "071ea3d66a4d455f3d73a80637a1abb9321f8d4c44778fe81e6f477dfc64de65",
+      "size_bytes": 462
+    },
+    "03_Modelos/T06_InceptionTime/results/DL034_result.json": {
+      "sha256": "589a3b985447895a3e2776476e7f4cbfa90149f1537c5fa8ddf5794472b618a2",
+      "size_bytes": 973
+    },
+    "07_Documentacao/SKAB_03_T06_plan.json": {
+      "sha256": "8370cf1f72f2ccb1c7e87332949c08bf866cc78edb8cfed013bf2f70e1c0c2b9",
+      "size_bytes": 3749
+    }
+  },
+  "limitations": [
+    "Single compact Inception network, not the original five-network ensemble.",
+    "Odd convolution kernels adapted to maintain temporal dimensions.",
+    "Masked aggregation excludes padded positions; batch normalization still operates across temporal positions.",
+    "Selection uses validation F1.",
+    "Independent experimental robustness evaluation remains pending.",
+    "No final test evaluation in T06."
+  ],
+  "execution_minutes": 8.052148883283333
+}

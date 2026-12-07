@@ -1,0 +1,134 @@
+{
+  "session": "SKAB_03",
+  "session_number": 19,
+  "total_planned_sessions": 21,
+  "task": 10,
+  "status": "completed",
+  "scenario": "B",
+  "timestamp_utc": "2026-12-07T03:28:55.065601+00:00",
+  "tasks_completed": 10,
+  "tasks_total": 10,
+  "progress_pct": 100,
+  "classical_configurations": 343,
+  "classical_eligible": 341,
+  "initial_neural_configurations": 102,
+  "optimized_neural_configurations": 12,
+  "total_configurations": 457,
+  "eligible_configurations": 455,
+  "excluded_configurations": 2,
+  "best_model": "ML_GAP02_FE09_PP01_RF_unweighted",
+  "best_F1": 0.9016360331246212,
+  "best_classical_model": "ML_GAP02_FE09_PP01_RF_unweighted",
+  "best_classical_F1": 0.9016360331246212,
+  "best_classical_F1_macro": 0.9273390849260172,
+  "best_neural_model": "LSTM_DL014",
+  "best_neural_F1": 0.8594122319301033,
+  "best_neural_F1_macro": 0.8952904052903481,
+  "best_macro_model": "ML_GAP02_FE09_PP01_RF_unweighted",
+  "best_macro_F1": 0.9273390849260172,
+  "neural_minus_classical_F1_pp": -4.222380119451785,
+  "neural_minus_classical_macro_F1_pp": -3.2048679635669153,
+  "neural_minus_classical_best_mean_experiment_F1_pp": 1.0969215244495123,
+  "neural_minus_classical_best_minimum_experiment_F1_pp": 6.47648323086919,
+  "retained_candidates": 34,
+  "priority_candidates": 4,
+  "pareto_configurations": 45,
+  "previous_records_verified": 10,
+  "product_references_verified": 758,
+  "distinct_immutable_products_verified": 758,
+  "mutable_references": [],
+  "previous_record_hashes": {
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/07_Documentacao/SKAB_03_T01_record.json": "a6df8e067503498b023584cb602a487789dddf914e3d0ec513196ce2732eb5c6",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/07_Documentacao/SKAB_03_T02_record.json": "f201f606d1f8c0c17e82c8459884c59c2701ec5b5dc9b332383c68c346f01d06",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/07_Documentacao/SKAB_03_T03_record.json": "c8f50cd97f2f492f6f50869e7c5ce6044721a69b442dc2e1798538d4b31d5124",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/07_Documentacao/SKAB_03_T04_record.json": "51802f4f48a0c8d97fae295d503a777e648d1edc4edb1d9a898f44e16052948b",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/07_Documentacao/SKAB_03_T05_record.json": "98e14fbbc98e737e699dfc1e61bf1badc3b61b3e2b176112100ed2d602c9a884",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/07_Documentacao/SKAB_03_T06_record.json": "870d7273c41f117d3c3df7b90306c372bec2a5a6826c035b82c9cbe0e385f7d3",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/07_Documentacao/SKAB_03_T07_record.json": "7f8c9e7b3cc4be452422abc4f70bc297060ed6b4db73959875a19b68e994bef4",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/07_Documentacao/SKAB_03_T08_record.json": "a38a465c2351d98f961a1c72b7a7bfc747d81e84bc282fec2f06d7ab84c5c1e0",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/07_Documentacao/SKAB_03_T09_record.json": "788147669a31e2d2909b08013d65969a4f3cb2db1a2b3d9ac5a484e59a3e3a33",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_02/07_Documentacao/SKAB_02_T10_record.json": "9a3e2976c193c461d66c7a0de79b25bd925957630417734c6cff38d26ac97f89"
+  },
+  "metrics_reproduced_in_t09": 4095,
+  "new_models_trained": 0,
+  "test_loaded": false,
+  "final_model_selected": false,
+  "github_published": false,
+  "checks": {
+    "nine_previous_tasks_completed": true,
+    "all_previous_session_records_available": true,
+    "all_record_audits_approved": true,
+    "all_product_audits_approved": true,
+    "all_immutable_products_preserved": true,
+    "all_previous_records_preserved": true,
+    "classical_session_record_verified": true,
+    "t09_products_complete": true,
+    "t09_audit_complete": true,
+    "t09_plan_signature_verified": true,
+    "all_nominal_configurations_preserved": true,
+    "all_eligible_configurations_preserved": true,
+    "classical_exclusions_preserved": true,
+    "all_neural_configurations_preserved": true,
+    "all_classical_and_baseline_results_preserved": true,
+    "macro_ranking_complete": true,
+    "metric_audit_complete": true,
+    "best_classical_model_preserved": true,
+    "best_neural_model_preserved": true,
+    "pareto_front_preserved": true,
+    "all_preliminary_candidates_preserved": true,
+    "priority_candidates_preserved": true,
+    "no_final_selection": true,
+    "test_not_loaded_in_modeling_tasks": true,
+    "methodological_limitations_documented": true,
+    "followup_constraints_documented": true,
+    "next_session_plan_available": true
+  },
+  "checks_approved": 27,
+  "checks_total": 27,
+  "products": {
+    "01_Auditoria/SKAB_03_final_algorithm_summary.csv": {
+      "sha256": "760b4196ce2513a3df2cbf8dcde75f2363c0851ed2628104e845a28c2323ef2e",
+      "size_bytes": 1310
+    },
+    "01_Auditoria/SKAB_03_final_checks.csv": {
+      "sha256": "cbe45eff15a6ce7cdf61d78619574b10eaefe76ec930742aaaffb8c961246030",
+      "size_bytes": 1090
+    },
+    "01_Auditoria/SKAB_03_final_product_audit.csv": {
+      "sha256": "690e6e91b4e480b59b7f89acfddd8f4611317ad93ae091a1e6ccec194e02407d",
+      "size_bytes": 229699
+    },
+    "01_Auditoria/SKAB_03_final_record_audit.csv": {
+      "sha256": "fbddc6b36aa6d4e5461fdddf56947e0050605268fd9c229ad0412d98468b3a0e",
+      "size_bytes": 3034
+    },
+    "07_Documentacao/SKAB_03_T10_task_register.csv": {
+      "sha256": "7ad3d78f1ad45313074b26d7b982f422498731e9c16bca8176231294bd61090f",
+      "size_bytes": 430
+    },
+    "07_Documentacao/SKAB_03_final_environment.json": {
+      "sha256": "655767feae0565afab517c7ba887c0ce46027e205eb709049db45bb22755a92e",
+      "size_bytes": 771
+    },
+    "07_Documentacao/SKAB_03_final_report.md": {
+      "sha256": "125cfc2da35c4a99b15db04e4627e86d68e6b5cbad070db2c4ee287d2ccec9f9",
+      "size_bytes": 3038
+    },
+    "07_Documentacao/SKAB_03_followup_plan.csv": {
+      "sha256": "3cce1d723e07de383a056c2ab7eb6ab52b8f3e9b2df574d75387dfc4d8c85305",
+      "size_bytes": 1063
+    },
+    "07_Documentacao/SKAB_03_methodological_limitations.csv": {
+      "sha256": "aa717a39da6ef63403072c79ab1e0c069743763a3981a2af7442b5b89e73a99d",
+      "size_bytes": 966
+    },
+    "07_Documentacao/SKAB_03_to_SKAB_04.json": {
+      "sha256": "ddd3d078eb76a125aeb037681715c2ab6798017d2058ac9331328ce71bd8b659",
+      "size_bytes": 111863
+    }
+  },
+  "manifest_sha256": "bb0d29fddfce5418d11a6446d69494c6c58c693041ca586d90d5b5b474e4d759",
+  "handoff_sha256": "ddd3d078eb76a125aeb037681715c2ab6798017d2058ac9331328ce71bd8b659",
+  "next_session": "SKAB_04",
+  "execution_minutes": 0.4163543384666809
+}

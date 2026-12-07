@@ -1,0 +1,129 @@
+{
+  "session": "SKAB_03",
+  "task": 3,
+  "status": "completed",
+  "timestamp_utc": "2026-12-06T16:00:54.936313+00:00",
+  "protocol": "SKAB_V1",
+  "scenario": "B",
+  "train_samples": 21805,
+  "validation_samples": 7661,
+  "development_samples": 29466,
+  "development_experiments": 27,
+  "preprocessing_methods": 3,
+  "fitted_scalers": 2,
+  "sensor_channels": 8,
+  "mask_channels": 1,
+  "total_input_channels": 9,
+  "temporal_configurations": 18,
+  "nominal_preprocessing_configurations": 54,
+  "audited_split_configurations": 108,
+  "initial_configurations_per_architecture": 34,
+  "nominal_initial_training_configurations": 102,
+  "normalization_fit_split": "train",
+  "full_observation_coverage_pct": 100.0,
+  "positive_class_weight": 1.8581727618298598,
+  "samples_removed": 0,
+  "samples_added": 0,
+  "models_trained": 0,
+  "test_loaded": false,
+  "final_model_selected": false,
+  "gpu_available": false,
+  "device": "cpu",
+  "checks": {
+    "previous_products_verified": true,
+    "sequence_recovery": true,
+    "label_alignment": true,
+    "train_only_scaler_fit": true,
+    "validation_not_refitted": true,
+    "finite_transformed_values": true,
+    "inverse_transformation": true,
+    "scaler_statistics": true,
+    "persisted_scalers_verified": true,
+    "all_tensor_configurations_verified": true,
+    "padding_after_normalization": true,
+    "mask_channel_correctness": true,
+    "full_observation_coverage": true,
+    "dataloader_coverage": true,
+    "validation_order_preserved": true,
+    "device_transfer_verified": true,
+    "class_weights_train_only": true,
+    "training_grid_defined": true,
+    "previous_products_preserved": true
+  },
+  "products": {
+    "02_Dados_Preparados/SKAB_03_B_train_PP01_sensors.npy": {
+      "sha256": "da45c3c4e8c91963ac62a760b42f20656ed0625dec55424b078edd664fa3965c",
+      "size_bytes": 697888
+    },
+    "02_Dados_Preparados/SKAB_03_B_validation_PP01_sensors.npy": {
+      "sha256": "949f33e7777e1ae555e5b3ab60242fcac29654ab33767d9a453b2d766dc96a76",
+      "size_bytes": 245280
+    },
+    "02_Dados_Preparados/SKAB_03_B_train_PP02_sensors.npy": {
+      "sha256": "6317d421daf6b41deeac811d2c853caaf23b0e083e2c06ee9560bc5cf783fb97",
+      "size_bytes": 697888
+    },
+    "02_Dados_Preparados/SKAB_03_B_validation_PP02_sensors.npy": {
+      "sha256": "6332498ee9878c38cc62429a658924290aab285c532ab18eadcd82fea04ad7ac",
+      "size_bytes": 245280
+    },
+    "03_Modelos/SKAB_03_PP02_scaler.joblib": {
+      "sha256": "e0c02a975e39a46f295db78d1cf2b1169c3e3242ed1151c50efd75c0f35fa1f9",
+      "size_bytes": 807
+    },
+    "02_Dados_Preparados/SKAB_03_B_train_PP03_sensors.npy": {
+      "sha256": "c1cc13d5274154a1ca2b8428ead81d2c3a412556774fa80bb5cbd9173deccb42",
+      "size_bytes": 697888
+    },
+    "02_Dados_Preparados/SKAB_03_B_validation_PP03_sensors.npy": {
+      "sha256": "03d734fe4d87507ae6cf5db2ac711ccd85b3eb01a2aafac4915b5909ece14724",
+      "size_bytes": 245280
+    },
+    "03_Modelos/SKAB_03_PP03_scaler.joblib": {
+      "sha256": "27f647805484c095cee336847f0186d9b3fefd92de4eb31595f8caaa434ef2f0",
+      "size_bytes": 631
+    },
+    "06_Figuras/SKAB_03_normalization_comparison.png": {
+      "sha256": "bd678999556b7aa0a7fefca862bf578690a23cfc4325a9d7967eaf359542da34",
+      "size_bytes": 222648
+    },
+    "06_Figuras/SKAB_03_normalization_comparison.svg": {
+      "sha256": "e70e39f907946cf5358c4f5f4b2decb8dc563cf69865b8933c4857676b5ea305",
+      "size_bytes": 29565
+    },
+    "01_Auditoria/SKAB_03_normalization_audit.csv": {
+      "sha256": "233a5cf109f6ab081481b95a22b4a208a4e7324b0060d450f2b38af2aeca9007",
+      "size_bytes": 1014
+    },
+    "01_Auditoria/SKAB_03_scaler_parameters.csv": {
+      "sha256": "69ecca449335aee0e40cc7980bdc841f4e5dfab6f704e52c762e36c8caf4b4f5",
+      "size_bytes": 1263
+    },
+    "01_Auditoria/SKAB_03_tensor_audit.csv": {
+      "sha256": "f0ed221f38451a209ac80fbd4c4f643647b4354567524eef357b5c21a93d7873",
+      "size_bytes": 11227
+    },
+    "01_Auditoria/SKAB_03_dataloader_audit.csv": {
+      "sha256": "54ea07df7522997253a2904b646e46a56c8dd984a270d414558e864351377ec5",
+      "size_bytes": 152
+    },
+    "01_Auditoria/SKAB_03_initial_training_grid.csv": {
+      "sha256": "fc03ce410442a9197ff7299617a8630de6a2bb700a8ec812872eb0d61522fcdd",
+      "size_bytes": 1478
+    },
+    "07_Documentacao/SKAB_03_preprocessing_config.json": {
+      "sha256": "57d637425a284383ac5810e421e530337049831b4dc36e4cc74fa33c60357ad9",
+      "size_bytes": 1697
+    },
+    "07_Documentacao/SKAB_03_training_config.json": {
+      "sha256": "791d8cbace311a067c6affb83a27ad065dd81f8c1330e7a2af297e5fab6dcb99",
+      "size_bytes": 1017
+    },
+    "01_Auditoria/SKAB_03_preprocessing_tests.csv": {
+      "sha256": "1634b5c1f2a038f20028cac0df4ecb9b370ac2d5e0dc4d4f1bdad01f57970982",
+      "size_bytes": 607
+    }
+  },
+  "elapsed_seconds": 21.051199500999928,
+  "elapsed_minutes": 0.3508533250166655
+}

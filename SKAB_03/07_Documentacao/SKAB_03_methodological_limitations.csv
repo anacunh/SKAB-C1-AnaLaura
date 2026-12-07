@@ -1,0 +1,13 @@
+limitation
+"The present results are validation results, not final test estimates."
+The classical and neural searches used different effective training budgets.
+Nominal configurations are not independent training repetitions.
+The initial neural screening used three epochs and refined only eight configurations per architecture.
+T08 investigated two learning rates and fixed ten-epoch optimization runs.
+T08 representations were selected using prior development validation results.
+Some high pooled-F1 models perform poorly on individual experiments.
+A high minimum experiment F1 alone does not establish operational robustness.
+Original standard-deviation conventions are not uniform across all prior tasks.
+The global descriptive EDA included labels from experiments subsequently reserved for testing.
+The official SKAB benchmark has not yet been reproduced under a comparable protocol.
+No statistical superiority claim is supported by the current selection alone.

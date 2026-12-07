@@ -1,0 +1,11 @@
+order,activity,purpose,status
+1,Recovery and verification of prior products,"Preserve partitions, metrics and candidate lineage",pending
+2,Complementary tsfresh features,Evaluate additional causal statistical features,pending
+3,PCA and UMAP,Characterize representations and experiment separation,pending
+4,Random versus grouped validation,Quantify the effect of non-independent partitions,pending
+5,Targeted neural optimization,"Investigate architecture capacity, learning rate, regularization and convergence",pending
+6,Probability calibration,Assess probability reliability using development data,pending
+7,Ensemble evaluation,"Evaluate classical, neural and hybrid combinations with out-of-fold predictions",pending
+8,Robustness and uncertainty,"Evaluate experiment-level failures, seed variability and sensitivity to input perturbations",pending
+9,SHAP and physical interpretation,Identify influential sensors and model behavior under normal and anomalous conditions,pending
+10,Consolidation and audit,Prepare final candidate selection before testing,pending

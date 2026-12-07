@@ -1,0 +1,135 @@
+{
+  "session": "SKAB_03",
+  "task": 2,
+  "status": "completed",
+  "timestamp_utc": "2026-12-06T15:57:30.821937+00:00",
+  "protocol": "SKAB_V1",
+  "scenario": "B",
+  "train_samples": 21805,
+  "validation_samples": 7661,
+  "development_samples": 29466,
+  "development_experiments": 27,
+  "reserved_test_samples": 7935,
+  "sensor_count": 8,
+  "gap_policies": {
+    "GAP01": 1.0,
+    "GAP02": 2.0,
+    "GAP03": 5.0
+  },
+  "window_lengths": [
+    5,
+    10,
+    20,
+    30,
+    60,
+    100
+  ],
+  "temporal_configurations": 18,
+  "audited_split_configurations": 36,
+  "stored_index_arrays": 6,
+  "full_observation_coverage_pct": 100.0,
+  "samples_removed": 0,
+  "samples_added": 0,
+  "normalization_performed": false,
+  "models_trained": 0,
+  "test_loaded": false,
+  "final_model_selected": false,
+  "checks": {
+    "previous_products_verified": true,
+    "partition_equivalence": true,
+    "experimental_independence": true,
+    "predictor_roles_preserved": true,
+    "causal_indices": true,
+    "experiment_boundaries": true,
+    "temporal_gap_boundaries": true,
+    "sensor_values_preserved": true,
+    "padding_mask_consistency": true,
+    "persisted_arrays_verified": true,
+    "synthetic_sequence_correctness": true,
+    "causal_prefix_invariance": true,
+    "label_independence": true,
+    "previous_coverage_equivalence": true,
+    "full_observation_coverage": true,
+    "source_integrity_preserved": true
+  },
+  "products": {
+    "02_Dados_Preparados/SKAB_03_B_train_metadata.pkl": {
+      "sha256": "4e1252df8f249066902f9e11b3cd14b7e6161f9e666dc7c6acf26463d85b3955",
+      "size_bytes": 568660
+    },
+    "02_Dados_Preparados/SKAB_03_B_train_sensors.npy": {
+      "sha256": "8f38ac4e07234800a4bac1cf238525d37ff541a12118deb657641b2fe7411c93",
+      "size_bytes": 697888
+    },
+    "02_Dados_Preparados/SKAB_03_B_train_GAP01_indices.npz": {
+      "sha256": "5728bd5633bb8332e822d1c12b6a93bf45cef3466079b08c64c5329f3c3fd01b",
+      "size_bytes": 146832
+    },
+    "02_Dados_Preparados/SKAB_03_B_train_GAP02_indices.npz": {
+      "sha256": "c5978e6dd38e7c4aa5afdbdebf24cdb19005b6f54cebf2aab6e53fc518b9d652",
+      "size_bytes": 116090
+    },
+    "02_Dados_Preparados/SKAB_03_B_train_GAP03_indices.npz": {
+      "sha256": "c5978e6dd38e7c4aa5afdbdebf24cdb19005b6f54cebf2aab6e53fc518b9d652",
+      "size_bytes": 116090
+    },
+    "02_Dados_Preparados/SKAB_03_B_validation_metadata.pkl": {
+      "sha256": "c482439926e3ce82c4f979a9dbb672a79b238a696568455919f8997e750c5d26",
+      "size_bytes": 200621
+    },
+    "02_Dados_Preparados/SKAB_03_B_validation_sensors.npy": {
+      "sha256": "afcc169fb8320718888146a02e278df068ea0cbd78c24e25f99f5e5e93078b38",
+      "size_bytes": 245280
+    },
+    "02_Dados_Preparados/SKAB_03_B_validation_GAP01_indices.npz": {
+      "sha256": "5e8947bc7a2e82b1ca7ce0c0c130d8d4bc5c91053c323cf05883255b087e7f6d",
+      "size_bytes": 52799
+    },
+    "02_Dados_Preparados/SKAB_03_B_validation_GAP02_indices.npz": {
+      "sha256": "fa493cf1e33474b0144ba5e26e33c91bca4fbe38757277904a8f4f50df12b406",
+      "size_bytes": 41813
+    },
+    "02_Dados_Preparados/SKAB_03_B_validation_GAP03_indices.npz": {
+      "sha256": "a3eb2e0df178e7258b6dc77aaf8fa6bce37be197870365b64e12fc8738c99873",
+      "size_bytes": 41303
+    },
+    "06_Figuras/SKAB_03_sequence_padding.png": {
+      "sha256": "92112d4658a7d5eb123ab030ea904f73d8217b9dd5a68a68265b01a995643b1e",
+      "size_bytes": 166895
+    },
+    "06_Figuras/SKAB_03_sequence_padding.svg": {
+      "sha256": "c8d8ae4c3206c7f368bbc74c7abbf6e47fd438a795e801dabc69abc50aa54e0b",
+      "size_bytes": 31097
+    },
+    "06_Figuras/SKAB_03_causal_sequence.png": {
+      "sha256": "815d382d7b28768eda3b61b68acf76fe639eb3c4067bf3c156ae6e698f236e8d",
+      "size_bytes": 28103
+    },
+    "06_Figuras/SKAB_03_causal_sequence.svg": {
+      "sha256": "957d46f4191f652163f3b00c577a41504ae08d2f47430b8093b30cb2f0d6374c",
+      "size_bytes": 9538
+    },
+    "01_Auditoria/SKAB_03_sequence_inventory.csv": {
+      "sha256": "ac6527745244e59ded4282e70640b47bf12631489325f464746e5d12e7a53471",
+      "size_bytes": 758
+    },
+    "01_Auditoria/SKAB_03_sequence_coverage.csv": {
+      "sha256": "f03d6d14f9c07c82db1f41751dd946ca782956a0102a585024872f1183926baa",
+      "size_bytes": 3405
+    },
+    "01_Auditoria/SKAB_03_sequence_coverage_comparison.csv": {
+      "sha256": "a3cfba6b7cdd134aa328397c2f9bfad12b16954b5756d6404dc9e120face3b68",
+      "size_bytes": 3972
+    },
+    "07_Documentacao/SKAB_03_sequence_config.json": {
+      "sha256": "62f607cb81d5c4df1b31bac403dc4dbe6161ef021c0eadbad10eaa7ae5d25909",
+      "size_bytes": 2443
+    },
+    "01_Auditoria/SKAB_03_sequence_tests.csv": {
+      "sha256": "cfa693b1e55b5a9a563434c8f4bce7378c16252d1d85e0831c7ccec61dfc56c6",
+      "size_bytes": 519
+    }
+  },
+  "elapsed_seconds": 10.020264821999945,
+  "elapsed_minutes": 0.16700441369999908
+}

@@ -1,0 +1,169 @@
+{
+  "session": "SKAB_03",
+  "task": 9,
+  "status": "completed",
+  "scenario": "B",
+  "timestamp_utc": "2026-12-07T03:18:47.201248+00:00",
+  "classical_configurations": 343,
+  "classical_eligible": 341,
+  "initial_neural_configurations": 102,
+  "optimized_neural_configurations": 12,
+  "total_configurations": 457,
+  "eligible_configurations": 455,
+  "excluded_configurations": 2,
+  "best_global_model": "ML_GAP02_FE09_PP01_RF_unweighted",
+  "best_global_F1": 0.9016360331246212,
+  "best_classical_model": "ML_GAP02_FE09_PP01_RF_unweighted",
+  "best_classical_F1": 0.9016360331246212,
+  "best_classical_F1_macro": 0.9273390849260172,
+  "best_neural_model": "LSTM_DL014",
+  "best_neural_F1": 0.8594122319301033,
+  "best_neural_F1_macro": 0.8952904052903481,
+  "neural_minus_classical_F1_pp": -4.222380119451785,
+  "best_macro_model": "ML_GAP02_FE09_PP01_RF_unweighted",
+  "best_macro_F1": 0.9273390849260172,
+  "pareto_configurations": 45,
+  "pareto_within_family_configurations": 67,
+  "retained_candidates": 34,
+  "priority_candidates": 4,
+  "previous_products_verified": 691,
+  "metrics_reproduced": 4095,
+  "new_models_trained": 0,
+  "test_loaded": false,
+  "final_model_selected": false,
+  "checks": {
+    "previous_products_verified": true,
+    "previous_products_preserved": true,
+    "previous_records_preserved": true,
+    "classical_results_complete": true,
+    "classical_eligible_preserved": true,
+    "classical_exclusions_preserved": true,
+    "neural_initial_results_complete": true,
+    "neural_optimized_results_complete": true,
+    "all_nominal_configurations": true,
+    "all_eligible_configurations": true,
+    "candidate_identifiers_unique": true,
+    "validation_sample_count_preserved": true,
+    "confusion_matrices_reproduced": true,
+    "all_required_metrics_finite": true,
+    "all_algorithms_represented": true,
+    "macro_ranking_complete": true,
+    "best_classical_model_preserved": true,
+    "best_neural_model_preserved": true,
+    "pareto_front_available": true,
+    "classical_shortlist_preserved": true,
+    "neural_priority_candidates_preserved": true,
+    "shortlist_only_eligible": true,
+    "preliminary_selection_only": true,
+    "figures_available": true,
+    "limitations_documented": true,
+    "previous_records_no_test_access": true
+  },
+  "checks_approved": 26,
+  "checks_total": 26,
+  "products": {
+    "01_Auditoria/SKAB_03_T09_algorithm_summary.csv": {
+      "sha256": "9eaa7b30347cefb80974b6d5e488c4d2f5176030d8a82993b113d884c0b0748a",
+      "size_bytes": 2891
+    },
+    "01_Auditoria/SKAB_03_T09_all_results.csv": {
+      "sha256": "2a3a00a26753ccb6fae4aac3af99c8ff9a65349f6b63b431b8f5ebe9c359c404",
+      "size_bytes": 334121
+    },
+    "01_Auditoria/SKAB_03_T09_best_by_algorithm.csv": {
+      "sha256": "587875eb95d3239fa8a27c47919c525fb3d09d232f2135ab97824a490f2cd819",
+      "size_bytes": 6498
+    },
+    "01_Auditoria/SKAB_03_T09_checks.csv": {
+      "sha256": "c429c97fc445d3af021796cfc6b24ec269597e0ec0784bb108a9be3c45b72f70",
+      "size_bytes": 992
+    },
+    "01_Auditoria/SKAB_03_T09_classical_vs_neural.csv": {
+      "sha256": "97338aadb3c02cd4c284ca3f87c35468f2b77809d925215c73fe99db77a5b03c",
+      "size_bytes": 1551
+    },
+    "01_Auditoria/SKAB_03_T09_excluded.csv": {
+      "sha256": "137d45be1b40bbf72226d94aa392f903a978ffce7d20f01c653599c08dac8bc4",
+      "size_bytes": 2049
+    },
+    "01_Auditoria/SKAB_03_T09_family_summary.csv": {
+      "sha256": "350d594ae645d437f8aa208d3d6fecafcf5441ca5e2c17c267d75fa2ba5a0a36",
+      "size_bytes": 590
+    },
+    "01_Auditoria/SKAB_03_T09_global_ranking.csv": {
+      "sha256": "0d2aac07d73c8f9ae40ec7c5c00440066f0498d5f252ac221d9b07f3d08ed621",
+      "size_bytes": 341478
+    },
+    "01_Auditoria/SKAB_03_T09_macro_ranking.csv": {
+      "sha256": "4d859ddf93277236ecd88246cbf5698d7070a500e8d4f0bc83ac98e85d795977",
+      "size_bytes": 336095
+    },
+    "01_Auditoria/SKAB_03_T09_metric_audit.csv": {
+      "sha256": "0ee6269fa28008dab2ae33d503ee610258f09fcb883ef371ef20e6548c9a90ee",
+      "size_bytes": 455323
+    },
+    "01_Auditoria/SKAB_03_T09_pareto.csv": {
+      "sha256": "91e4fec193169439cf23824e565b1ac197daa8e659ce36bcc13643ec51021564",
+      "size_bytes": 34944
+    },
+    "01_Auditoria/SKAB_03_T09_pareto_by_family.csv": {
+      "sha256": "e9d74733456680f7ef7f68fe5722b5c56df96542d3bcdb8600e504067e81336a",
+      "size_bytes": 51357
+    },
+    "01_Auditoria/SKAB_03_T09_shortlist.csv": {
+      "sha256": "8ce1e378f77f14d45aadf33030be60e080a8ccfe2d1751dee9562c3256e6720a",
+      "size_bytes": 30925
+    },
+    "01_Auditoria/SKAB_03_T09_stage_summary.csv": {
+      "sha256": "d1d0bd4637938ea8e5b8ebeddd99da06974e53b3c954531c09a967e1aab48455",
+      "size_bytes": 874
+    },
+    "03_Modelos/T09_Selection/figures/SKAB_03_T09_algorithm_comparison.png": {
+      "sha256": "42faa5fff171add24841ac7b3983a8880344efb69a171bd86a623016a0e6e885",
+      "size_bytes": 284732
+    },
+    "03_Modelos/T09_Selection/figures/SKAB_03_T09_algorithm_comparison.svg": {
+      "sha256": "365f19964b9e1d2bcd2469356f9d69288ff6119c8485081239f7c4ee83b78d91",
+      "size_bytes": 15156
+    },
+    "03_Modelos/T09_Selection/figures/SKAB_03_T09_far_mar.png": {
+      "sha256": "af9dcfdafe8f8a3d88326094913bd9e6dba8cbba8342537cf05265555e0f0395",
+      "size_bytes": 694440
+    },
+    "03_Modelos/T09_Selection/figures/SKAB_03_T09_far_mar.svg": {
+      "sha256": "ba25a25705cec20c5991793bc58e1f1851cfa03b98799f5dedad066d2c7c0378",
+      "size_bytes": 80348
+    },
+    "03_Modelos/T09_Selection/figures/SKAB_03_T09_generalization.png": {
+      "sha256": "af9cbb29cd6b06be9029bba7d5723f1584bfcf39ec41e8c74ff894277af9ff7e",
+      "size_bytes": 667350
+    },
+    "03_Modelos/T09_Selection/figures/SKAB_03_T09_generalization.svg": {
+      "sha256": "81754581dda928d021a8bfad274e102cc31950994e3aea3200e724966feca17a",
+      "size_bytes": 79159
+    },
+    "03_Modelos/T09_Selection/figures/SKAB_03_T09_global_vs_worst_experiment.png": {
+      "sha256": "cdf3a7195b2dec730b9d31f76f4813dfc418bd2af9a32c2bbfd3eed209c83e7e",
+      "size_bytes": 741683
+    },
+    "03_Modelos/T09_Selection/figures/SKAB_03_T09_global_vs_worst_experiment.svg": {
+      "sha256": "88eea48ff9e5bff71986617796eaf963584f2ffb85cd244e80094e52ee50b9f4",
+      "size_bytes": 80873
+    },
+    "07_Documentacao/SKAB_03_T09_candidate_handoff.json": {
+      "sha256": "24251bbbbad3bd68e911cf03d6d8efbcb9e01e039e4aabab66fe1bec801d8327",
+      "size_bytes": 93939
+    },
+    "07_Documentacao/SKAB_03_T09_methodological_limitations.csv": {
+      "sha256": "6c2561a15902506cf4fb4ba0a72aa2a42632e2163559ee10711bedfaf23ba456",
+      "size_bytes": 1228
+    },
+    "07_Documentacao/SKAB_03_T09_plan.json": {
+      "sha256": "277f03daf465b124f85d63acf43dc0c971de714a14b336a1e4e615de4ac32430",
+      "size_bytes": 1844
+    }
+  },
+  "plan_signature": "0ef6cf8f2c64da18bd4d9cd325e07839a8c416be956163966a86b879da874c8a",
+  "next_task": "T10 — Audit and closure",
+  "execution_minutes": 0.4407801691999945
+}

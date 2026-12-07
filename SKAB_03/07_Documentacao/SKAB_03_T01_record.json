@@ -1,0 +1,70 @@
+{
+  "session": "SKAB_03",
+  "task": 1,
+  "status": "completed",
+  "timestamp_utc": "2026-12-06T15:54:47.191837+00:00",
+  "seed": 42,
+  "scenario": "B",
+  "previous_session": "SKAB_02",
+  "previous_publication_commit": "791739c50e60a6ac3cbe0b87f2589320779df99d",
+  "previous_products_verified": 15,
+  "protocol_files": 23,
+  "partition_candidates": 1,
+  "metric_candidates": 1,
+  "compatible_lock_pairs": 1,
+  "locked_products_verified": 17,
+  "partition_lock_sha256": "a00238d189aef773654f519a43f43d08462d09af64c00606728683c8e263637e",
+  "metric_lock_sha256": "fc06fd4e7297bcc4e9172096b54c31cd8cdafe99faeff1c4742b8f559bafa48f",
+  "partition_lock_file": "SKAB_V1_partition_lock.json",
+  "metric_lock_file": "SKAB_V1_metric_lock.json",
+  "handoff_sha256": "d2c31b06324d98ba87c2649342c30002468572b83f4ccf936921a7ac40e72332",
+  "reference_classical": {
+    "model": "ML_GAP02_FE09_PP01_RF_unweighted",
+    "F1": 0.9016360331246212,
+    "FAR_pct": 0.9023460998596352,
+    "MAR_pct": 16.529543754674645
+  },
+  "gpu_available": false,
+  "device": "cpu",
+  "checks": {
+    "previous_session_completed": true,
+    "previous_publication_confirmed": true,
+    "previous_manifest_verified": true,
+    "previous_products_verified": true,
+    "classical_reference_verified": true,
+    "handoff_recovered": true,
+    "protocol_locks_verified": true,
+    "locked_products_verified": true,
+    "environment_available": true,
+    "seed_reproducibility": true,
+    "device_operation_verified": true,
+    "session_directories_available": true,
+    "experimental_plan_defined": true
+  },
+  "products": {
+    "07_Documentacao/SKAB_03_experimental_plan.json": {
+      "sha256": "0888f326e16e19f8252dfe2ed909e3376c3ad4e06c4ca16b7666c51114baa809",
+      "size_bytes": 1424
+    },
+    "07_Documentacao/SKAB_03_environment.json": {
+      "sha256": "faf1cae580c2165902a8dbd7d89f95d59be25196859bfec8254fa16ca1b5090f",
+      "size_bytes": 536
+    },
+    "01_Auditoria/SKAB_03_protocol_inventory.csv": {
+      "sha256": "2113fe5af79af95c393494b00ed64279d1832b128d938c90f6e3517d81dbf18f",
+      "size_bytes": 2331
+    },
+    "01_Auditoria/SKAB_03_classical_reference.csv": {
+      "sha256": "eea93d579f8f2bd14a39b1546fb074f951563c080ee1421d3676ae2a2daf1352",
+      "size_bytes": 115
+    },
+    "01_Auditoria/SKAB_03_protocol_lock_audit.csv": {
+      "sha256": "e9d35b7a67c2a810a78e61839fdb41303a3e4247c960e2efc2f256441fbc0bc8",
+      "size_bytes": 210
+    }
+  },
+  "test_loaded": false,
+  "new_training": false,
+  "final_model_selected": false,
+  "elapsed_minutes": 0.007434737682342529
+}

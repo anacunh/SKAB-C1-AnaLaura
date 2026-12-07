@@ -1,0 +1,3 @@
+split,batch_size,batches,samples,normal,anomaly,shuffle,drop_last
+train,256,86,21805,14176,7629,True,False
+validation,256,30,7661,4987,2674,False,False

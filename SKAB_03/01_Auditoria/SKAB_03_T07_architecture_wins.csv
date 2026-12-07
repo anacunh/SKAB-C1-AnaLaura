@@ -1,0 +1,4 @@
+winner_F1,configurations
+InceptionTime,22
+CNN1D,7
+LSTM,5

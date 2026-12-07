@@ -1,0 +1,484 @@
+{
+  "session": "SKAB_03",
+  "task": 8,
+  "status": "completed",
+  "scenario": "B",
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "seed": 42,
+  "architectures": 3,
+  "initial_representations": 5,
+  "optimization_configurations": 10,
+  "inner_folds": 3,
+  "fixed_epochs": 10,
+  "cv_fits": 30,
+  "full_refits": 6,
+  "threshold_evaluations": 330,
+  "final_configurations": 12,
+  "oof_predictions": 218050,
+  "final_predictions": 353592,
+  "previous_products_verified": 574,
+  "best_optimized_model": "OPT_LSTM_DL014_LR02_oof_global",
+  "best_optimized_F1": 0.8368306801736614,
+  "best_optimized_F1_macro": 0.8723667389024321,
+  "best_optimized_FAR_pct": 10.848205333868057,
+  "best_optimized_MAR_pct": 13.50037397157816,
+  "best_optimized_experiment_F1_min": 0.4192577733199599,
+  "best_stability_model": "OPT_LSTM_DL014_LR02_oof_global",
+  "best_stability_F1_min": 0.4192577733199599,
+  "best_stability_global_F1": 0.8368306801736614,
+  "checks": {
+    "previous_products_verified": true,
+    "previous_products_preserved": true,
+    "previous_records_preserved": true,
+    "input_products_preserved": true,
+    "architecture_sources_preserved": true,
+    "all_architectures": true,
+    "grouped_folds_disjoint": true,
+    "all_training_experiments_assigned": true,
+    "fold_only_preprocessing": true,
+    "all_cv_jobs_completed": true,
+    "all_thresholds_evaluated": true,
+    "full_oof_coverage": true,
+    "oof_selection_reproduced": true,
+    "thresholds_from_oof": true,
+    "all_selection_objectives": true,
+    "all_full_refits_completed": true,
+    "all_checkpoints_available": true,
+    "training_budget_respected": true,
+    "full_final_prediction_coverage": true,
+    "final_metrics_reproduced": true,
+    "experiment_results_complete": true,
+    "metrics_finite": true,
+    "figures_available": true,
+    "test_not_loaded": true
+  },
+  "checks_approved": 24,
+  "checks_total": 24,
+  "plan_signature": "1256e938eb0a9b17c36a4f6d8d3570bb1bbd5c4047b45f7eadabe04ac278bba4",
+  "products": {
+    "01_Auditoria/SKAB_03_T08_candidates.csv": {
+      "sha256": "9a62fb91faf0e7047090408275f0f5356906f00ce50454584aa116b19ff4658f",
+      "size_bytes": 629
+    },
+    "01_Auditoria/SKAB_03_T08_checks.csv": {
+      "sha256": "e92653f55c9396acd9e3d5c44430aa5b39d5b3ac6f50ca7da946466e8dc48bc3",
+      "size_bytes": 823
+    },
+    "01_Auditoria/SKAB_03_T08_comparison.csv": {
+      "sha256": "69d512f06e4098f6e653b32bd5a20d70d6a196fd8912ab9e584d3dbd27512a86",
+      "size_bytes": 754
+    },
+    "01_Auditoria/SKAB_03_T08_experiment_results.csv": {
+      "sha256": "cf4c7974abd8d5f6055f0d5c684b37d0145b98ba0a0d17f64af6eafe4daf6292",
+      "size_bytes": 111210
+    },
+    "01_Auditoria/SKAB_03_T08_final_jobs.csv": {
+      "sha256": "faf7b56824d07a2e2382259180236f265cccd1114a11deb1ac8c8aa1dce717d1",
+      "size_bytes": 577
+    },
+    "01_Auditoria/SKAB_03_T08_final_ranking.csv": {
+      "sha256": "19e9501782db94c547016a8b6155ccbf7c74aa6a3b5eab840b2a5f08319b87fa",
+      "size_bytes": 6800
+    },
+    "01_Auditoria/SKAB_03_T08_fit_audit.csv": {
+      "sha256": "a91e547f4e750cfcd312718e93fc6c233f57f3bc0cd1e107fd9da504c7302ab5",
+      "size_bytes": 3294
+    },
+    "01_Auditoria/SKAB_03_T08_fold_audit.csv": {
+      "sha256": "d55c8bde47851dba70e02035b325085bbe70d5584aeaaf231922bfd01e4a2e82",
+      "size_bytes": 309
+    },
+    "01_Auditoria/SKAB_03_T08_fold_manifest.csv": {
+      "sha256": "ea414cbc49643fd353a2e96fcf5584143dece98783c762a68b60c3a9fa0e700e",
+      "size_bytes": 479
+    },
+    "01_Auditoria/SKAB_03_T08_oof_selection.csv": {
+      "sha256": "6932898f76c8f6ad82929831af0cc905a4985c283ff1be1bf3583774f98aca35",
+      "size_bytes": 936
+    },
+    "01_Auditoria/SKAB_03_T08_optimization_search.csv": {
+      "sha256": "2accc8bf02a5fffecd2ea8f035b60c416d8db2a25c106428a3ecce247ab4b964",
+      "size_bytes": 2219
+    },
+    "01_Auditoria/SKAB_03_T08_threshold_search.csv": {
+      "sha256": "b5f058fd7ace88d398ea181194c3c522298a44fb604247008a3299c6ddc762c7",
+      "size_bytes": 114012
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_CNN1D_DL001_LR01_F01.pt": {
+      "sha256": "dcfd3fa38f766f06174cd1de35399c9e379b9d4ce82c36100685e9980b92f4e4",
+      "size_bytes": 366792
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_CNN1D_DL001_LR01_F02.pt": {
+      "sha256": "d6774af9e1883ec59aa000d31ed7f2a621d78011703b2caf45847ea8448d840e",
+      "size_bytes": 366792
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_CNN1D_DL001_LR01_F03.pt": {
+      "sha256": "e8bd998b441b42a24dee402352415125d0c93837144c456d75288365c7ad6618",
+      "size_bytes": 366792
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_CNN1D_DL001_LR02_F01.pt": {
+      "sha256": "732e26171e44066b0ca9d70b5df8c2c8650f67e46913260fbd1e0c6ec957e236",
+      "size_bytes": 366792
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_CNN1D_DL001_LR02_F02.pt": {
+      "sha256": "a1f3f65e5b284be6b6767cf73de4f128d623bb5f297c5fa2c976e3cdc472f351",
+      "size_bytes": 366792
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_CNN1D_DL001_LR02_F03.pt": {
+      "sha256": "fa95c97f34ab13552066a48594436bdb337341affd4d6002d3b0711c863892f8",
+      "size_bytes": 366792
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_CNN1D_DL034_LR01_F01.pt": {
+      "sha256": "5306bc8eee6d085569b81e527f083ae960f7d6db7fe2972d2ce753322f72039d",
+      "size_bytes": 366536
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_CNN1D_DL034_LR01_F02.pt": {
+      "sha256": "f561598b2a20e6c8a673076417d384aa2ebff8cfca3b303294ddc1fb5b2c086c",
+      "size_bytes": 366536
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_CNN1D_DL034_LR01_F03.pt": {
+      "sha256": "bc699863900c0ba5d4e3f76675ebad40b48522b4c058a21003210788216b7235",
+      "size_bytes": 366536
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_CNN1D_DL034_LR01_FULL.pt": {
+      "sha256": "cf09f44842086a84f1789452956bb5021600479efeae470f99902b6e8fc8691a",
+      "size_bytes": 366536
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_CNN1D_DL034_LR02_F01.pt": {
+      "sha256": "fa7c85c2d3551283512cfad3c55cc35e8687521d8322340f1bf84663ebc501b2",
+      "size_bytes": 366536
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_CNN1D_DL034_LR02_F02.pt": {
+      "sha256": "85e66a4f3cc51b4dd5c6e6a7609de89864512dc10093c8de413a0e0b36e5c8fd",
+      "size_bytes": 366536
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_CNN1D_DL034_LR02_F03.pt": {
+      "sha256": "4c7a7152f477f52939c5547decc4d76e0aabc0a65d1dc7ad2f7707ae6525d1af",
+      "size_bytes": 366536
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_CNN1D_DL034_LR02_FULL.pt": {
+      "sha256": "42e4753bbf0bd78a0a010936f4b406d52bd93ad7de05edb55600c5626fa9543e",
+      "size_bytes": 366536
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_InceptionTime_DL029_LR01_F01.pt": {
+      "sha256": "00e1f9c71a3e54069eec087191c5960b3ccd50d73544f2a5b95c762ca2e98e41",
+      "size_bytes": 1551215
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_InceptionTime_DL029_LR01_F02.pt": {
+      "sha256": "7c68fa078cd4486bc88a429aa36e37ded57b40c3aa240b90540996da358dc5e8",
+      "size_bytes": 1551215
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_InceptionTime_DL029_LR01_F03.pt": {
+      "sha256": "99d3aefbf025bb41c279a2e3ca2b17a69e94cd8a53ff804308c6f4c71648f841",
+      "size_bytes": 1551215
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_InceptionTime_DL029_LR01_FULL.pt": {
+      "sha256": "be49789868bc58048a8c8b9860439012b8086239650f44953acadbef07be4b3e",
+      "size_bytes": 1551215
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_InceptionTime_DL029_LR02_F01.pt": {
+      "sha256": "dee29cb5d0cf3993f02901734d9ec51d6f3ec128078f06098ffcb5bae6ed3d4d",
+      "size_bytes": 1551215
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_InceptionTime_DL029_LR02_F02.pt": {
+      "sha256": "d2493401b73abfe8983019d93cc9d6c56aa0f110614438307a4a8fe3685ed321",
+      "size_bytes": 1551215
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_InceptionTime_DL029_LR02_F03.pt": {
+      "sha256": "59812488cf0b32b2dc67219aa90a4f62347c9a9d03f2df21d4e6ae744c0882fa",
+      "size_bytes": 1551215
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_InceptionTime_DL029_LR02_FULL.pt": {
+      "sha256": "4af3a9df234fecded06af5feb020807985f6555b3efe6559b711d2ee68f955cb",
+      "size_bytes": 1551215
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_LSTM_DL008_LR01_F01.pt": {
+      "sha256": "518a155c1a21cfb61940bcd6ae6d973908bfebcf447a73068f3678c65ed1c308",
+      "size_bytes": 694867
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_LSTM_DL008_LR01_F02.pt": {
+      "sha256": "edcde4b5ed24ed0f972caca81006c305626e5d3d89208b9e3f7f766bcbf763bd",
+      "size_bytes": 694867
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_LSTM_DL008_LR01_F03.pt": {
+      "sha256": "ff593d233b71ae99b46fd31f0cc4d5c68d815f68a2b2712106b069e1cf73c929",
+      "size_bytes": 694867
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_LSTM_DL008_LR01_FULL.pt": {
+      "sha256": "3dfdfe5925e608857ca2c2cfd8bf7ebb416fde372ebccafd47a6bfb2e2d125de",
+      "size_bytes": 694867
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_LSTM_DL008_LR02_F01.pt": {
+      "sha256": "4c9e36158af8470c3505e0675ac65e494f287b25aba3c4d430c5be5539a05e10",
+      "size_bytes": 694867
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_LSTM_DL008_LR02_F02.pt": {
+      "sha256": "d5bd0f7e76b9d324c7db3b9b088553d4a98ed07f250a1a8a58ee703bf02007b0",
+      "size_bytes": 694867
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_LSTM_DL008_LR02_F03.pt": {
+      "sha256": "60707da2e25c47e6ebdacc1afe93f256bb1eec6dc6978fd89635f978702a9148",
+      "size_bytes": 694867
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_LSTM_DL014_LR01_F01.pt": {
+      "sha256": "d0d4bb2cc3d088f0bfa425328cf14ec47374ab5e48e6afbda05fb2234ccbec9d",
+      "size_bytes": 694867
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_LSTM_DL014_LR01_F02.pt": {
+      "sha256": "3123ef5f2f0d66e55629a7173b255c847a1508fd5b5436e997fa49e6bc117435",
+      "size_bytes": 694867
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_LSTM_DL014_LR01_F03.pt": {
+      "sha256": "62148d491acfdcf363e9d62b5aad2cc4ef47833cc0304567672119154fd92183",
+      "size_bytes": 694867
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_LSTM_DL014_LR02_F01.pt": {
+      "sha256": "bc2360ab03d4d570bd89b2bfe8c34178efb3353719a31ddb16140ee169b3a8ac",
+      "size_bytes": 694867
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_LSTM_DL014_LR02_F02.pt": {
+      "sha256": "4e21e7df1a7cfffec92ce3f92ea42449014003bd1e7180370d46bf2f6c587b01",
+      "size_bytes": 694867
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_LSTM_DL014_LR02_F03.pt": {
+      "sha256": "524244491b557768cfc7d750bf86e0551feca92975fc3fb0def4235b7930cd69",
+      "size_bytes": 694867
+    },
+    "03_Modelos/T08_Optimization/checkpoints/OPT_LSTM_DL014_LR02_FULL.pt": {
+      "sha256": "34ce9de888dd656f20f2456c6f5860fac377bc91bdef5f30688911dadb77e35f",
+      "size_bytes": 694867
+    },
+    "03_Modelos/T08_Optimization/figures/SKAB_03_T08_global_vs_stability.png": {
+      "sha256": "a2dce436821ebf096513b2e16da9ecd7b9a55bb451b9f71180a976489f798f90",
+      "size_bytes": 432899
+    },
+    "03_Modelos/T08_Optimization/figures/SKAB_03_T08_global_vs_stability.svg": {
+      "sha256": "72fa3298a8a858becd68a2627d0290763a8bb9681d133db0f068516a7e673f8b",
+      "size_bytes": 31906
+    },
+    "03_Modelos/T08_Optimization/figures/SKAB_03_T08_optimization_comparison.png": {
+      "sha256": "a9395a123582570b6dbd33e24b7814713688bc8db999ee0aad14d8bcac297e5b",
+      "size_bytes": 152391
+    },
+    "03_Modelos/T08_Optimization/figures/SKAB_03_T08_optimization_comparison.svg": {
+      "sha256": "871c5b49a55ef685f0495935661b953b443cfc251453bd56a1cd0f42bf752c11",
+      "size_bytes": 9912
+    },
+    "03_Modelos/T08_Optimization/figures/SKAB_03_T08_threshold_sensitivity.png": {
+      "sha256": "6819b73052e2271b0407a8d471554d1029f131b771142e0be8cd9c44e5f19451",
+      "size_bytes": 304032
+    },
+    "03_Modelos/T08_Optimization/figures/SKAB_03_T08_threshold_sensitivity.svg": {
+      "sha256": "9a25f79fb0241a847b4917776ad444a4293c321178fc2c5a882ca1d5fbb49586",
+      "size_bytes": 39224
+    },
+    "03_Modelos/T08_Optimization/oof/OPT_CNN1D_DL001_LR01_oof.csv": {
+      "sha256": "8a440dbf327afd75a09d46bf234961310b141ff36914b32066114588cb3fcc59",
+      "size_bytes": 921425
+    },
+    "03_Modelos/T08_Optimization/oof/OPT_CNN1D_DL001_LR02_oof.csv": {
+      "sha256": "4f35cae65cf0ffea7f658165f0ca15013b41720cfba9560da32dea2bbd8d0ede",
+      "size_bytes": 916779
+    },
+    "03_Modelos/T08_Optimization/oof/OPT_CNN1D_DL034_LR01_oof.csv": {
+      "sha256": "72ca0cdef767906f2f51a02c14840acff3872e6347969b2d758fe0bfe4f98a36",
+      "size_bytes": 907570
+    },
+    "03_Modelos/T08_Optimization/oof/OPT_CNN1D_DL034_LR02_oof.csv": {
+      "sha256": "2f84acbeecd855ca70944195e3c53dfd96b7d239d066254de226689e1dc7f4d3",
+      "size_bytes": 915776
+    },
+    "03_Modelos/T08_Optimization/oof/OPT_InceptionTime_DL029_LR01_oof.csv": {
+      "sha256": "d799a9ae206cf629ab7b93f41d8ef4cc5bf3ad72d68e54786261ba992b3ce98a",
+      "size_bytes": 918308
+    },
+    "03_Modelos/T08_Optimization/oof/OPT_InceptionTime_DL029_LR02_oof.csv": {
+      "sha256": "fe9d7d388d563db92d4051a2e9d9efbef60df2da67a8a8aa358194386c69b90f",
+      "size_bytes": 920995
+    },
+    "03_Modelos/T08_Optimization/oof/OPT_LSTM_DL008_LR01_oof.csv": {
+      "sha256": "1d9d700359cf95572090909e0ad541d94b44f1ef0c9cd4b013984b6da14d956d",
+      "size_bytes": 909769
+    },
+    "03_Modelos/T08_Optimization/oof/OPT_LSTM_DL008_LR02_oof.csv": {
+      "sha256": "6b73d2dde7f3970082408bfcee72378eb8133ba691d58254bdbf6a8bbec2e73b",
+      "size_bytes": 910208
+    },
+    "03_Modelos/T08_Optimization/oof/OPT_LSTM_DL014_LR01_oof.csv": {
+      "sha256": "560f0f7af4aeab5706bfd4813ba67652f3da2a4fff6e6e92e88c5a3c2a965261",
+      "size_bytes": 908178
+    },
+    "03_Modelos/T08_Optimization/oof/OPT_LSTM_DL014_LR02_oof.csv": {
+      "sha256": "a61841f046ca0f825ef4b854e6b5d7f0e1ac0ce584bca117d5d95202299e2281",
+      "size_bytes": 911099
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_CNN1D_DL034_LR01_default_train.csv": {
+      "sha256": "caecd6e263a796efce1392be1c7d44cbe90a49e41b962f58331d95c0348a6e37",
+      "size_bytes": 742136
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_CNN1D_DL034_LR01_default_validation.csv": {
+      "sha256": "c75989f0f008fdc9adf5bdde3a5ca038bc5eb081ad2c6b8d0e61c23ed6ba6a96",
+      "size_bytes": 252303
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_CNN1D_DL034_LR01_oof_stability_train.csv": {
+      "sha256": "f03a3701fdca59fdd535c6c89c5adeec512798b8a2b7462bf7d2139459f90989",
+      "size_bytes": 742136
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_CNN1D_DL034_LR01_oof_stability_validation.csv": {
+      "sha256": "a8a49865f9e64ead92c786dfd7a9ba4f04d913b2e659aeb5a9679924a050b660",
+      "size_bytes": 252303
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_CNN1D_DL034_LR02_default_train.csv": {
+      "sha256": "db59700c85096ff1aba162983c005ebd86961358679384e84b0a142460a2107e",
+      "size_bytes": 726119
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_CNN1D_DL034_LR02_default_validation.csv": {
+      "sha256": "c84b187d589e2d4e76fb9ea1353717acb31dd79c2dd2b9c492dc65d3b2a33ef5",
+      "size_bytes": 247451
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_CNN1D_DL034_LR02_oof_global_train.csv": {
+      "sha256": "80531a771abd077a8f4782747994d2a41dc58b8a64ba12893aee930bf1f18cd7",
+      "size_bytes": 726119
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_CNN1D_DL034_LR02_oof_global_validation.csv": {
+      "sha256": "3b89608bca207bf959df933933b01dc9de25f5357d63c599ce368d1d9ce772e5",
+      "size_bytes": 247451
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_InceptionTime_DL029_LR01_default_train.csv": {
+      "sha256": "08d8263b4e18cfe0c24352234a39058dca44793cb0d9bfc2aae78bf733ae2cc9",
+      "size_bytes": 742886
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_InceptionTime_DL029_LR01_default_validation.csv": {
+      "sha256": "fabf09513c13903a1268a92389bbe1ae60442937497c5fcd6a3a1f630752c2af",
+      "size_bytes": 252184
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_InceptionTime_DL029_LR01_oof_global_train.csv": {
+      "sha256": "5211c5f5d18b7add94999f7d824866ce6761803a7ffa69bdca4e9a46da589517",
+      "size_bytes": 742886
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_InceptionTime_DL029_LR01_oof_global_validation.csv": {
+      "sha256": "b74f4c89bc7eb2eee5544cb0b34dd8fdda602d22a02032f6d424f6f775d90a04",
+      "size_bytes": 252184
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_InceptionTime_DL029_LR02_default_train.csv": {
+      "sha256": "ef1d8eaed06556c29637c77d804fefd64356985fa7fa0985baf3c3306e03a950",
+      "size_bytes": 734583
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_InceptionTime_DL029_LR02_default_validation.csv": {
+      "sha256": "62c43ebc2b5158189e732d01081dc4dee35604094428b959e3fb373a1857c170",
+      "size_bytes": 250148
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_InceptionTime_DL029_LR02_oof_stability_train.csv": {
+      "sha256": "b399f41857773943a63d23ce0fc299d6fcaec0fdf1335ac304a90d5e5ccaed3f",
+      "size_bytes": 734583
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_InceptionTime_DL029_LR02_oof_stability_validation.csv": {
+      "sha256": "7d50eea68b96a1fd2ed1134b678dddc8c97aa293f881a08ba2ab52f0a59e6c1e",
+      "size_bytes": 250148
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_LSTM_DL008_LR01_default_train.csv": {
+      "sha256": "5d34eea4774373501014239721ef9cb3842a83108422a7bd99a6cf2622f5620f",
+      "size_bytes": 719306
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_LSTM_DL008_LR01_default_validation.csv": {
+      "sha256": "f1226a806c25e73b86688cd05925524e426d9b9cc73e0963a765d146c1135ac2",
+      "size_bytes": 247489
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_LSTM_DL008_LR01_oof_stability_train.csv": {
+      "sha256": "319df2b06c14999e0e60be711c5e34767f8b221117b1e4da02709544a49c582d",
+      "size_bytes": 719306
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_LSTM_DL008_LR01_oof_stability_validation.csv": {
+      "sha256": "61f33ac73f27e441ba610df7178bdef426bd636e730897d3ff88f4fb677acf55",
+      "size_bytes": 247489
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_LSTM_DL014_LR02_default_train.csv": {
+      "sha256": "9e34e063b3ff574ee2ce2e79ae5b13f1dd3998e5058114321955379daefc82ef",
+      "size_bytes": 722461
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_LSTM_DL014_LR02_default_validation.csv": {
+      "sha256": "bc0bb0f6191a158f157c7b5076fe6cbab1741a724eea5de2bf1fa7b817b05471",
+      "size_bytes": 248077
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_LSTM_DL014_LR02_oof_global_train.csv": {
+      "sha256": "cecf4f0be0dac71782c1407a64c6441934f5f9aa97e4c6730e4c8cf755b1634b",
+      "size_bytes": 722461
+    },
+    "03_Modelos/T08_Optimization/predictions/OPT_LSTM_DL014_LR02_oof_global_validation.csv": {
+      "sha256": "8684a0c29f792623e0e3477ee2abb010fa2ab25b5a9b9423320cc0e7b98a05e4",
+      "size_bytes": 248077
+    },
+    "03_Modelos/T08_Optimization/results/OPT_CNN1D_DL034_LR01_default_result.json": {
+      "sha256": "8e0007cce468e0f28da20ca61df1f2a1a71d08280eaceacf14b5421663b3d18f",
+      "size_bytes": 1240
+    },
+    "03_Modelos/T08_Optimization/results/OPT_CNN1D_DL034_LR01_oof_stability_result.json": {
+      "sha256": "710be1a842b1ecf02b05ff7b1449dc9d78a5150e5ac6a257f675bd0fab63b238",
+      "size_bytes": 1251
+    },
+    "03_Modelos/T08_Optimization/results/OPT_CNN1D_DL034_LR02_default_result.json": {
+      "sha256": "e72f523ddc216c767f1f966547cda9dfa8ac626ee4c542410ac0508e98fcca3f",
+      "size_bytes": 1238
+    },
+    "03_Modelos/T08_Optimization/results/OPT_CNN1D_DL034_LR02_oof_global_result.json": {
+      "sha256": "226ca66916d4a3b5eab5e641c26e1dd52d375d0530e4b937ed3d96f3e04fe5ba",
+      "size_bytes": 1246
+    },
+    "03_Modelos/T08_Optimization/results/OPT_InceptionTime_DL029_LR01_default_result.json": {
+      "sha256": "3caee016ad1f47f2c2f672671e3556217b299d6c3077fd237f9f6908ffef47ac",
+      "size_bytes": 1278
+    },
+    "03_Modelos/T08_Optimization/results/OPT_InceptionTime_DL029_LR01_oof_global_result.json": {
+      "sha256": "91740532765950b0ae954c6508210d9a6e9c338a7f5b9385833600fd84f6ce52",
+      "size_bytes": 1287
+    },
+    "03_Modelos/T08_Optimization/results/OPT_InceptionTime_DL029_LR02_default_result.json": {
+      "sha256": "dbdc6f225993e5bd91a57cf7a3f724f66cd2b0046569a3ac545927d8d1597037",
+      "size_bytes": 1281
+    },
+    "03_Modelos/T08_Optimization/results/OPT_InceptionTime_DL029_LR02_oof_stability_result.json": {
+      "sha256": "bfe2830aa982651bfd755fa6e99a4a3657d3f04fb1d3c24de7dd1c0c920decef",
+      "size_bytes": 1294
+    },
+    "03_Modelos/T08_Optimization/results/OPT_LSTM_DL008_LR01_default_result.json": {
+      "sha256": "85e38962ea027d46c2944feaf1dba36698ee6c0469ec340121910957889ebb33",
+      "size_bytes": 1236
+    },
+    "03_Modelos/T08_Optimization/results/OPT_LSTM_DL008_LR01_oof_stability_result.json": {
+      "sha256": "756a1e64cf6dc6efc12095f8ffb72fba2f77c994301ce418a99f96a3401e06e3",
+      "size_bytes": 1248
+    },
+    "03_Modelos/T08_Optimization/results/OPT_LSTM_DL014_LR02_default_result.json": {
+      "sha256": "b1fd97094a7e3e2afd81d0f70e04ad1a1bf39ad9ad33de00589364d771b00680",
+      "size_bytes": 1236
+    },
+    "03_Modelos/T08_Optimization/results/OPT_LSTM_DL014_LR02_oof_global_result.json": {
+      "sha256": "aedbdc374cec84d8c115fbbf89e5e62cf540b0bfa574bf982b5741f4bc828293",
+      "size_bytes": 1243
+    },
+    "07_Documentacao/SKAB_03_T08_architecture_sources.json": {
+      "sha256": "aa2e64561fb0833fb7e97fb00bb410952491ada3d2624b67c7e8784f6b6a457f",
+      "size_bytes": 10896
+    },
+    "07_Documentacao/SKAB_03_T08_plan.json": {
+      "sha256": "a4d664c34207bff226398b1b7f0f79f7c81afa1be4df52f0141fa1a2fdf197a8",
+      "size_bytes": 10444
+    }
+  },
+  "test_loaded": false,
+  "final_model_selected": false,
+  "limitations": [
+    "Input representations selected using previous validation results.",
+    "Not a fully nested cross-validation design.",
+    "Inner folds grouped by experiment.",
+    "Preprocessing and class weights fitted using inner-training observations only.",
+    "OOF thresholds selected on OOF predictions; OOF selection scores are not independent estimates of the selected procedure.",
+    "Fixed training duration of ten epochs.",
+    "Restricted learning-rate search.",
+    "No claim of exhaustive hyperparameter optimization.",
+    "Final test partition remained reserved."
+  ],
+  "training_minutes": 3.4156199691502023,
+  "execution_minutes": 4.258411502483326
+}

@@ -1,0 +1,17 @@
+test,status
+previous_products_verified,passed
+partition_equivalence,passed
+experimental_independence,passed
+predictor_roles_preserved,passed
+causal_indices,passed
+experiment_boundaries,passed
+temporal_gap_boundaries,passed
+sensor_values_preserved,passed
+padding_mask_consistency,passed
+persisted_arrays_verified,passed
+synthetic_sequence_correctness,passed
+causal_prefix_invariance,passed
+label_independence,passed
+previous_coverage_equivalence,passed
+full_observation_coverage,passed
+source_integrity_preserved,passed

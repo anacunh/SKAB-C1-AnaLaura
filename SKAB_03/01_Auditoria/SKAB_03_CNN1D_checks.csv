@@ -1,0 +1,14 @@
+Verificação,Resultado
+previous_products_verified,Aprovada
+previous_products_preserved,Aprovada
+all_screening_configurations,Aprovada
+all_final_configurations,Aprovada
+refinement_completed,Aprovada
+checkpoints_available,Aprovada
+prediction_files_available,Aprovada
+full_prediction_coverage,Aprovada
+all_metrics_finite,Aprovada
+best_weights_preserved,Aprovada
+training_labels_preserved,Aprovada
+validation_labels_preserved,Aprovada
+test_not_loaded,Aprovada

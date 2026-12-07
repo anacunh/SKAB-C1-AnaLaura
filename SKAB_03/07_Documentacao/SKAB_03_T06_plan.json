@@ -1,0 +1,53 @@
+{
+  "architecture": "InceptionTime",
+  "architecture_version": "Masked_InceptionTime_compact_v1",
+  "architecture_type": "single_adapted_inception_network",
+  "scenario": "B",
+  "seed": 42,
+  "batch_size": 256,
+  "screen_epochs": 3,
+  "max_epochs": 25,
+  "patience": 5,
+  "top_k": 8,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "threshold": 0.5,
+  "optimizer": "AdamW",
+  "selection_metric": "validation_F1",
+  "input_channels": 9,
+  "inception_modules": 6,
+  "filters_per_branch": 16,
+  "bottleneck_channels": 16,
+  "kernel_sizes": [
+    9,
+    19,
+    39
+  ],
+  "pooling_kernel": 3,
+  "residual_interval": 3,
+  "classifier_hidden_units": 64,
+  "dropout": 0.2,
+  "masked_global_average_pooling": true,
+  "grid_sha256": "fc03ce410442a9197ff7299617a8630de6a2bb700a8ec812872eb0d61522fcdd",
+  "previous_record_sha256": "98e14fbbc98e737e699dfc1e61bf1badc3b61b3e2b176112100ed2d602c9a884",
+  "previous_record_hashes": {
+    "T04": "51802f4f48a0c8d97fae295d503a777e648d1edc4edb1d9a898f44e16052948b",
+    "T05": "98e14fbbc98e737e699dfc1e61bf1badc3b61b3e2b176112100ed2d602c9a884"
+  },
+  "input_hashes": {
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/02_Dados_Preparados/SKAB_03_B_train_GAP01_indices.npz": "5728bd5633bb8332e822d1c12b6a93bf45cef3466079b08c64c5329f3c3fd01b",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/02_Dados_Preparados/SKAB_03_B_train_GAP02_indices.npz": "c5978e6dd38e7c4aa5afdbdebf24cdb19005b6f54cebf2aab6e53fc518b9d652",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/02_Dados_Preparados/SKAB_03_B_train_GAP03_indices.npz": "c5978e6dd38e7c4aa5afdbdebf24cdb19005b6f54cebf2aab6e53fc518b9d652",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/02_Dados_Preparados/SKAB_03_B_train_PP01_sensors.npy": "da45c3c4e8c91963ac62a760b42f20656ed0625dec55424b078edd664fa3965c",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/02_Dados_Preparados/SKAB_03_B_train_PP02_sensors.npy": "6317d421daf6b41deeac811d2c853caaf23b0e083e2c06ee9560bc5cf783fb97",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/02_Dados_Preparados/SKAB_03_B_train_PP03_sensors.npy": "c1cc13d5274154a1ca2b8428ead81d2c3a412556774fa80bb5cbd9173deccb42",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/02_Dados_Preparados/SKAB_03_B_validation_GAP01_indices.npz": "5e8947bc7a2e82b1ca7ce0c0c130d8d4bc5c91053c323cf05883255b087e7f6d",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/02_Dados_Preparados/SKAB_03_B_validation_GAP02_indices.npz": "fa493cf1e33474b0144ba5e26e33c91bca4fbe38757277904a8f4f50df12b406",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/02_Dados_Preparados/SKAB_03_B_validation_GAP03_indices.npz": "a3eb2e0df178e7258b6dc77aaf8fa6bce37be197870365b64e12fc8738c99873",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/02_Dados_Preparados/SKAB_03_B_validation_PP01_sensors.npy": "949f33e7777e1ae555e5b3ab60242fcac29654ab33767d9a453b2d766dc96a76",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/02_Dados_Preparados/SKAB_03_B_validation_PP02_sensors.npy": "6332498ee9878c38cc62429a658924290aab285c532ab18eadcd82fea04ad7ac",
+    "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/02_Dados_Preparados/SKAB_03_B_validation_PP03_sensors.npy": "03d734fe4d87507ae6cf5db2ac711ccd85b3eb01a2aafac4915b5909ece14724"
+  },
+  "test_loaded": false,
+  "signature": "7e561498d3848c44102b755ce867cac71a263b915e1350e1635ee359277d01dd"
+}

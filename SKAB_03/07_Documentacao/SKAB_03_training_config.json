@@ -1,0 +1,40 @@
+{
+  "session": "SKAB_03",
+  "scenario": "B",
+  "seed": 42,
+  "architectures": [
+    "CNN1D",
+    "LSTM",
+    "InceptionTime"
+  ],
+  "input_channels": 9,
+  "physical_sensor_channels": 8,
+  "validity_mask_channels": 1,
+  "batch_size": 256,
+  "optimizer": "AdamW",
+  "initial_learning_rate": 0.001,
+  "initial_weight_decay": 0.0001,
+  "loss": "BCEWithLogitsLoss",
+  "maximum_initial_epochs": 25,
+  "early_stopping_patience": 5,
+  "early_stopping_metric": "validation_F1",
+  "minimum_improvement": 0.0001,
+  "initial_threshold": 0.5,
+  "gradient_clipping_norm": 1.0,
+  "initial_configurations_per_architecture": 34,
+  "nominal_initial_configurations_total": 102,
+  "class_weights": {
+    "unweighted": {
+      "pos_weight": 1.0
+    },
+    "balanced": {
+      "pos_weight": 1.8581727618298598
+    }
+  },
+  "checkpoint_best_weights": true,
+  "resume_completed_configurations": true,
+  "full_validation_coverage": true,
+  "test_loaded": false,
+  "final_model_selected": false,
+  "validation_used_for_model_selection": true
+}

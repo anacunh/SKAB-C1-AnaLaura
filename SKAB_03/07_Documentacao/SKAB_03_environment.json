@@ -1,0 +1,25 @@
+{
+  "software": {
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "torch": "2.14.1+cpu",
+    "matplotlib": "3.10.0",
+    "joblib": "1.6.0"
+  },
+  "hardware": {
+    "cpu_count": 2,
+    "gpu_available": false,
+    "device": "cpu",
+    "cuda_version": null,
+    "gpu_name": null,
+    "gpu_memory_GB": null,
+    "ram_GB": 12.67
+  },
+  "seed": 42,
+  "cudnn_deterministic": true,
+  "cudnn_benchmark": false
+}

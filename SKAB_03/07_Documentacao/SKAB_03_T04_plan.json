@@ -1,0 +1,20 @@
+{
+  "architecture": "CNN1D",
+  "scenario": "B",
+  "seed": 42,
+  "batch_size": 256,
+  "screen_epochs": 3,
+  "max_epochs": 25,
+  "patience": 5,
+  "top_k": 8,
+  "learning_rate": 0.001,
+  "threshold": 0.5,
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "selection_metric": "validation_F1",
+  "input_channels": 9,
+  "test_loaded": false,
+  "grid_sha256": "fc03ce410442a9197ff7299617a8630de6a2bb700a8ec812872eb0d61522fcdd",
+  "previous_record_sha256": "c8f50cd97f2f492f6f50869e7c5ce6044721a69b442dc2e1798538d4b31d5124",
+  "architecture_version": "CNN1D_v1"
+}

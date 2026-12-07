@@ -1,0 +1,93 @@
+{
+  "session": "SKAB_03",
+  "protocol": "SKAB_V1",
+  "scenario": "B",
+  "sensors": [
+    "Accelerometer1RMS",
+    "Accelerometer2RMS",
+    "Current",
+    "Pressure",
+    "Temperature",
+    "Thermocouple",
+    "Voltage",
+    "Volume Flow RateRMS"
+  ],
+  "target": "anomaly",
+  "gap_policies_seconds": {
+    "GAP01": 1.0,
+    "GAP02": 2.0,
+    "GAP03": 5.0
+  },
+  "window_lengths": [
+    5,
+    10,
+    20,
+    30,
+    60,
+    100
+  ],
+  "maximum_window": 100,
+  "window_unit": "observations",
+  "sequence_alignment": "right_aligned",
+  "prediction_target": "current_observation",
+  "padding": "left_zero_padding",
+  "padding_index": -1,
+  "explicit_validity_mask": true,
+  "normalize_valid_values_only": true,
+  "normalization_performed": false,
+  "padding_after_normalization": 0.0,
+  "mask_available_for_model_input": true,
+  "causal_sequences": true,
+  "cross_experiment_sequences": false,
+  "cross_partition_sequences": false,
+  "cross_gap_sequences": false,
+  "future_information_allowed": false,
+  "metadata_as_predictors": false,
+  "samples_removed": 0,
+  "samples_added": 0,
+  "interpolation_performed": false,
+  "test_loaded": false,
+  "storage": "Shared sensor arrays and compressed maximum-window indices",
+  "source_files": {
+    "train": {
+      "file": "02_Pre_Processamento/SKAB_02_B_train_temporal.pkl",
+      "sha256": "87ceb04c2d61dcd408389e811392a1486de7de66e1b5e5dbd6d4cec06e2cbeab"
+    },
+    "validation": {
+      "file": "02_Pre_Processamento/SKAB_02_B_validation_temporal.pkl",
+      "sha256": "0c63d347afd9ccfd4afb7c1214b35d5f0e6c7971a76d1dc42fecd123f9a78a1a"
+    }
+  },
+  "sequence_files": [
+    {
+      "split": "train",
+      "policy": "GAP01",
+      "file": "02_Dados_Preparados/SKAB_03_B_train_GAP01_indices.npz"
+    },
+    {
+      "split": "train",
+      "policy": "GAP02",
+      "file": "02_Dados_Preparados/SKAB_03_B_train_GAP02_indices.npz"
+    },
+    {
+      "split": "train",
+      "policy": "GAP03",
+      "file": "02_Dados_Preparados/SKAB_03_B_train_GAP03_indices.npz"
+    },
+    {
+      "split": "validation",
+      "policy": "GAP01",
+      "file": "02_Dados_Preparados/SKAB_03_B_validation_GAP01_indices.npz"
+    },
+    {
+      "split": "validation",
+      "policy": "GAP02",
+      "file": "02_Dados_Preparados/SKAB_03_B_validation_GAP02_indices.npz"
+    },
+    {
+      "split": "validation",
+      "policy": "GAP03",
+      "file": "02_Dados_Preparados/SKAB_03_B_validation_GAP03_indices.npz"
+    }
+  ]
+}

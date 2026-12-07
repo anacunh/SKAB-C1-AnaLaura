@@ -1,0 +1,42 @@
+{
+  "01_Auditoria/SKAB_03_final_algorithm_summary.csv": {
+    "sha256": "760b4196ce2513a3df2cbf8dcde75f2363c0851ed2628104e845a28c2323ef2e",
+    "size_bytes": 1310
+  },
+  "01_Auditoria/SKAB_03_final_checks.csv": {
+    "sha256": "cbe45eff15a6ce7cdf61d78619574b10eaefe76ec930742aaaffb8c961246030",
+    "size_bytes": 1090
+  },
+  "01_Auditoria/SKAB_03_final_product_audit.csv": {
+    "sha256": "690e6e91b4e480b59b7f89acfddd8f4611317ad93ae091a1e6ccec194e02407d",
+    "size_bytes": 229699
+  },
+  "01_Auditoria/SKAB_03_final_record_audit.csv": {
+    "sha256": "fbddc6b36aa6d4e5461fdddf56947e0050605268fd9c229ad0412d98468b3a0e",
+    "size_bytes": 3034
+  },
+  "07_Documentacao/SKAB_03_T10_task_register.csv": {
+    "sha256": "7ad3d78f1ad45313074b26d7b982f422498731e9c16bca8176231294bd61090f",
+    "size_bytes": 430
+  },
+  "07_Documentacao/SKAB_03_final_environment.json": {
+    "sha256": "655767feae0565afab517c7ba887c0ce46027e205eb709049db45bb22755a92e",
+    "size_bytes": 771
+  },
+  "07_Documentacao/SKAB_03_final_report.md": {
+    "sha256": "125cfc2da35c4a99b15db04e4627e86d68e6b5cbad070db2c4ee287d2ccec9f9",
+    "size_bytes": 3038
+  },
+  "07_Documentacao/SKAB_03_followup_plan.csv": {
+    "sha256": "3cce1d723e07de383a056c2ab7eb6ab52b8f3e9b2df574d75387dfc4d8c85305",
+    "size_bytes": 1063
+  },
+  "07_Documentacao/SKAB_03_methodological_limitations.csv": {
+    "sha256": "aa717a39da6ef63403072c79ab1e0c069743763a3981a2af7442b5b89e73a99d",
+    "size_bytes": 966
+  },
+  "07_Documentacao/SKAB_03_to_SKAB_04.json": {
+    "sha256": "ddd3d078eb76a125aeb037681715c2ab6798017d2058ac9331328ce71bd8b659",
+    "size_bytes": 111863
+  }
+}
