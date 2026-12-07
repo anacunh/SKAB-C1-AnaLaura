@@ -1,0 +1,184 @@
+{
+  "session": "SKAB_04",
+  "session_number": 20,
+  "total_planned_sessions": 21,
+  "protocol": "SKAB_V1",
+  "scenario": "B",
+  "seed": 42,
+  "source_session": "SKAB_03",
+  "source_commit": "c38498a0155ebc0e2e2ee35fc23efff5dbfa2f06",
+  "partition_lock_sha256": "a00238d189aef773654f519a43f43d08462d09af64c00606728683c8e263637e",
+  "metric_lock_sha256": "fc06fd4e7297bcc4e9172096b54c31cd8cdafe99faeff1c4742b8f559bafa48f",
+  "source_handoff_sha256": "ddd3d078eb76a125aeb037681715c2ab6798017d2058ac9331328ce71bd8b659",
+  "source_architecture_sha256": "aa2e64561fb0833fb7e97fb00bb410952491ada3d2624b67c7e8784f6b6a457f",
+  "sensors": [
+    "Accelerometer1RMS",
+    "Accelerometer2RMS",
+    "Current",
+    "Pressure",
+    "Temperature",
+    "Thermocouple",
+    "Voltage",
+    "Volume Flow RateRMS"
+  ],
+  "target": "anomaly",
+  "gap_policies_seconds": {
+    "GAP01": 1.0,
+    "GAP02": 2.0,
+    "GAP03": 5.0
+  },
+  "window_lengths": [
+    5,
+    10,
+    20,
+    30,
+    60,
+    100
+  ],
+  "train_samples": 21805,
+  "validation_samples": 7661,
+  "development_samples": 29466,
+  "train_experiments": 20,
+  "validation_experiments": 7,
+  "reserved_test_experiments": 7,
+  "reserved_test_samples": 7935,
+  "previous_nominal_configurations": 457,
+  "previous_eligible_configurations": 455,
+  "retained_candidates": 34,
+  "priority_candidates": 4,
+  "reference_classical_F1": 0.9016360331246212,
+  "reference_classical_F1_macro": 0.9273390849260172,
+  "reference_neural_F1": 0.8594122319301033,
+  "reference_neural_F1_macro": 0.8952904052903481,
+  "primary_metrics": [
+    "F1",
+    "F1_macro"
+  ],
+  "secondary_metrics": [
+    "FAR_pct",
+    "MAR_pct",
+    "MCC",
+    "ROC_AUC",
+    "AP",
+    "experiment_F1_mean",
+    "experiment_F1_min"
+  ],
+  "scientific_constraints": [
+    "Scenario B remains the primary protocol.",
+    "The test partition must remain reserved.",
+    "All transformations must be fitted only within their permitted training partitions.",
+    "Temporal features must be causal.",
+    "No window may cross experiment boundaries or disallowed temporal gaps.",
+    "Out-of-fold predictions must be used for calibration and ensemble fitting when applicable.",
+    "Random splitting is a methodological contrast, not a replacement for grouped validation.",
+    "The final comparison must report anomaly F1 and macro F1.",
+    "Experiment-level stability must be interpreted alongside false and missed alarm rates.",
+    "No threshold or model selection may use the final test labels.",
+    "Hybrid ensembles must be distinguished from pure raw-sequence neural models.",
+    "Official benchmark superiority requires a compatible experimental protocol."
+  ],
+  "additional_constraints": [
+    "Preserve all prior model results.",
+    "Do not tune models using test labels.",
+    "Distinguish pure neural and hybrid ensembles.",
+    "Apply tsfresh to causal windows only.",
+    "Fit dimensionality reduction on training data.",
+    "Keep random splitting as diagnostic contrast.",
+    "Use grouped internal validation for tuning.",
+    "Use out-of-fold probabilities for calibration and ensemble fitting.",
+    "Report uncertainty at experiment level.",
+    "Report failed optimization attempts.",
+    "Do not change metrics or partitions to artificially improve results.",
+    "Preserve explicit model lineage.",
+    "Retain both initial and optimized candidates."
+  ],
+  "optimization_goals": {
+    "improve_pure_neural_F1": true,
+    "reference_F1_to_surpass": 0.9016360331246212,
+    "reference_macro_F1_to_surpass": 0.9273390849260172,
+    "improve_experiment_generalization": true,
+    "reduce_missed_alarms": true,
+    "control_false_alarms": true,
+    "superiority_required_for_completion": false
+  },
+  "followup_plan": [
+    {
+      "order": 1,
+      "activity": "Recovery and verification of prior products",
+      "purpose": "Preserve partitions, metrics and candidate lineage",
+      "status": "pending"
+    },
+    {
+      "order": 2,
+      "activity": "Complementary tsfresh features",
+      "purpose": "Evaluate additional causal statistical features",
+      "status": "pending"
+    },
+    {
+      "order": 3,
+      "activity": "PCA and UMAP",
+      "purpose": "Characterize representations and experiment separation",
+      "status": "pending"
+    },
+    {
+      "order": 4,
+      "activity": "Random versus grouped validation",
+      "purpose": "Quantify the effect of non-independent partitions",
+      "status": "pending"
+    },
+    {
+      "order": 5,
+      "activity": "Targeted neural optimization",
+      "purpose": "Investigate architecture capacity, learning rate, regularization and convergence",
+      "status": "pending"
+    },
+    {
+      "order": 6,
+      "activity": "Probability calibration",
+      "purpose": "Assess probability reliability using development data",
+      "status": "pending"
+    },
+    {
+      "order": 7,
+      "activity": "Ensemble evaluation",
+      "purpose": "Evaluate classical, neural and hybrid combinations with out-of-fold predictions",
+      "status": "pending"
+    },
+    {
+      "order": 8,
+      "activity": "Robustness and uncertainty",
+      "purpose": "Evaluate experiment-level failures, seed variability and sensitivity to input perturbations",
+      "status": "pending"
+    },
+    {
+      "order": 9,
+      "activity": "SHAP and physical interpretation",
+      "purpose": "Identify influential sensors and model behavior under normal and anomalous conditions",
+      "status": "pending"
+    },
+    {
+      "order": 10,
+      "activity": "Consolidation and audit",
+      "purpose": "Prepare final candidate selection before testing",
+      "status": "pending"
+    }
+  ],
+  "methodological_limitations": [
+    "The present results are validation results, not final test estimates.",
+    "The classical and neural searches used different effective training budgets.",
+    "Nominal configurations are not independent training repetitions.",
+    "The initial neural screening used three epochs and refined only eight configurations per architecture.",
+    "T08 investigated two learning rates and fixed ten-epoch optimization runs.",
+    "T08 representations were selected using prior development validation results.",
+    "Some high pooled-F1 models perform poorly on individual experiments.",
+    "A high minimum experiment F1 alone does not establish operational robustness.",
+    "Original standard-deviation conventions are not uniform across all prior tasks.",
+    "The global descriptive EDA included labels from experiments subsequently reserved for testing.",
+    "The official SKAB benchmark has not yet been reproduced under a comparable protocol.",
+    "No statistical superiority claim is supported by the current selection alone."
+  ],
+  "test_loaded": false,
+  "final_model_selected": false,
+  "new_models_trained": 0,
+  "signature": "748e4a689dc7ca144c1c342e3e290f46c975d4fa6c8cf777c8125fe8b9d5d086"
+}

@@ -1,0 +1,91 @@
+{
+    "session": "SKAB_04",
+    "task": 10,
+    "timestamp_utc": "2026-12-07T06:04:00.171715+00:00",
+    "protocol": "SKAB_V1",
+    "scenario": "B",
+    "tasks_completed": 10,
+    "tasks_total": 10,
+    "previous_records_audited": 9,
+    "previous_checks_approved": 182,
+    "product_references_audited": 235,
+    "distinct_previous_products": 235,
+    "historical_candidates": 34,
+    "historical_priority_candidates": 4,
+    "complementary_configurations": 37,
+    "complementary_priority_candidates": 10,
+    "pareto_configurations": 18,
+    "best_validation_results": {
+        "F1": {
+            "configuration": "RF_FE09::original",
+            "value": 0.9016360331246212,
+            "criterion": "maximize"
+        },
+        "F1_macro": {
+            "configuration": "RF_FE09::original",
+            "value": 0.9273390849260172,
+            "criterion": "maximize"
+        },
+        "experiment_F1_mean": {
+            "configuration": "LSTM_DL014::isotonic",
+            "value": 0.8585277184650149,
+            "criterion": "maximize"
+        },
+        "experiment_F1_min": {
+            "configuration": "CNN1D_DL034::original",
+            "value": 0.446343779677113,
+            "criterion": "maximize"
+        },
+        "FAR_pct": {
+            "configuration": "RF_FE09::original",
+            "value": 0.902346099859635,
+            "criterion": "minimize"
+        },
+        "MAR_pct": {
+            "configuration": "OPT_LSTM_DL014_LR02_oof_global::original",
+            "value": 13.500373971578162,
+            "criterion": "minimize"
+        },
+        "Brier": {
+            "configuration": "RF_FE09::original",
+            "value": 0.0582486228951834,
+            "criterion": "minimize"
+        },
+        "LogLoss": {
+            "configuration": "ENS02",
+            "value": 0.218286658767967,
+            "criterion": "minimize"
+        },
+        "ECE": {
+            "configuration": "RF_FE09::isotonic",
+            "value": 0.0226963952456554,
+            "criterion": "minimize"
+        }
+    },
+    "development_signature": "ba23c444ad7480250efd80cbdcc12ccf7a3933f07c179772814efd6342e4292f",
+    "development_inventory_frozen": true,
+    "training_observations": 21805,
+    "validation_observations": 7661,
+    "reserved_test_observations": 7935,
+    "samples_removed": 0,
+    "samples_added": 0,
+    "new_models_trained": 0,
+    "checks_passed": 26,
+    "checks_total": 26,
+    "final_model_selected": false,
+    "test_loaded": false,
+    "test_evaluation_authorized": false,
+    "next_session": "SKAB_05",
+    "status": "completed",
+    "products": {
+        "01_Auditoria/SKAB_04_T10_task_audit.csv": "998fca896aea9158b273b3f1bfac685324f3f9aaa5834c084b7f4252c0cdeb54",
+        "01_Auditoria/SKAB_04_T10_product_audit.csv": "1dab78aeb4db71fbdce5d71656f4ee7507d4182df07ad7d70e27162eef56c689",
+        "01_Auditoria/SKAB_04_T10_historical_candidates.csv": "8ce1e378f77f14d45aadf33030be60e080a8ccfe2d1751dee9562c3256e6720a",
+        "01_Auditoria/SKAB_04_T10_candidate_registry.csv": "6f9de1b6f57c930167b852e162e0f39031a02443dd2b206943345320b23d3c32",
+        "01_Auditoria/SKAB_04_T10_priority_candidates.csv": "05fe3b85c2add4a80fefa44c1b246a4c77eb026f512c6a1b9d0e572b6895a043",
+        "01_Auditoria/SKAB_04_T10_checks.csv": "b1d79382d8abc666ad9289cace2957fb2989c8cada42be728a051c364eb2683d",
+        "07_Documentacao/SKAB_04_T10_candidate_handoff.json": "7cc0b2596414930e8807fa6c70c5d0caa9f7fe35673e905f0162448c928cb4ee",
+        "07_Documentacao/SKAB_04_final_report.md": "ff085e97c9a89a6425cd967e688fda178079d72773610e80a984b2921d19157a"
+    },
+    "elapsed_seconds": 60.512960105000275
+}

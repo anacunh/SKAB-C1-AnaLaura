@@ -1,0 +1,3 @@
+representation,original_predictors,components_95,components_99,variance_PC1_PC2_pct,variance_retained_95_pct,dimensionality_reduction_pct,umap_input_components,umap_input_variance_pct,umap_seconds
+FE09,552,76,148,40.482582092285156,95.02556610107422,86.23188405797102,50,91.02599334716797,161.93883138
+FE09_TSFRESH,744,129,235,35.70781326293945,95.0642318725586,82.66129032258065,50,83.99176788330078,26.494427778999807

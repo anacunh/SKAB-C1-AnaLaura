@@ -1,0 +1,102 @@
+{
+  "session": "SKAB_04",
+  "session_number": 20,
+  "task": 1,
+  "status": "completed",
+  "timestamp_utc": "2026-12-07T03:59:51.977938+00:00",
+  "scenario": "B",
+  "protocol": "SKAB_V1",
+  "seed": 42,
+  "previous_session": "SKAB_03",
+  "previous_publication_commit": "c38498a0155ebc0e2e2ee35fc23efff5dbfa2f06",
+  "previous_products_verified": 753,
+  "classical_products_verified": 15,
+  "locked_products_verified": 17,
+  "partition_lock_sha256": "a00238d189aef773654f519a43f43d08462d09af64c00606728683c8e263637e",
+  "metric_lock_sha256": "fc06fd4e7297bcc4e9172096b54c31cd8cdafe99faeff1c4742b8f559bafa48f",
+  "retained_candidates": 34,
+  "priority_candidates": 4,
+  "previous_configurations": 457,
+  "previous_eligible_configurations": 455,
+  "train_samples": 21805,
+  "validation_samples": 7661,
+  "development_samples": 29466,
+  "development_experiments": 27,
+  "sensor_count": 8,
+  "best_classical_model": "ML_GAP02_FE09_PP01_RF_unweighted",
+  "best_classical_F1": 0.9016360331246212,
+  "best_neural_model": "LSTM_DL014",
+  "best_neural_F1": 0.8594122319301033,
+  "architecture_source_sha256": "aa2e64561fb0833fb7e97fb00bb410952491ada3d2624b67c7e8784f6b6a457f",
+  "plan_signature": "748e4a689dc7ca144c1c342e3e290f46c975d4fa6c8cf777c8125fe8b9d5d086",
+  "gpu_available": false,
+  "device": "cpu",
+  "checks": {
+    "previous_session_completed": true,
+    "previous_publication_verified": true,
+    "previous_manifest_verified": true,
+    "previous_products_complete": true,
+    "classical_products_complete": true,
+    "protocol_locks_verified": true,
+    "locked_products_complete": true,
+    "handoff_verified": true,
+    "all_candidates_preserved": true,
+    "priority_candidates_preserved": true,
+    "all_validation_results_preserved": true,
+    "training_observations_preserved": true,
+    "validation_observations_preserved": true,
+    "grouped_partitions_preserved": true,
+    "eight_sensor_channels_preserved": true,
+    "architectures_recovered": true,
+    "previous_products_preserved": true,
+    "experimental_plan_available": true,
+    "test_not_loaded": true,
+    "final_model_not_selected": true
+  },
+  "checks_approved": 20,
+  "checks_total": 20,
+  "products": {
+    "01_Auditoria/SKAB_04_previous_product_audit.csv": {
+      "sha256": "14581bf0e7b26e6894ff6aeea89497bbc72f6013d4b753ba4ec90b1132ee869f",
+      "size_bytes": 113579
+    },
+    "01_Auditoria/SKAB_04_protocol_lock_audit.csv": {
+      "sha256": "9521c1d39c7b2844c275c04fcbb55faf768ed9605cc1cda4a5d140debec29cd3",
+      "size_bytes": 4303
+    },
+    "01_Auditoria/SKAB_04_candidate_inventory.csv": {
+      "sha256": "8ce1e378f77f14d45aadf33030be60e080a8ccfe2d1751dee9562c3256e6720a",
+      "size_bytes": 30925
+    },
+    "01_Auditoria/SKAB_04_priority_candidates.csv": {
+      "sha256": "198842a2ef69a557ed5ad298f5c6662b2a5169a63c26f0d1f473da846b01661e",
+      "size_bytes": 4642
+    },
+    "01_Auditoria/SKAB_04_development_inventory.csv": {
+      "sha256": "b32dabe54e2804e95a1e1977f79acf67419469b4a090ea1960c7839433e34139",
+      "size_bytes": 954
+    },
+    "01_Auditoria/SKAB_04_T01_checks.csv": {
+      "sha256": "be05828fae8702b675ec072fb136d529322166a6e7eda32200151ef8e75ee507",
+      "size_bytes": 745
+    },
+    "07_Documentacao/SKAB_04_experimental_plan.json": {
+      "sha256": "738b59bf0a145ddc1c97b73425db37799a78835a6259ebb7427f57c6eccac1ff",
+      "size_bytes": 6884
+    },
+    "07_Documentacao/SKAB_04_environment.json": {
+      "sha256": "4c32bef7872bfe8feec073509244f13025782e9d29ea87a4ea5963ba78fcec1a",
+      "size_bytes": 685
+    },
+    "07_Documentacao/SKAB_04_source_inventory.json": {
+      "sha256": "ca4401f051ee0e66d21252238deb3fb418e69e02ea3b27a063d1da48f2465f4a",
+      "size_bytes": 169037
+    }
+  },
+  "new_models_trained": 0,
+  "test_loaded": false,
+  "final_model_selected": false,
+  "tasks_completed": 1,
+  "progress_pct": 10,
+  "elapsed_minutes": 3.9576359360666666
+}

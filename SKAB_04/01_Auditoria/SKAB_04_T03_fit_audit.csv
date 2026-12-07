@@ -1,0 +1,7 @@
+representation,transform,fit_partition,fit_rows,validation_rows
+FE09,StandardScaler,train,21805,7661
+FE09,PCA,train,21805,7661
+FE09,UMAP,train,21805,7661
+FE09_TSFRESH,StandardScaler,train,21805,7661
+FE09_TSFRESH,PCA,train,21805,7661
+FE09_TSFRESH,UMAP,train,21805,7661

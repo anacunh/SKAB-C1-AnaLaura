@@ -1,0 +1,5 @@
+split_id,strategy,validation_observations,potential_shared_history,potential_shared_history_pct,train_anchor_in_validation_history,train_anchor_in_validation_history_pct,adjacent_train_observation,adjacent_train_observation_pct
+GROUPED,Grouped,7661,0,0.0,0,0.0,0,0.0
+RANDOM_42,Random,7661,7661,100.0,7636,99.67367184440674,7141,93.2123743636601
+RANDOM_123,Random,7661,7661,100.0,7640,99.72588434930165,7158,93.43427750946351
+RANDOM_2026,Random,7661,7656,99.93473436888135,7639,99.71283122307793,7114,92.85993995561937

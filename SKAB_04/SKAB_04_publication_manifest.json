@@ -1,0 +1,584 @@
+{
+    "session": "SKAB_04",
+    "session_number": 20,
+    "repository": "anacunh/SKAB-C1-AnaLaura",
+    "branch": "main",
+    "protocol": "SKAB_V1",
+    "scenario": "B",
+    "development_signature": "ba23c444ad7480250efd80cbdcc12ccf7a3933f07c179772814efd6342e4292f",
+    "source_closure_sha256": "1890ce06dfc4a50155e4937416a12afe659b6b3e9add004eb6a638da8633213f",
+    "source_registered_products": 253,
+    "distributed_source_products": 139,
+    "local_only_products": 114,
+    "notebook_outputs_removed": true,
+    "personal_diary_published": false,
+    "test_loaded": false,
+    "final_model_selected": false,
+    "files": {
+        "01_Auditoria/SKAB_04_T01_checks.csv": {
+            "sha256": "be05828fae8702b675ec072fb136d529322166a6e7eda32200151ef8e75ee507",
+            "size_bytes": 745
+        },
+        "01_Auditoria/SKAB_04_T02_checks.csv": {
+            "sha256": "4075c61bc911afb349b995d0bf5fea3d0bb54dfb48d7f1a61289e6bc5ff92624",
+            "size_bytes": 679
+        },
+        "01_Auditoria/SKAB_04_T02_comparison.csv": {
+            "sha256": "8f7202bf0f4e2f6a4f1ef0ae3e8fb29cae8ef4c56897636d0503e53dbc34578e",
+            "size_bytes": 838
+        },
+        "01_Auditoria/SKAB_04_T02_experiment_results.csv": {
+            "sha256": "7cb4e938983ec2b4f345d4d60e3a9c10a6569d97d8c5bde8f6c38e509dbfb18b",
+            "size_bytes": 6551
+        },
+        "01_Auditoria/SKAB_04_T02_feature_quality.csv": {
+            "sha256": "bf090b560d27a01e6a958410618d72d4094b4fd54accb5d22f4004655e473bb2",
+            "size_bytes": 12668
+        },
+        "01_Auditoria/SKAB_04_T02_global_results.csv": {
+            "sha256": "e429b67ec99a55a974791d2bb6e5fb7f8b263273537fd48ff16e11f030707d71",
+            "size_bytes": 891
+        },
+        "01_Auditoria/SKAB_04_T02_imputation_parameters.csv": {
+            "sha256": "4d5484f0f2b960235512ad648c0457cc692a23b7c7e3443d0ace26dc8e543316",
+            "size_bytes": 12823
+        },
+        "01_Auditoria/SKAB_04_T02_window_audit.csv": {
+            "sha256": "72360fbefb2d86034935411958e6278e41f3fb30fcd73db8daeb0089bf72ba2b",
+            "size_bytes": 5776
+        },
+        "01_Auditoria/SKAB_04_T03_PCA_variance.csv": {
+            "sha256": "f6ef20fa9a49206ba84bffd3141062cbde5be36c4f081925d790240bd960c5ea",
+            "size_bytes": 70611
+        },
+        "01_Auditoria/SKAB_04_T03_baseline_rule_audit.csv": {
+            "sha256": "fc308dbf0521e9d31189f31a881061cf0cadae38dd6a90be22c056e720fd3c3f",
+            "size_bytes": 1253
+        },
+        "01_Auditoria/SKAB_04_T03_checks.csv": {
+            "sha256": "aedec0daff7fd08f39b7e07a32357ae86219827cd4d8a84ed98bdb8a5db857a2",
+            "size_bytes": 704
+        },
+        "01_Auditoria/SKAB_04_T03_comparison.csv": {
+            "sha256": "ed5396c635274f99ed19d1a31019f1086b9a3da146384b6334ef1ebaf07686d1",
+            "size_bytes": 1300
+        },
+        "01_Auditoria/SKAB_04_T03_dimensions.csv": {
+            "sha256": "36d0810295fbc93ee5211244ec938f1eef4568dce0af63f7e43f983dc7fa5ce4",
+            "size_bytes": 420
+        },
+        "01_Auditoria/SKAB_04_T03_experiment_results.csv": {
+            "sha256": "71c215d239803bedebe744893a37dbf45410f34acd28f136ff2549fd931ec50b",
+            "size_bytes": 4742
+        },
+        "01_Auditoria/SKAB_04_T03_fit_audit.csv": {
+            "sha256": "3ab69c9087e15ff6c070bd0bcbe9d8a061cb4f532aa6a264a3d27828fd3fe754",
+            "size_bytes": 268
+        },
+        "01_Auditoria/SKAB_04_T03_global_results.csv": {
+            "sha256": "02114f0e90e271daa09f92d965b2d1036304dba8f7f9d52cbbb296e2b539f839",
+            "size_bytes": 779
+        },
+        "01_Auditoria/SKAB_04_T04_checks.csv": {
+            "sha256": "78516267e4e799e229146e697d979f9ce63e25ae7d7ee6e1f85aa3fbc75eda3c",
+            "size_bytes": 748
+        },
+        "01_Auditoria/SKAB_04_T04_experiment_results.csv": {
+            "sha256": "1ec89273494a2bddc0bbac815921909bedfe8a22e3e729093aba4a8bf292dd48",
+            "size_bytes": 44362
+        },
+        "01_Auditoria/SKAB_04_T04_global_results.csv": {
+            "sha256": "6bdc564ed12b88d4ef864e0ecaed8912a81189ba613dd70a041544917e2ff19b",
+            "size_bytes": 2772
+        },
+        "01_Auditoria/SKAB_04_T04_partition_comparison.csv": {
+            "sha256": "6dbda39d22a69229ea80f4d81829e6ee691c3b6dd732042ef93810924e26d919",
+            "size_bytes": 1667
+        },
+        "01_Auditoria/SKAB_04_T04_split_summary.csv": {
+            "sha256": "8b3c4d65cb5d0f6c7e6532a7a37d12aeac3c14c647f56731f39710aec70e474d",
+            "size_bytes": 478
+        },
+        "01_Auditoria/SKAB_04_T04_temporal_overlap.csv": {
+            "sha256": "0f0e91f7c17ade2bebe56294206d017858af39b2f25cd91a49f9cb5d675216ea",
+            "size_bytes": 518
+        },
+        "01_Auditoria/SKAB_04_T05_checks.csv": {
+            "sha256": "41957eac71b2213599d7e01cec6883d8325f90ce8589424df53445e72e1b8148",
+            "size_bytes": 763
+        },
+        "01_Auditoria/SKAB_04_T05_comparison.csv": {
+            "sha256": "b8d59f692146da5354fecd8f2a5095b9e0b44f51c77ef53ff74ff0e6c60c636e",
+            "size_bytes": 1970
+        },
+        "01_Auditoria/SKAB_04_T05_experiment_results.csv": {
+            "sha256": "6c6e96f34f35d36c35cd0e5e0f8e9f4db1e430a0dd711255beb226e159b110d2",
+            "size_bytes": 24119
+        },
+        "01_Auditoria/SKAB_04_T05_global_results.csv": {
+            "sha256": "ccb9ed5149b35cabc5734d58600aee58cada3068c8725a3eefdb31f19ddb77f5",
+            "size_bytes": 2801
+        },
+        "01_Auditoria/SKAB_04_T05_sample_weights.csv": {
+            "sha256": "ceffa0d540f478da3cff7904b4510e81bb1d52e221f6fe544a80b4468c8dedf3",
+            "size_bytes": 10119
+        },
+        "01_Auditoria/SKAB_04_T06_checks.csv": {
+            "sha256": "e24d17a433586201640b601d4dd5da91f0abf710339855311b35126d429afb21",
+            "size_bytes": 843
+        },
+        "01_Auditoria/SKAB_04_T06_experiment_results.csv": {
+            "sha256": "571f09ed75d2139b4407d52d6737a793c3bde04cc402f3629be314c6f3a1d0e1",
+            "size_bytes": 43262
+        },
+        "01_Auditoria/SKAB_04_T06_fold_audit.csv": {
+            "sha256": "2a93a5cc02e330a4a70d00b7493e3ea84f0b4bbac0b3d08517c905486c28f251",
+            "size_bytes": 15395
+        },
+        "01_Auditoria/SKAB_04_T06_global_results.csv": {
+            "sha256": "1f282513f9269fc0084fdbc9a71a82a68f3c62fffa96864216fc8481bbe4bb4a",
+            "size_bytes": 10143
+        },
+        "01_Auditoria/SKAB_04_T06_reliability_bins.csv": {
+            "sha256": "11a2d46506af35dea73c0a865c44324e8f3b3f80a5e38ba2c11a4f6e5a49e3e8",
+            "size_bytes": 22294
+        },
+        "01_Auditoria/SKAB_04_T06_source_predictions.csv": {
+            "sha256": "5bdba41c8b313b0a7cee4743f953260b84716a4db0134779ed3e8420030a8e09",
+            "size_bytes": 1847
+        },
+        "01_Auditoria/SKAB_04_T07_checks.csv": {
+            "sha256": "1812e7c43e85cb22eaa294a229a26fb52491dd956d486988281f989f8cee4768",
+            "size_bytes": 948
+        },
+        "01_Auditoria/SKAB_04_T07_comparison.csv": {
+            "sha256": "019fb07cb72492b383e172131c4f7d5244c9f051160c1fbf7ce6e89b31d7f817",
+            "size_bytes": 6862
+        },
+        "01_Auditoria/SKAB_04_T07_experiment_results.csv": {
+            "sha256": "46d63abd7d07e513b7de703fbf65741496268d7104f97e19d6881f4de3afe13c",
+            "size_bytes": 42874
+        },
+        "01_Auditoria/SKAB_04_T07_global_results.csv": {
+            "sha256": "d3f13efaadb1e004f69df0ea8aea1b9ffb5b3f5712950aca08e6f8cced81b5bf",
+            "size_bytes": 10595
+        },
+        "01_Auditoria/SKAB_04_T07_model_diversity.csv": {
+            "sha256": "6d9fda6baaf701163cfed952f0ca63288fa74d6cb02436feb83166e99395ff51",
+            "size_bytes": 4060
+        },
+        "01_Auditoria/SKAB_04_T07_source_audit.csv": {
+            "sha256": "e7bd5275eb694c9bfa59005f3a18049b71ebc61d3d7d557046ba86d8889e302f",
+            "size_bytes": 1803
+        },
+        "01_Auditoria/SKAB_04_T07_stacking_fold_audit.csv": {
+            "sha256": "d71383cc04f2633cded5323cdaad88d8aa0840a1fb3488019e8a0f384c8c39b9",
+            "size_bytes": 3835
+        },
+        "01_Auditoria/SKAB_04_T08_bootstrap_CI95.csv": {
+            "sha256": "ba4f721063e7eaf159aa631204929d92e369000d0a494e7db05742165d5ba725",
+            "size_bytes": 40681
+        },
+        "01_Auditoria/SKAB_04_T08_checks.csv": {
+            "sha256": "c3ffb0040560355499004cf5cc3b160bafa863dd2ee7d395094039635da1c9cb",
+            "size_bytes": 804
+        },
+        "01_Auditoria/SKAB_04_T08_experiment_deletion.csv": {
+            "sha256": "29f33c7ff29fdbaf9f1a7b77f2beccacff69f9ee4e97f0e2f4b0a3fcc4c5df2c",
+            "size_bytes": 57515
+        },
+        "01_Auditoria/SKAB_04_T08_experiment_results.csv": {
+            "sha256": "a91343bf6017928812adc05fb1f5e9fecc2cf2c518cee563f0f0b66ab4676be9",
+            "size_bytes": 38889
+        },
+        "01_Auditoria/SKAB_04_T08_family_results.csv": {
+            "sha256": "acda91e1f53cd8073605af5225aa932e5dffb1eb9dfd6451ba42f908326933ec",
+            "size_bytes": 16315
+        },
+        "01_Auditoria/SKAB_04_T08_global_results.csv": {
+            "sha256": "83ce7fb18571a1f4875999b4db355fdb89b3016f403306b7a7a56d7de2f7fb31",
+            "size_bytes": 9193
+        },
+        "01_Auditoria/SKAB_04_T08_paired_bootstrap.csv": {
+            "sha256": "7db576a4e1ef3ce4f7cd54dbf3fe7937dd50b02b8de3882781da39e6b0f27fc7",
+            "size_bytes": 35909
+        },
+        "01_Auditoria/SKAB_04_T08_predictive_entropy.csv": {
+            "sha256": "1932e7a5076f035d6e4ab5fcfd651a110897085d15ab516b5d1876a09fc89ae2",
+            "size_bytes": 5730
+        },
+        "01_Auditoria/SKAB_04_T08_risk_coverage.csv": {
+            "sha256": "76438993222c0aaed0f591a23b25f8d2433e7aa1a6216028f31e446fa9a5d566",
+            "size_bytes": 31552
+        },
+        "01_Auditoria/SKAB_04_T08_source_audit.csv": {
+            "sha256": "43fd280e2ce4898e1fc3a4967eae4417943d9649b89759446f086962f63dd48e",
+            "size_bytes": 3230
+        },
+        "01_Auditoria/SKAB_04_T08_threshold_sensitivity.csv": {
+            "sha256": "c1cce4dff8959b20f46c801f3ee2113cc1d4253013711a4c2c20dc67c6326574",
+            "size_bytes": 98373
+        },
+        "01_Auditoria/SKAB_04_T09_checks.csv": {
+            "sha256": "189e4ed3c26e22e319947e594e524ae8d70fa55cb61205ca0cd1b122745a20a6",
+            "size_bytes": 794
+        },
+        "01_Auditoria/SKAB_04_T09_feature_importance.csv": {
+            "sha256": "c928c381d1ca8f933fdf75a99ae0c2a9d5f9dd756c4633f5085155e85520d5dd",
+            "size_bytes": 75185
+        },
+        "01_Auditoria/SKAB_04_T09_feature_mapping.csv": {
+            "sha256": "3e6684f761569866ec04128432500a8e47db357a2b310c53ea4fb6466dcab1c8",
+            "size_bytes": 37246
+        },
+        "01_Auditoria/SKAB_04_T09_group_importance.csv": {
+            "sha256": "01ff9518f9b53bb83ef713002f3f89236ce771e750eba89bb2ba39641c71f562",
+            "size_bytes": 2533
+        },
+        "01_Auditoria/SKAB_04_T09_scope_importance.csv": {
+            "sha256": "33aeb00c47626465dd24467c4f8ef0d1a9e6d38ba0a2b127ff0e895fd0c9d96a",
+            "size_bytes": 8906
+        },
+        "01_Auditoria/SKAB_04_T09_source_audit.csv": {
+            "sha256": "bd79601bf9a11bc907e1e0267e13bc174a839262b427f6e5e20d54a1ae60be75",
+            "size_bytes": 1592
+        },
+        "01_Auditoria/SKAB_04_T10_candidate_registry.csv": {
+            "sha256": "6f9de1b6f57c930167b852e162e0f39031a02443dd2b206943345320b23d3c32",
+            "size_bytes": 23959
+        },
+        "01_Auditoria/SKAB_04_T10_checks.csv": {
+            "sha256": "b1d79382d8abc666ad9289cace2957fb2989c8cada42be728a051c364eb2683d",
+            "size_bytes": 1081
+        },
+        "01_Auditoria/SKAB_04_T10_historical_candidates.csv": {
+            "sha256": "8ce1e378f77f14d45aadf33030be60e080a8ccfe2d1751dee9562c3256e6720a",
+            "size_bytes": 30925
+        },
+        "01_Auditoria/SKAB_04_T10_priority_candidates.csv": {
+            "sha256": "05fe3b85c2add4a80fefa44c1b246a4c77eb026f512c6a1b9d0e572b6895a043",
+            "size_bytes": 7144
+        },
+        "01_Auditoria/SKAB_04_T10_product_audit.csv": {
+            "sha256": "1dab78aeb4db71fbdce5d71656f4ee7507d4182df07ad7d70e27162eef56c689",
+            "size_bytes": 49152
+        },
+        "01_Auditoria/SKAB_04_T10_task_audit.csv": {
+            "sha256": "998fca896aea9158b273b3f1bfac685324f3f9aaa5834c084b7f4252c0cdeb54",
+            "size_bytes": 1870
+        },
+        "01_Auditoria/SKAB_04_candidate_inventory.csv": {
+            "sha256": "8ce1e378f77f14d45aadf33030be60e080a8ccfe2d1751dee9562c3256e6720a",
+            "size_bytes": 30925
+        },
+        "01_Auditoria/SKAB_04_development_inventory.csv": {
+            "sha256": "b32dabe54e2804e95a1e1977f79acf67419469b4a090ea1960c7839433e34139",
+            "size_bytes": 954
+        },
+        "01_Auditoria/SKAB_04_previous_product_audit.csv": {
+            "sha256": "14581bf0e7b26e6894ff6aeea89497bbc72f6013d4b753ba4ec90b1132ee869f",
+            "size_bytes": 113579
+        },
+        "01_Auditoria/SKAB_04_priority_candidates.csv": {
+            "sha256": "198842a2ef69a557ed5ad298f5c6662b2a5169a63c26f0d1f473da846b01661e",
+            "size_bytes": 4642
+        },
+        "01_Auditoria/SKAB_04_protocol_lock_audit.csv": {
+            "sha256": "9521c1d39c7b2844c275c04fcbb55faf768ed9605cc1cda4a5d140debec29cd3",
+            "size_bytes": 4303
+        },
+        "07_Documentacao/SKAB_04_T01_record.json": {
+            "sha256": "ed5c8a6787342788039569a433bb3f97baede19c29216f1ca0319909b5d80264",
+            "size_bytes": 3881
+        },
+        "07_Documentacao/SKAB_04_T02_configuration.json": {
+            "sha256": "0911a3fae4caee240ebcf0c32d57eb831505d5b600d2c7ecd7b33c291dda8afe",
+            "size_bytes": 14246
+        },
+        "07_Documentacao/SKAB_04_T02_record.json": {
+            "sha256": "7064d6abfde4fc481fe57ef2805eec4a1207cc209cc04fbde8e483d91802a681",
+            "size_bytes": 4120
+        },
+        "07_Documentacao/SKAB_04_T03_configuration.json": {
+            "sha256": "be9fae36bfc9089de91bf62fdc7d347d6056eaaa55dde0186f195d18c57c57ad",
+            "size_bytes": 60831
+        },
+        "07_Documentacao/SKAB_04_T03_record.json": {
+            "sha256": "f6a3e315eff88a2ee9766f66d49ad473e0b0edd83583d9bc052bfac9adc583c7",
+            "size_bytes": 4510
+        },
+        "07_Documentacao/SKAB_04_T04_configuration.json": {
+            "sha256": "8a60d154dda20ec70338f2f7ca2843962f2c70bf80c89efee93c4073e6d5a50e",
+            "size_bytes": 26275
+        },
+        "07_Documentacao/SKAB_04_T04_record.json": {
+            "sha256": "d24bec131a8eec89bec2b38c34fb36cb8714ea4124e277a0809090b0fd8bab0e",
+            "size_bytes": 6084
+        },
+        "07_Documentacao/SKAB_04_T05_configuration.json": {
+            "sha256": "7edcd1bf1769ce18a5db0a90f814d9e57ea54bf56ac5c46e790b87af719ce2e2",
+            "size_bytes": 3601
+        },
+        "07_Documentacao/SKAB_04_T05_record.json": {
+            "sha256": "22625a56e8d067b7ec0734086c6ed0cec604f9a47b5888a939b256dec341cdfb",
+            "size_bytes": 5983
+        },
+        "07_Documentacao/SKAB_04_T06_configuration.json": {
+            "sha256": "ba323d383bbb40962e100a06dcd022632d2c65539cdd375947721f10279b2a05",
+            "size_bytes": 5718
+        },
+        "07_Documentacao/SKAB_04_T06_record.json": {
+            "sha256": "29f16e197ce4453100ed061470833b63ce71ecc611f2d7fbc66c4e243eee45e8",
+            "size_bytes": 6533
+        },
+        "07_Documentacao/SKAB_04_T07_configuration.json": {
+            "sha256": "6f683783a26e3e96b2354d124b5f3affc56f10a6ff13b93b0700df7a982fc279",
+            "size_bytes": 14875
+        },
+        "07_Documentacao/SKAB_04_T07_record.json": {
+            "sha256": "d210e31bc4fc56cf14de6965cbe35161becc4b24f0c4764ffc62b097cb416b9f",
+            "size_bytes": 6319
+        },
+        "07_Documentacao/SKAB_04_T08_configuration.json": {
+            "sha256": "cc380bc808680be8ede66109b858b5f7808f7c5dac84e38b67169057a522a5ce",
+            "size_bytes": 9339
+        },
+        "07_Documentacao/SKAB_04_T08_record.json": {
+            "sha256": "a43575b2fe09831df685d2967769683ee1552f0f754233bd9c41de6b27db6679",
+            "size_bytes": 4206
+        },
+        "07_Documentacao/SKAB_04_T09_configuration.json": {
+            "sha256": "f1f8a0e5f5ab8970d2e25605843f1252a1253fe74680d60d25b4b0b190745829",
+            "size_bytes": 24947
+        },
+        "07_Documentacao/SKAB_04_T09_record.json": {
+            "sha256": "4782b0ef75163491de28f9fa3d87aeb42c54dc59e32cf7f0df2d54833fadc056",
+            "size_bytes": 4382
+        },
+        "07_Documentacao/SKAB_04_T10_candidate_handoff.json": {
+            "sha256": "7cc0b2596414930e8807fa6c70c5d0caa9f7fe35673e905f0162448c928cb4ee",
+            "size_bytes": 262857
+        },
+        "07_Documentacao/SKAB_04_T10_record.json": {
+            "sha256": "1890ce06dfc4a50155e4937416a12afe659b6b3e9add004eb6a638da8633213f",
+            "size_bytes": 3634
+        },
+        "07_Documentacao/SKAB_04_environment.json": {
+            "sha256": "4c32bef7872bfe8feec073509244f13025782e9d29ea87a4ea5963ba78fcec1a",
+            "size_bytes": 685
+        },
+        "07_Documentacao/SKAB_04_experimental_plan.json": {
+            "sha256": "738b59bf0a145ddc1c97b73425db37799a78835a6259ebb7427f57c6eccac1ff",
+            "size_bytes": 6884
+        },
+        "07_Documentacao/SKAB_04_final_report.md": {
+            "sha256": "ff085e97c9a89a6425cd967e688fda178079d72773610e80a984b2921d19157a",
+            "size_bytes": 3935
+        },
+        "07_Documentacao/SKAB_04_source_inventory.json": {
+            "sha256": "ca4401f051ee0e66d21252238deb3fb418e69e02ea3b27a063d1da48f2465f4a",
+            "size_bytes": 169037
+        },
+        "Notebooks/SKAB_04_Otimizacao_Robustez_Interpretabilidade.ipynb": {
+            "sha256": "1f38d6511c533f8278df29710e7943d70d7514779e95bdadfccbca1da267e678",
+            "size_bytes": 700006
+        },
+        "README.md": {
+            "sha256": "0a172ee4b6a7152e43059bf01979e49103627627be5a3cfedc9bbc565e9836bb",
+            "size_bytes": 3293
+        },
+        "T02_TSFRESH/figures/SKAB_04_T02_F1_comparison.png": {
+            "sha256": "ef5bb60e9f7024c32446cfcce7fbe86a48d53627f9fd1b2b1a7bfe944501d926",
+            "size_bytes": 97510
+        },
+        "T02_TSFRESH/figures/SKAB_04_T02_F1_comparison.svg": {
+            "sha256": "c08409b0717e79b7eeb1d938cd68be2107d6d253915522bca9daff210abd30d3",
+            "size_bytes": 37819
+        },
+        "T02_TSFRESH/figures/SKAB_04_T02_FAR_MAR.png": {
+            "sha256": "375be790bb20ad46cd7099c614d32d339584817312542a38db4136d6780494ea",
+            "size_bytes": 95529
+        },
+        "T02_TSFRESH/figures/SKAB_04_T02_FAR_MAR.svg": {
+            "sha256": "164a3b4efa509c0d19bd01c467b48e2eac0387712aedcb9827c191b6325aa22f",
+            "size_bytes": 36529
+        },
+        "T03_Dimensionality/figures/SKAB_04_T03_FE09_TSFRESH_projections.png": {
+            "sha256": "3214d88028616291f5795898dd6d5b9a9ba47bf03560084ca02e63025e5c9956",
+            "size_bytes": 891839
+        },
+        "T03_Dimensionality/figures/SKAB_04_T03_FE09_TSFRESH_projections.svg": {
+            "sha256": "7d4b5cbaca793903d23dfb3f5c72fe403728d13911384d0d03e31f6a5139989e",
+            "size_bytes": 951339
+        },
+        "T03_Dimensionality/figures/SKAB_04_T03_FE09_projections.png": {
+            "sha256": "7a0653dbe19065c6f2b33fc4df78e19e1d9b147bceeda94a12647d6a51437364",
+            "size_bytes": 851775
+        },
+        "T03_Dimensionality/figures/SKAB_04_T03_FE09_projections.svg": {
+            "sha256": "105c82004e6464f0e57d7d99c99c45f8b54c22ad9cf5245af1ab7065b87205ad",
+            "size_bytes": 973697
+        },
+        "T03_Dimensionality/figures/SKAB_04_T03_PCA_explained_variance.png": {
+            "sha256": "3119030df7267373f8a596c402a8198e70c61b777bfabb2cd76032dbd4f0d527",
+            "size_bytes": 145122
+        },
+        "T03_Dimensionality/figures/SKAB_04_T03_PCA_explained_variance.svg": {
+            "sha256": "3c60845645900bb8dfe8ce194ed2426af86766414b8fa0481cee5da77cf3b061",
+            "size_bytes": 46444
+        },
+        "T03_Dimensionality/figures/SKAB_04_T03_model_comparison.png": {
+            "sha256": "bb2885504f9ef4e71d702de3ff882f48df374cd5b4b7c5b75edee6921c749c72",
+            "size_bytes": 178969
+        },
+        "T03_Dimensionality/figures/SKAB_04_T03_model_comparison.svg": {
+            "sha256": "68bda78c785176612024ad5a23a015ee8c33db0815b9e6ef8129e88fe2c03300",
+            "size_bytes": 45041
+        },
+        "T04_Split_Comparison/figures/SKAB_04_T04_grouped_vs_random_F1.png": {
+            "sha256": "90ca402d9892b471c2013f32d8c9217bf2f45f2b213e49778dc8b37377dc8d41",
+            "size_bytes": 102705
+        },
+        "T04_Split_Comparison/figures/SKAB_04_T04_grouped_vs_random_F1.svg": {
+            "sha256": "c46f4ea4046d70ce1cbe29b0816c59ab0f2a35f2ddfec7879c500e902b326a60",
+            "size_bytes": 38677
+        },
+        "T04_Split_Comparison/figures/SKAB_04_T04_temporal_overlap.png": {
+            "sha256": "77f1d29447f02f4fa2d0f3566859b44f064e22791a70843674c09fa3e64fdb2d",
+            "size_bytes": 118204
+        },
+        "T04_Split_Comparison/figures/SKAB_04_T04_temporal_overlap.svg": {
+            "sha256": "6bbe0749d3c6238dbc8fb783aa842c56422b9dd243693f0a15346754c3869166",
+            "size_bytes": 44694
+        },
+        "T05_Neural_Improvement/figures/SKAB_04_T05_learning_curves.png": {
+            "sha256": "85dcddc9486edeb81b1851fce5b1f1059561507a80cbf612e6bfe092212caa0c",
+            "size_bytes": 437714
+        },
+        "T05_Neural_Improvement/figures/SKAB_04_T05_learning_curves.svg": {
+            "sha256": "2e9b3ec3e54476f5147384b86289c50f2d72d2ccb97ce36f01762fc473dcfea8",
+            "size_bytes": 76943
+        },
+        "T05_Neural_Improvement/figures/SKAB_04_T05_model_comparison.png": {
+            "sha256": "fae5170a7cdd886ad75e1577f22cd74ea9f6eca3688fb0531c3b8cb692eb0fd1",
+            "size_bytes": 98490
+        },
+        "T05_Neural_Improvement/figures/SKAB_04_T05_model_comparison.svg": {
+            "sha256": "4942cef5201a5286580327042b8c7e21f216f2c5bb7e241758cef5c764464ad3",
+            "size_bytes": 40088
+        },
+        "T05_Neural_Improvement/history/SKAB04_LSTM01_history.csv": {
+            "sha256": "b55d9626e0a4e5d7fd07accdf4d5eb57780039f068a8d5dee698e8f81eb7cab0",
+            "size_bytes": 3923
+        },
+        "T05_Neural_Improvement/history/SKAB04_LSTM02_history.csv": {
+            "sha256": "51b7d0ad43d226fd5c133b8bdc356026822c2afdfd894537c441fe2d63d6cb65",
+            "size_bytes": 2643
+        },
+        "T05_Neural_Improvement/history/SKAB04_LSTM03_history.csv": {
+            "sha256": "0e19482d54d1e15917b4a9781d08f7a58ed53c84ec9a2a79902b7d0e3f575c46",
+            "size_bytes": 3941
+        },
+        "T05_Neural_Improvement/history/SKAB04_LSTM04_history.csv": {
+            "sha256": "c4dca95b549935f03b155740c9b33e455134930f716ba32666c6b1253be54bc8",
+            "size_bytes": 2859
+        },
+        "T06_Calibration/figures/SKAB_04_T06_calibration_comparison.png": {
+            "sha256": "f6f3d66438c7391025681f40ce5f50914a620933965370df942956c4d487608d",
+            "size_bytes": 168109
+        },
+        "T06_Calibration/figures/SKAB_04_T06_calibration_comparison.svg": {
+            "sha256": "0032aa45ec308d5266d17758afd57b4a28d2c582aa7c29e523dc8bd9cc2efcba",
+            "size_bytes": 74762
+        },
+        "T06_Calibration/figures/SKAB_04_T06_reliability_diagrams.png": {
+            "sha256": "00c509bbd092cd1ed97c28bbd5fbf28f7896c7ea7c5ae74cc735f048d8cf8360",
+            "size_bytes": 942082
+        },
+        "T06_Calibration/figures/SKAB_04_T06_reliability_diagrams.svg": {
+            "sha256": "16140abf6182993b1c568b339fa290e74f64594c11d523419491375c2b0b6f64",
+            "size_bytes": 143623
+        },
+        "T07_Ensembles/figures/SKAB_04_T07_ensemble_comparison.png": {
+            "sha256": "735d53f11e1d0643e8955be50d15c790b547c9a66576c2a985162cd747f62e63",
+            "size_bytes": 145665
+        },
+        "T07_Ensembles/figures/SKAB_04_T07_ensemble_comparison.svg": {
+            "sha256": "bc0c1e2480d054ac29988c20387842e009ec80da686d7424a588f589cfb14c6c",
+            "size_bytes": 51264
+        },
+        "T07_Ensembles/figures/SKAB_04_T07_error_complementarity.png": {
+            "sha256": "e2a6267f0ac36cbaf3e987cb37575ad3d01c68ba4574bfaff5d35e8fb5a486a9",
+            "size_bytes": 226576
+        },
+        "T07_Ensembles/figures/SKAB_04_T07_error_complementarity.svg": {
+            "sha256": "5e4634d530c123758f1d4e13c4701accd6f6f18abaae06294e66aa452a4e216f",
+            "size_bytes": 87969
+        },
+        "T08_Robustness_Uncertainty/figures/SKAB_04_T08_bootstrap_F1_CI95.png": {
+            "sha256": "3f635682e2cf279089d033b3569cd6af6b3f4d3ab5beef52304277ab69314ce0",
+            "size_bytes": 118574
+        },
+        "T08_Robustness_Uncertainty/figures/SKAB_04_T08_bootstrap_F1_CI95.svg": {
+            "sha256": "62f3397a62e7c5cb20dcfaa716ef413a2b44626323443da5f4e5d77568ef7475",
+            "size_bytes": 43857
+        },
+        "T08_Robustness_Uncertainty/figures/SKAB_04_T08_experiment_heterogeneity.png": {
+            "sha256": "f3b0341b8471ebff989da527c49f20803ca8bd4ef047d8b87973ad5d80b2f768",
+            "size_bytes": 328734
+        },
+        "T08_Robustness_Uncertainty/figures/SKAB_04_T08_experiment_heterogeneity.svg": {
+            "sha256": "01a817573b46dcc70c27cd567ced497595b0da16e25bddd02fdb5c1142180856",
+            "size_bytes": 99530
+        },
+        "T08_Robustness_Uncertainty/figures/SKAB_04_T08_threshold_risk_coverage.png": {
+            "sha256": "295a65b084cd3cf749180c3abd11505de443dd13c1637a6f810785e6800c564c",
+            "size_bytes": 597205
+        },
+        "T08_Robustness_Uncertainty/figures/SKAB_04_T08_threshold_risk_coverage.svg": {
+            "sha256": "fe291718bd1f2da32f53f6b0c818232cfb41291a9b725ab4210d9e0d69ccaf9d",
+            "size_bytes": 133762
+        },
+        "T09_SHAP_Interpretability/figures/SKAB_04_T09_global_feature_importance.png": {
+            "sha256": "f96184ef6063393edc71260f0b8dd2e1602c9aef80a2ddbe1303b5a18257805f",
+            "size_bytes": 288434
+        },
+        "T09_SHAP_Interpretability/figures/SKAB_04_T09_global_feature_importance.svg": {
+            "sha256": "64437d1e545cc1272ad9a4c9133b22e4629ad77e76c50976eeaf439dbdde2c6d",
+            "size_bytes": 86974
+        },
+        "T09_SHAP_Interpretability/figures/SKAB_04_T09_grouped_importance.png": {
+            "sha256": "9de71a229960bb2c965ce148ece1a374f2670e51bf14f307cba74c78d17d84b9",
+            "size_bytes": 256440
+        },
+        "T09_SHAP_Interpretability/figures/SKAB_04_T09_grouped_importance.svg": {
+            "sha256": "235a6d7775a1e9fab3ace820ed48ceb50dadb006ad4ca098f2788df0d3e3944c",
+            "size_bytes": 81989
+        },
+        "T09_SHAP_Interpretability/figures/SKAB_04_T09_local_explanations.png": {
+            "sha256": "60856930542bb994cc9d0d577275a01b419213641e761f334ffbb5a76c2287a9",
+            "size_bytes": 442597
+        },
+        "T09_SHAP_Interpretability/figures/SKAB_04_T09_local_explanations.svg": {
+            "sha256": "6af5ccc0530e7b17059fa878b5d0fdcce371b390022bedfe5bb6c4571c5f30dd",
+            "size_bytes": 166914
+        },
+        "T09_SHAP_Interpretability/figures/SKAB_04_T09_sensor_by_experiment.png": {
+            "sha256": "95966a807a69a136c3aff64135875db22954671760703ca75f6af8666f41767b",
+            "size_bytes": 329841
+        },
+        "T09_SHAP_Interpretability/figures/SKAB_04_T09_sensor_by_experiment.svg": {
+            "sha256": "0931d0377e56ff268e126b33c00663d2bc628d0fe19a8395d9e2e8ccdd80148e",
+            "size_bytes": 90413
+        },
+        "T09_SHAP_Interpretability/figures/SKAB_04_T09_sensor_by_family.png": {
+            "sha256": "386e7b4481018540a80b39c406e7f1a8924621f9bc4f5416d717948bf0e94510",
+            "size_bytes": 245263
+        },
+        "T09_SHAP_Interpretability/figures/SKAB_04_T09_sensor_by_family.svg": {
+            "sha256": "4e003538f38a2d8db0cd4525f61c70cb77c682263d1e844f3b9243bfe5670220",
+            "size_bytes": 71957
+        }
+    },
+    "manifest_self_included": false
+}

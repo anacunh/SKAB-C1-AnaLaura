@@ -1,0 +1,5 @@
+split_id,strategy,seed,train_observations,validation_observations,train_normal,train_anomalous,validation_normal,validation_anomalous,train_experiments,validation_experiments,shared_experiments,diagnostic_only
+GROUPED,Grouped,42,21805,7661,14176,7629,4987,2674,20,7,0,False
+RANDOM_42,Random,42,21805,7661,14176,7629,4987,2674,27,27,27,True
+RANDOM_123,Random,123,21805,7661,14176,7629,4987,2674,27,27,27,True
+RANDOM_2026,Random,2026,21805,7661,14176,7629,4987,2674,27,27,27,True

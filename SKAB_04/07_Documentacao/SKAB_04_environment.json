@@ -1,0 +1,29 @@
+{
+  "session": "SKAB_04",
+  "task": 1,
+  "timestamp_utc": "2026-12-07T03:59:48.460787+00:00",
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "torch": "2.14.1+cpu",
+    "matplotlib": "3.10.0",
+    "joblib": "1.6.0",
+    "xgboost": "3.4.1",
+    "tsfresh": "0.21.2",
+    "umap-learn": "0.5.12",
+    "shap": "0.54.1"
+  },
+  "seed": 42,
+  "device": "cpu",
+  "torch_version": "2.14.1+cpu",
+  "cuda_available": false,
+  "cuda_version": null,
+  "gpu_name": null,
+  "cpu_count": 2,
+  "torch_threads": 2,
+  "dependencies_installed_in_task": false
+}

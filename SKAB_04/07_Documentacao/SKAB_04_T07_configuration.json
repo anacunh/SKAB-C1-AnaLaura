@@ -1,0 +1,409 @@
+{
+    "session": "SKAB_04",
+    "task": 7,
+    "protocol": "SKAB_V1",
+    "scenario": "B",
+    "seed": 42,
+    "base_models": [
+        "RF_FE09",
+        "LSTM_DL014",
+        "OPT_LSTM_DL014_LR02_oof_global",
+        "CNN1D_DL034",
+        "SKAB04_LSTM01",
+        "SKAB04_LSTM02",
+        "SKAB04_LSTM03",
+        "SKAB04_LSTM04"
+    ],
+    "ensemble_specifications": {
+        "ENS01": {
+            "name": "RF + Historical LSTM",
+            "strategy": "soft_voting",
+            "inputs": [
+                {
+                    "model": "RF_FE09",
+                    "method": "original"
+                },
+                {
+                    "model": "LSTM_DL014",
+                    "method": "original"
+                }
+            ],
+            "weights": [
+                0.5,
+                0.5
+            ]
+        },
+        "ENS02": {
+            "name": "RF75 + Historical LSTM25",
+            "strategy": "weighted_voting",
+            "inputs": [
+                {
+                    "model": "RF_FE09",
+                    "method": "original"
+                },
+                {
+                    "model": "LSTM_DL014",
+                    "method": "original"
+                }
+            ],
+            "weights": [
+                0.75,
+                0.25
+            ]
+        },
+        "ENS03": {
+            "name": "RF + Optimized LSTM",
+            "strategy": "soft_voting",
+            "inputs": [
+                {
+                    "model": "RF_FE09",
+                    "method": "original"
+                },
+                {
+                    "model": "OPT_LSTM_DL014_LR02_oof_global",
+                    "method": "original"
+                }
+            ],
+            "weights": [
+                0.5,
+                0.5
+            ]
+        },
+        "ENS04": {
+            "name": "RF + CNN1D",
+            "strategy": "soft_voting",
+            "inputs": [
+                {
+                    "model": "RF_FE09",
+                    "method": "original"
+                },
+                {
+                    "model": "CNN1D_DL034",
+                    "method": "original"
+                }
+            ],
+            "weights": [
+                0.5,
+                0.5
+            ]
+        },
+        "ENS05": {
+            "name": "RF + LSTM03",
+            "strategy": "soft_voting",
+            "inputs": [
+                {
+                    "model": "RF_FE09",
+                    "method": "original"
+                },
+                {
+                    "model": "SKAB04_LSTM03",
+                    "method": "original"
+                }
+            ],
+            "weights": [
+                0.5,
+                0.5
+            ]
+        },
+        "ENS06": {
+            "name": "Historical four",
+            "strategy": "soft_voting",
+            "inputs": [
+                {
+                    "model": "RF_FE09",
+                    "method": "original"
+                },
+                {
+                    "model": "LSTM_DL014",
+                    "method": "original"
+                },
+                {
+                    "model": "OPT_LSTM_DL014_LR02_oof_global",
+                    "method": "original"
+                },
+                {
+                    "model": "CNN1D_DL034",
+                    "method": "original"
+                }
+            ],
+            "weights": [
+                0.25,
+                0.25,
+                0.25,
+                0.25
+            ]
+        },
+        "ENS07": {
+            "name": "All eight",
+            "strategy": "soft_voting",
+            "inputs": [
+                {
+                    "model": "RF_FE09",
+                    "method": "original"
+                },
+                {
+                    "model": "LSTM_DL014",
+                    "method": "original"
+                },
+                {
+                    "model": "OPT_LSTM_DL014_LR02_oof_global",
+                    "method": "original"
+                },
+                {
+                    "model": "CNN1D_DL034",
+                    "method": "original"
+                },
+                {
+                    "model": "SKAB04_LSTM01",
+                    "method": "original"
+                },
+                {
+                    "model": "SKAB04_LSTM02",
+                    "method": "original"
+                },
+                {
+                    "model": "SKAB04_LSTM03",
+                    "method": "original"
+                },
+                {
+                    "model": "SKAB04_LSTM04",
+                    "method": "original"
+                }
+            ],
+            "weights": [
+                0.125,
+                0.125,
+                0.125,
+                0.125,
+                0.125,
+                0.125,
+                0.125,
+                0.125
+            ]
+        },
+        "ENS08": {
+            "name": "RF50 + Remaining models50",
+            "strategy": "weighted_voting",
+            "inputs": [
+                {
+                    "model": "RF_FE09",
+                    "method": "original"
+                },
+                {
+                    "model": "LSTM_DL014",
+                    "method": "original"
+                },
+                {
+                    "model": "OPT_LSTM_DL014_LR02_oof_global",
+                    "method": "original"
+                },
+                {
+                    "model": "CNN1D_DL034",
+                    "method": "original"
+                },
+                {
+                    "model": "SKAB04_LSTM01",
+                    "method": "original"
+                },
+                {
+                    "model": "SKAB04_LSTM02",
+                    "method": "original"
+                },
+                {
+                    "model": "SKAB04_LSTM03",
+                    "method": "original"
+                },
+                {
+                    "model": "SKAB04_LSTM04",
+                    "method": "original"
+                }
+            ],
+            "weights": [
+                0.5,
+                0.07142857142857142,
+                0.07142857142857142,
+                0.07142857142857142,
+                0.07142857142857142,
+                0.07142857142857142,
+                0.07142857142857142,
+                0.07142857142857142
+            ]
+        },
+        "ENS09": {
+            "name": "Isotonic RF + Isotonic LSTM",
+            "strategy": "soft_voting",
+            "inputs": [
+                {
+                    "model": "RF_FE09",
+                    "method": "isotonic"
+                },
+                {
+                    "model": "LSTM_DL014",
+                    "method": "isotonic"
+                }
+            ],
+            "weights": [
+                0.5,
+                0.5
+            ]
+        },
+        "ENS10": {
+            "name": "Original RF + Isotonic LSTM",
+            "strategy": "soft_voting",
+            "inputs": [
+                {
+                    "model": "RF_FE09",
+                    "method": "original"
+                },
+                {
+                    "model": "LSTM_DL014",
+                    "method": "isotonic"
+                }
+            ],
+            "weights": [
+                0.5,
+                0.5
+            ]
+        },
+        "ENS11": {
+            "name": "Original RF + Isotonic CNN1D",
+            "strategy": "soft_voting",
+            "inputs": [
+                {
+                    "model": "RF_FE09",
+                    "method": "original"
+                },
+                {
+                    "model": "CNN1D_DL034",
+                    "method": "isotonic"
+                }
+            ],
+            "weights": [
+                0.5,
+                0.5
+            ]
+        },
+        "ENS12": {
+            "name": "Historical four stacking",
+            "strategy": "stacking",
+            "inputs": [
+                {
+                    "model": "RF_FE09",
+                    "method": "original"
+                },
+                {
+                    "model": "LSTM_DL014",
+                    "method": "original"
+                },
+                {
+                    "model": "OPT_LSTM_DL014_LR02_oof_global",
+                    "method": "original"
+                },
+                {
+                    "model": "CNN1D_DL034",
+                    "method": "original"
+                }
+            ],
+            "weights": null
+        },
+        "ENS13": {
+            "name": "All eight stacking",
+            "strategy": "stacking",
+            "inputs": [
+                {
+                    "model": "RF_FE09",
+                    "method": "original"
+                },
+                {
+                    "model": "LSTM_DL014",
+                    "method": "original"
+                },
+                {
+                    "model": "OPT_LSTM_DL014_LR02_oof_global",
+                    "method": "original"
+                },
+                {
+                    "model": "CNN1D_DL034",
+                    "method": "original"
+                },
+                {
+                    "model": "SKAB04_LSTM01",
+                    "method": "original"
+                },
+                {
+                    "model": "SKAB04_LSTM02",
+                    "method": "original"
+                },
+                {
+                    "model": "SKAB04_LSTM03",
+                    "method": "original"
+                },
+                {
+                    "model": "SKAB04_LSTM04",
+                    "method": "original"
+                }
+            ],
+            "weights": null
+        }
+    },
+    "calibrator_references": {
+        "RF_FE09::isotonic": {
+            "relative_path": "T06_Calibration/calibrators/SKAB_04_T06_RF_FE09_isotonic_full_validation.joblib",
+            "sha256": "aa213fad6969fe9ac2e36fc9957ad561b60e992b16d21bd298b924576f691202"
+        },
+        "LSTM_DL014::isotonic": {
+            "relative_path": "T06_Calibration/calibrators/SKAB_04_T06_LSTM_DL014_isotonic_full_validation.joblib",
+            "sha256": "a90906dd2d1faab3cf3d64d83a38a2c96a96cf0e1c324c4c93aa4483f5853e83"
+        },
+        "CNN1D_DL034::isotonic": {
+            "relative_path": "T06_Calibration/calibrators/SKAB_04_T06_CNN1D_DL034_isotonic_full_validation.joblib",
+            "sha256": "7fa439fc20a945e15f17ae5baddc0a5281c00ab0d790272ef789386080901fa0"
+        }
+    },
+    "stacking_parameters": {
+        "C": 1.0,
+        "solver": "lbfgs",
+        "max_iter": 3000,
+        "random_state": 42
+    },
+    "stacking_input_transform": "clipped_logit",
+    "stacking_validation": "Leave-One-Experiment-Out",
+    "stacking_folds": 7,
+    "stacking_calibrated_inputs": false,
+    "calibrated_voting_weights_fitted": false,
+    "full_stacking_fit_partition": "validation",
+    "full_stacking_evaluated_on_fit_data": false,
+    "epsilon": 1e-06,
+    "ECE_bins": 10,
+    "threshold": 0.5,
+    "threshold_optimized": false,
+    "native_base_decisions_preserved": true,
+    "source_hashes": {
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_04/07_Documentacao/SKAB_04_T06_record.json": "29f16e197ce4453100ed061470833b63ce71ecc611f2d7fbc66c4e243eee45e8",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_04/01_Auditoria/SKAB_04_T06_global_results.csv": "1f282513f9269fc0084fdbc9a71a82a68f3c62fffa96864216fc8481bbe4bb4a",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_04/T06_Calibration/predictions/SKAB_04_T06_RF_FE09_validation_crossfit.csv": "c5dbf7862abed914dfb501bddb56a1738bcff0134ab252a571f795c14a893244",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_04/T06_Calibration/predictions/SKAB_04_T06_LSTM_DL014_validation_crossfit.csv": "7b60a051cf6cace40574919c94dedf4856d1494b0bbe28d72560ab1fbdaa15be",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_04/T06_Calibration/predictions/SKAB_04_T06_OPT_LSTM_DL014_LR02_oof_global_validation_crossfit.csv": "7ce48d1d765222afc45539bfbcd587d52b6686792338fad6ed4a172dc787f104",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_04/T06_Calibration/predictions/SKAB_04_T06_CNN1D_DL034_validation_crossfit.csv": "585ef445d368d2f7381d707e082a20a17353ba1610d80f0283581ca9d1a58842",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_04/T06_Calibration/predictions/SKAB_04_T06_SKAB04_LSTM01_validation_crossfit.csv": "3ba2057674e422c0e928263882ff9d0e1d8b6f6a9d2fc3a77895e81b4e2ded24",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_04/T06_Calibration/predictions/SKAB_04_T06_SKAB04_LSTM02_validation_crossfit.csv": "2f3e43c3bc3ae439ec6a3c57aa5453d589e66456297d4944b0d758b7dae65619",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_04/T06_Calibration/predictions/SKAB_04_T06_SKAB04_LSTM03_validation_crossfit.csv": "3edb3aaed35a389cfc07cd0bc89d9b47d6a184a429a938ad2d63b5e55e34e0f0",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_04/T06_Calibration/predictions/SKAB_04_T06_SKAB04_LSTM04_validation_crossfit.csv": "ed38bc953d922c90293b0df21f7ae2d03ea7495c40eacb4ddedbaa29ff184d9d",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_04/T06_Calibration/calibrators/SKAB_04_T06_RF_FE09_isotonic_full_validation.joblib": "aa213fad6969fe9ac2e36fc9957ad561b60e992b16d21bd298b924576f691202",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_04/T06_Calibration/calibrators/SKAB_04_T06_LSTM_DL014_isotonic_full_validation.joblib": "a90906dd2d1faab3cf3d64d83a38a2c96a96cf0e1c324c4c93aa4483f5853e83",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_04/T06_Calibration/calibrators/SKAB_04_T06_CNN1D_DL034_isotonic_full_validation.joblib": "7fa439fc20a945e15f17ae5baddc0a5281c00ab0d790272ef789386080901fa0"
+    },
+    "sklearn_version": "1.6.1",
+    "test_loaded": false,
+    "final_model_selected": false,
+    "limitations": [
+        "The validation partition was previously used during model development.",
+        "Ensemble specifications were informed by previous development results.",
+        "Fixed calibrated combinations use cross-fitted probabilities from T06.",
+        "Stacking is restricted to original base-model probabilities.",
+        "Only seven independent validation experiments are available.",
+        "The full-validation stacking models are not evaluated on their fitting data.",
+        "Base classifiers preserve their native decision rules, while ensembles use a common threshold of 0.5.",
+        "The reported comparisons are exploratory and require independent final evaluation."
+    ]
+}

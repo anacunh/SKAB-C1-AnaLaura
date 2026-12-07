@@ -1,0 +1,80 @@
+{
+    "session": "SKAB_04",
+    "task": 6,
+    "protocol": "SKAB_V1",
+    "scenario": "B",
+    "seed": 42,
+    "models": [
+        "RF_FE09",
+        "LSTM_DL014",
+        "OPT_LSTM_DL014_LR02_oof_global",
+        "CNN1D_DL034",
+        "SKAB04_LSTM01",
+        "SKAB04_LSTM02",
+        "SKAB04_LSTM03",
+        "SKAB04_LSTM04"
+    ],
+    "methods": [
+        "original",
+        "sigmoid",
+        "isotonic"
+    ],
+    "validation_method": "Leave-One-Experiment-Out calibration",
+    "calibration_folds": 7,
+    "calibration_fit_partition": "Six validation experiments per fold",
+    "calibration_evaluation_partition": "One held-out validation experiment per fold",
+    "sigmoid_calibration": {
+        "input_transform": "clipped_logit",
+        "C": 1000000.0,
+        "solver": "lbfgs",
+        "max_iter": 3000
+    },
+    "isotonic_calibration": {
+        "increasing": true,
+        "out_of_bounds": "clip",
+        "y_min": 0,
+        "y_max": 1
+    },
+    "epsilon": 1e-06,
+    "ECE_bins": 10,
+    "ECE_binning": "Equal width",
+    "calibrated_threshold": 0.5,
+    "original_decision_rules_preserved": true,
+    "threshold_optimized": false,
+    "full_calibrators_saved": true,
+    "full_calibrators_evaluated_on_fit_data": false,
+    "selection_metric": "LogLoss — descriptive comparison only",
+    "new_base_classifiers_trained": false,
+    "test_loaded": false,
+    "final_model_selected": false,
+    "sklearn_version": "1.6.1",
+    "source_hashes": {
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_04/07_Documentacao/SKAB_04_T04_record.json": "d24bec131a8eec89bec2b38c34fb36cb8714ea4124e277a0809090b0fd8bab0e",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_04/07_Documentacao/SKAB_04_T05_record.json": "22625a56e8d067b7ec0734086c6ed0cec604f9a47b5888a939b256dec341cdfb",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/07_Documentacao/SKAB_03_T02_record.json": "f201f606d1f8c0c17e82c8459884c59c2701ec5b5dc9b332383c68c346f01d06",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/07_Documentacao/SKAB_03_T04_record.json": "51802f4f48a0c8d97fae295d503a777e648d1edc4edb1d9a898f44e16052948b",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/07_Documentacao/SKAB_03_T05_record.json": "98e14fbbc98e737e699dfc1e61bf1badc3b61b3e2b176112100ed2d602c9a884",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/07_Documentacao/SKAB_03_T08_record.json": "a38a465c2351d98f961a1c72b7a7bfc747d81e84bc282fec2f06d7ab84c5c1e0",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/02_Dados_Preparados/SKAB_03_B_validation_metadata.pkl": "c482439926e3ce82c4f979a9dbb672a79b238a696568455919f8997e750c5d26",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_04/01_Auditoria/SKAB_04_T05_comparison.csv": "b8d59f692146da5354fecd8f2a5095b9e0b44f51c77ef53ff74ff0e6c60c636e",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_04/T04_Split_Comparison/predictions/SKAB_04_T04_RF_FE09_GROUPED_validation.csv": "8af9b4f99801d4b6a96fdab5442dd2e5d3f99dabb34f315b99fc2e3c124042fc",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/03_Modelos/T05_LSTM/predictions/DL014_validation.csv": "99ee724ac2a0aa2fce9b17daba0875f5c8fae2c36bc88d5586555d89c5ad1da2",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/03_Modelos/T08_Optimization/predictions/OPT_LSTM_DL014_LR02_oof_global_validation.csv": "8684a0c29f792623e0e3477ee2abb010fa2ab25b5a9b9423320cc0e7b98a05e4",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_03/03_Modelos/T04_CNN1D/predictions/DL034_validation.csv": "474a66f0b12a1d5112f5962e3dc6cf542086df349b12abca59a54b95ce40d207",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_04/T05_Neural_Improvement/predictions/SKAB04_LSTM01_validation.csv": "02bc920364a55fd798a632d50a0e0d39a903786526efee45a5a03cb243fb1b25",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_04/T05_Neural_Improvement/predictions/SKAB04_LSTM02_validation.csv": "35f9a2ee34df033cbf603f8421840ef21e067f79e9b5348b34c5989cd91f73f8",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_04/T05_Neural_Improvement/predictions/SKAB04_LSTM03_validation.csv": "72575e3e999fd9e6f4cf5c80266bcd343318ab45e44d07529937962674921bec",
+        "/content/drive/MyDrive/Tópicos Especiais IA/IA_Geofisica_SKAB_AnaLaura/SKAB_04/T05_Neural_Improvement/predictions/SKAB04_LSTM04_validation.csv": "0fa89befd3f32826961c1ccdf2e8f3908d6f3afd0d92725165d9e713d5341af9"
+    },
+    "limitations": [
+        "Base classifiers were previously selected using development validation results.",
+        "Cross-fitted calibration does not replace independent final testing.",
+        "Only seven validation experiments are available for calibration.",
+        "Isotonic calibration may overfit with limited independent experiments.",
+        "ECE depends on the number and definition of probability bins.",
+        "Sigmoid calibration uses the logit of the original probabilities.",
+        "Original classification thresholds are retained, whereas calibrated predictions use a fixed threshold of 0.5.",
+        "Classification differences may reflect both calibration and decision-rule changes.",
+        "Full-validation calibrators are saved for future use and are not evaluated on their own fitting observations."
+    ]
+}
