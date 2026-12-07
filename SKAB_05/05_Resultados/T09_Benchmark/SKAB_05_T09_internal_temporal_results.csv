@@ -1,0 +1,18 @@
+candidate_id,model_name,ADD_seconds,missed_changepoints,false_positive_alarms,total_changepoints,NAB_Standard,NAB_LowFP,NAB_LowFN,window_width_seconds,window_destination,alarm_conversion,detected_changepoints,changepoint_detection_rate_pct
+C14,Optimized CNN1D,23.846153,14,60,27,24.69,11.36,32.51,60,righter,normal_to_anomaly_transition,13,48.148148148148145
+C09,ENS04,23.363636,16,60,27,20.12,7.07,27.0,60,righter,normal_to_anomaly_transition,11,40.74074074074074
+C03,ENS09,19.375,19,75,27,9.4,-6.37,16.14,60,righter,normal_to_anomaly_transition,8,29.62962962962963
+C05,Isotonic LSTM,24.375,19,28,27,17.18,10.81,21.33,60,righter,normal_to_anomaly_transition,8,29.62962962962963
+C02,ENS02,19.125,19,72,27,10.23,-4.9,16.7,60,righter,normal_to_anomaly_transition,8,29.62962962962963
+C06,Historical LSTM,28.571428,20,15,27,15.96,12.22,19.28,60,righter,normal_to_anomaly_transition,7,25.925925925925927
+C08,Optimized LSTM,20.571428,20,19,27,15.86,11.37,19.21,60,righter,normal_to_anomaly_transition,7,25.925925925925927
+C07,Weighted LSTM,30.125,19,10,27,19.33,16.48,22.77,60,righter,normal_to_anomaly_transition,8,29.62962962962963
+C01,Random Forest,22.9,17,93,27,9.9,-9.86,18.94,60,righter,normal_to_anomaly_transition,10,37.03703703703704
+C04,Isotonic RF,28.583333,15,89,27,14.07,-5.28,24.19,60,righter,normal_to_anomaly_transition,12,44.44444444444444
+C11,XGBoost,18.375,19,70,27,10.48,-4.27,16.86,60,righter,normal_to_anomaly_transition,8,29.62962962962963
+C12,Logistic Regression,17.789473,8,239,27,10.71,-39.06,30.6,60,righter,normal_to_anomaly_transition,19,70.37037037037037
+C10,Historical CNN1D,17.5,21,31,27,13.01,6.41,16.08,60,righter,normal_to_anomaly_transition,6,22.22222222222222
+C15,InceptionTime,19.65,7,223,27,15.31,-31.44,34.9,60,righter,normal_to_anomaly_transition,20,74.07407407407408
+R02,Reference LR,13.47826,4,662,27,-59.89,-195.76,-11.53,60,righter,normal_to_anomaly_transition,23,85.18518518518519
+R01,Dummy Anomaly,,27,7,27,-1.43,-2.85,-0.95,60,righter,normal_to_anomaly_transition,0,0.0
+C13,KNN,10.5,3,843,27,-91.09,-263.63,-31.1,60,righter,normal_to_anomaly_transition,24,88.88888888888889

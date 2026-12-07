@@ -1,0 +1,10 @@
+session,task,task_name,status,checks_passed,checks_total,registered_products,record_included,elapsed_seconds,audit_seconds
+SKAB_05,1,Protocol and development recovery,completed,28,28,10,True,104.25512872299998,0.0302497829998174
+SKAB_05,2,Candidate selection and freezing,completed,22,22,5,True,24.959554426000068,0.0155477170001177
+SKAB_05,3,Model restoration and verification,completed,31,31,26,True,28.111342687999922,0.11121478699988074
+SKAB_05,4,Causal test preparation,completed,44,44,15,True,12.488628256999618,0.12602058300035424
+SKAB_05,5,Classical machine learning,completed,39,39,31,True,24.440084661999663,0.09539478999977291
+SKAB_05,6,Deep learning,completed,42,42,34,True,31.960747012999946,0.10434209799950622
+SKAB_05,7,Calibration and ensembles,completed,48,48,37,True,20.341597040000124,0.12728267399961624
+SKAB_05,8,Temporal metrics and robustness,completed,37,37,30,True,19.72052490299984,0.12079753499983781
+SKAB_05,9,External benchmark comparison,completed,47,47,25,True,17.871775382000123,0.08120074300040869

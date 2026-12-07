@@ -1,0 +1,15 @@
+{
+    "historical_vs_grouped_max_error": 0.0,
+    "historical_vs_grouped_mismatches": 0,
+    "historical_vs_saved_max_error": 0.0,
+    "historical_vs_saved_mismatches": 0,
+    "tree_structures_identical": true,
+    "deployment_source": {
+        "path": "SKAB_02/T07_Machine_Learning/models/c702bb18c7fe21eb85b82858efb2445a6e12aaaaab27055ebea4c4b76fedd550.joblib",
+        "sha256": "4fd7709b2cc4542d19191ff67db236e87ed5a31f7507117dc466983a4dc220d8",
+        "source_session": "SKAB_02",
+        "source_task": 7,
+        "size_bytes": 772875
+    },
+    "grouped_model_role": "diagnostic_equivalence_reference"
+}

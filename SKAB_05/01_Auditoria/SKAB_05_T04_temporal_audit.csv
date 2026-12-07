@@ -1,0 +1,15 @@
+experiment,policy,maximum_gap_seconds,observations,segments,gap_boundaries,estimated_missing_intervals,maximum_observed_interval_seconds,samples_removed,samples_added,interpolation_performed
+other/10.csv,GAP01,1.0,1327,73,72,72,2.0,0,0,False
+other/10.csv,GAP02,2.0,1327,1,0,72,2.0,0,0,False
+other/12.csv,GAP01,1.0,1048,103,102,156,5.0,0,0,False
+other/12.csv,GAP02,2.0,1048,35,34,156,5.0,0,0,False
+other/3.csv,GAP01,1.0,1137,63,62,62,2.0,0,0,False
+other/3.csv,GAP02,2.0,1137,1,0,62,2.0,0,0,False
+valve1/1.csv,GAP01,1.0,1145,57,56,56,2.0,0,0,False
+valve1/1.csv,GAP02,2.0,1145,1,0,56,2.0,0,0,False
+valve1/13.csv,GAP01,1.0,1140,61,60,60,2.0,0,0,False
+valve1/13.csv,GAP02,2.0,1140,1,0,60,2.0,0,0,False
+valve1/2.csv,GAP01,1.0,1075,52,51,125,76.0,0,0,False
+valve1/2.csv,GAP02,2.0,1075,2,1,125,76.0,0,0,False
+valve2/1.csv,GAP01,1.0,1063,77,76,138,64.0,0,0,False
+valve2/1.csv,GAP02,2.0,1063,2,1,138,64.0,0,0,False

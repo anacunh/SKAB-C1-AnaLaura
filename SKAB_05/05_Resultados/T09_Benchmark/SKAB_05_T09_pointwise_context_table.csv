@@ -1,0 +1,28 @@
+candidate_id,model_name,category,F1,FAR_pct,MAR_pct,source_group,comparison_type
+C14,Optimized CNN1D,Neural,0.801593625498008,4.718623090311351,27.20694645441389,C1 — Scenario B,internal_test
+C09,ENS04,Ensemble,0.7762299418092047,13.65306517114678,20.36903039073806,C1 — Scenario B,internal_test
+C03,ENS09,Ensemble,0.7143900657414171,14.619996132276157,29.232995658465992,C1 — Scenario B,internal_test
+C05,Isotonic LSTM,Calibrated,0.6995515695067265,33.47514987429898,12.51808972503618,C1 — Scenario B,internal_test
+C02,ENS02,Ensemble,0.697657258808338,14.813382324502031,31.58465991316932,C1 — Scenario B,internal_test
+C06,Historical LSTM,Neural,0.6896551724137931,13.42100174047573,34.1534008683068,C1 — Scenario B,internal_test
+C08,Optimized LSTM,Neural,0.6847606203641268,21.988010056082,26.519536903039075,C1 — Scenario B,internal_test
+C07,Weighted LSTM,Neural,0.6823788546255507,4.389866563527364,43.95803183791606,C1 — Scenario B,internal_test
+C01,Random Forest,Classical,0.6307751050019091,15.89634500096693,40.2315484804631,C1 — Scenario B,internal_test
+C04,Isotonic RF,Calibrated,0.6241545893719807,15.393540901179655,41.57018813314038,C1 — Scenario B,internal_test
+C11,XGBoost,Classical,0.6152647975077882,15.316186424289304,42.83646888567294,C1 — Scenario B,internal_test
+C12,Logistic Regression,Classical,0.6017478152309613,33.18507058596016,30.24602026049204,C1 — Scenario B,internal_test
+C10,Historical CNN1D,Neural,0.5827110855829982,41.98414233223748,26.59189580318379,C1 — Scenario B,internal_test
+C15,InceptionTime,Neural,0.5808053929395068,23.90253335911816,40.77424023154848,C1 — Scenario B,internal_test
+R02,Reference LR,Reference,0.570979020979021,25.58499323148327,40.91895803183792,C1 — Scenario B,internal_test
+R01,Dummy Anomaly,Reference,0.5166838022245069,100.0,0.0,C1 — Scenario B,internal_test
+C13,KNN,Classical,0.4346060113728676,21.079094952620384,61.28798842257598,C1 — Scenario B,internal_test
+,Conv-AE,Published SKAB,0.78,13.55,28.02,Published SKAB leaderboard,external_context
+,MSET,Published SKAB,0.78,39.73,14.13,Published SKAB leaderboard,external_context
+,T-squared+Q (PCA-based),Published SKAB,0.76,26.62,24.92,Published SKAB leaderboard,external_context
+,LSTM-AE,Published SKAB,0.74,29.96,25.92,Published SKAB leaderboard,external_context
+,T-squared,Published SKAB,0.66,19.21,42.6,Published SKAB leaderboard,external_context
+,LSTM-VAE,Published SKAB,0.56,9.13,55.03,Published SKAB leaderboard,external_context
+,Vanilla LSTM,Published SKAB,0.54,12.54,59.53,Published SKAB leaderboard,external_context
+,MSCRED,Published SKAB,0.36,49.94,69.88,Published SKAB leaderboard,external_context
+,Vanilla AE,Published SKAB,0.39,2.59,75.15,Published SKAB leaderboard,external_context
+,Isolation forest,Published SKAB,0.29,2.56,82.89,Published SKAB leaderboard,external_context

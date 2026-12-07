@@ -1,0 +1,4 @@
+scenario,split,policy,feature_set,observations,predictors,matrix_file,feature_order_preserved,missing_values,infinite_values
+B,test,GAP02,FE01,7935,8,02_Dados_Preparados/SKAB_05_B_test_GAP02_features.pkl,True,0,0
+B,test,GAP02,FE07,7935,112,02_Dados_Preparados/SKAB_05_B_test_GAP02_features.pkl,True,0,0
+B,test,GAP02,FE09,7935,552,02_Dados_Preparados/SKAB_05_B_test_GAP02_features.pkl,True,0,0

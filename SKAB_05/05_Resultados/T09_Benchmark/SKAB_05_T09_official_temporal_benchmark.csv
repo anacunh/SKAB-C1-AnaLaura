@@ -1,0 +1,13 @@
+algorithm,NAB_Standard,NAB_LowFP,NAB_LowFN,missed_changepoints,false_positive_alarms,theoretical_reference,source,source_section,source_access_date,window_width_seconds,window_destination,same_experimental_partition_verified,comparison_type
+Perfect detector,100.0,100.0,100.0,0.0,0.0,True,https://github.com/waico/SKAB,Proposed Leaderboard / Changepoint detection problem,2026-12-07,60,righter,False,contextual
+MSCRED,32.42,16.53,40.28,55.0,342.0,False,https://github.com/waico/SKAB,Proposed Leaderboard / Changepoint detection problem,2026-12-07,60,righter,False,contextual
+Isolation forest,26.16,19.5,30.82,76.0,135.0,False,https://github.com/waico/SKAB,Proposed Leaderboard / Changepoint detection problem,2026-12-07,60,righter,False,contextual
+T-squared+Q (PCA-based),25.35,14.51,31.33,72.0,232.0,False,https://github.com/waico/SKAB,Proposed Leaderboard / Changepoint detection problem,2026-12-07,60,righter,False,contextual
+Conv-AE,23.61,21.54,27.55,82.0,23.0,False,https://github.com/waico/SKAB,Proposed Leaderboard / Changepoint detection problem,2026-12-07,60,righter,False,contextual
+LSTM-AE,23.51,20.11,25.91,88.0,69.0,False,https://github.com/waico/SKAB,Proposed Leaderboard / Changepoint detection problem,2026-12-07,60,righter,False,contextual
+T-squared,19.54,10.2,24.31,70.0,106.0,False,https://github.com/waico/SKAB,Proposed Leaderboard / Changepoint detection problem,2026-12-07,60,righter,False,contextual
+MSET,13.84,10.22,17.37,96.0,66.0,False,https://github.com/waico/SKAB,Proposed Leaderboard / Changepoint detection problem,2026-12-07,60,righter,False,contextual
+Vanilla AE,11.41,6.53,13.91,103.0,106.0,False,https://github.com/waico/SKAB,Proposed Leaderboard / Changepoint detection problem,2026-12-07,60,righter,False,contextual
+Vanilla LSTM,11.31,-3.8,17.25,90.0,342.0,False,https://github.com/waico/SKAB,Proposed Leaderboard / Changepoint detection problem,2026-12-07,60,righter,False,contextual
+ArimaFD,-0.09,-0.17,-0.06,127.0,2.0,False,https://github.com/waico/SKAB,Proposed Leaderboard / Changepoint detection problem,2026-12-07,60,righter,False,contextual
+Null detector,0.0,0.0,0.0,,,True,https://github.com/waico/SKAB,Proposed Leaderboard / Changepoint detection problem,2026-12-07,60,righter,False,contextual

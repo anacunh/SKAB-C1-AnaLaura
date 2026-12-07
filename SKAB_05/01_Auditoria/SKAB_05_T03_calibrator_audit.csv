@@ -1,0 +1,3 @@
+candidate_id,base_candidate,method,fit_partition,fit_observations,fit_experiments,functional_test_approved,monotonic,crossfit_predictions_recovered,crossfit_calibrators_refitted,full_validation_performance_reestimated,test_loaded
+C04,C01,isotonic,validation,7661,7,True,True,True,False,False,False
+C05,C06,isotonic,validation,7661,7,True,True,True,False,False,False

@@ -1,0 +1,9 @@
+{
+    "synthetic_test_passed": true,
+    "average_detection_delay_seconds": 10.0,
+    "missed_changepoints": 1,
+    "false_positive_alarms": 1,
+    "total_changepoints": 2,
+    "official_metrics_sha256": "9d08a1bc655a044d911c7bb8bf258c59d43949b81532c84f5754ca0bee6ac7e7",
+    "evaluation_module_sha256": "e45f6f6ce12ebce2dc33b28bdd643126675feb1d313cf7fc25ec6ca533b2711e"
+}

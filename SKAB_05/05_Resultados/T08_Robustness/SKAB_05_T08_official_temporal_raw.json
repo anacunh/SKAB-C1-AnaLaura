@@ -1,0 +1,271 @@
+{
+    "C14": {
+        "ADD_official": [
+            {
+                "seconds": 23.846153,
+                "representation": "0 days 00:00:23.846153846"
+            },
+            14,
+            60,
+            27
+        ],
+        "NAB_official": {
+            "Standard": 24.69,
+            "LowFP": 11.36,
+            "LowFN": 32.51
+        }
+    },
+    "C09": {
+        "ADD_official": [
+            {
+                "seconds": 23.363636,
+                "representation": "0 days 00:00:23.363636363"
+            },
+            16,
+            60,
+            27
+        ],
+        "NAB_official": {
+            "Standard": 20.12,
+            "LowFP": 7.07,
+            "LowFN": 27.0
+        }
+    },
+    "C03": {
+        "ADD_official": [
+            {
+                "seconds": 19.375,
+                "representation": "0 days 00:00:19.375000"
+            },
+            19,
+            75,
+            27
+        ],
+        "NAB_official": {
+            "Standard": 9.4,
+            "LowFP": -6.37,
+            "LowFN": 16.14
+        }
+    },
+    "C05": {
+        "ADD_official": [
+            {
+                "seconds": 24.375,
+                "representation": "0 days 00:00:24.375000"
+            },
+            19,
+            28,
+            27
+        ],
+        "NAB_official": {
+            "Standard": 17.18,
+            "LowFP": 10.81,
+            "LowFN": 21.33
+        }
+    },
+    "C02": {
+        "ADD_official": [
+            {
+                "seconds": 19.125,
+                "representation": "0 days 00:00:19.125000"
+            },
+            19,
+            72,
+            27
+        ],
+        "NAB_official": {
+            "Standard": 10.23,
+            "LowFP": -4.9,
+            "LowFN": 16.7
+        }
+    },
+    "C06": {
+        "ADD_official": [
+            {
+                "seconds": 28.571428,
+                "representation": "0 days 00:00:28.571428571"
+            },
+            20,
+            15,
+            27
+        ],
+        "NAB_official": {
+            "Standard": 15.96,
+            "LowFP": 12.22,
+            "LowFN": 19.28
+        }
+    },
+    "C08": {
+        "ADD_official": [
+            {
+                "seconds": 20.571428,
+                "representation": "0 days 00:00:20.571428571"
+            },
+            20,
+            19,
+            27
+        ],
+        "NAB_official": {
+            "Standard": 15.86,
+            "LowFP": 11.37,
+            "LowFN": 19.21
+        }
+    },
+    "C07": {
+        "ADD_official": [
+            {
+                "seconds": 30.125,
+                "representation": "0 days 00:00:30.125000"
+            },
+            19,
+            10,
+            27
+        ],
+        "NAB_official": {
+            "Standard": 19.33,
+            "LowFP": 16.48,
+            "LowFN": 22.77
+        }
+    },
+    "C01": {
+        "ADD_official": [
+            {
+                "seconds": 22.9,
+                "representation": "0 days 00:00:22.900000"
+            },
+            17,
+            93,
+            27
+        ],
+        "NAB_official": {
+            "Standard": 9.9,
+            "LowFP": -9.86,
+            "LowFN": 18.94
+        }
+    },
+    "C04": {
+        "ADD_official": [
+            {
+                "seconds": 28.583333,
+                "representation": "0 days 00:00:28.583333333"
+            },
+            15,
+            89,
+            27
+        ],
+        "NAB_official": {
+            "Standard": 14.07,
+            "LowFP": -5.28,
+            "LowFN": 24.19
+        }
+    },
+    "C11": {
+        "ADD_official": [
+            {
+                "seconds": 18.375,
+                "representation": "0 days 00:00:18.375000"
+            },
+            19,
+            70,
+            27
+        ],
+        "NAB_official": {
+            "Standard": 10.48,
+            "LowFP": -4.27,
+            "LowFN": 16.86
+        }
+    },
+    "C12": {
+        "ADD_official": [
+            {
+                "seconds": 17.789473,
+                "representation": "0 days 00:00:17.789473684"
+            },
+            8,
+            239,
+            27
+        ],
+        "NAB_official": {
+            "Standard": 10.71,
+            "LowFP": -39.06,
+            "LowFN": 30.6
+        }
+    },
+    "C10": {
+        "ADD_official": [
+            {
+                "seconds": 17.5,
+                "representation": "0 days 00:00:17.500000"
+            },
+            21,
+            31,
+            27
+        ],
+        "NAB_official": {
+            "Standard": 13.01,
+            "LowFP": 6.41,
+            "LowFN": 16.08
+        }
+    },
+    "C15": {
+        "ADD_official": [
+            {
+                "seconds": 19.65,
+                "representation": "0 days 00:00:19.650000"
+            },
+            7,
+            223,
+            27
+        ],
+        "NAB_official": {
+            "Standard": 15.31,
+            "LowFP": -31.44,
+            "LowFN": 34.9
+        }
+    },
+    "R02": {
+        "ADD_official": [
+            {
+                "seconds": 13.47826,
+                "representation": "0 days 00:00:13.478260869"
+            },
+            4,
+            662,
+            27
+        ],
+        "NAB_official": {
+            "Standard": -59.89,
+            "LowFP": -195.76,
+            "LowFN": -11.53
+        }
+    },
+    "R01": {
+        "ADD_official": [
+            null,
+            27,
+            7,
+            27
+        ],
+        "NAB_official": {
+            "Standard": -1.43,
+            "LowFP": -2.85,
+            "LowFN": -0.95
+        }
+    },
+    "C13": {
+        "ADD_official": [
+            {
+                "seconds": 10.5,
+                "representation": "0 days 00:00:10.500000"
+            },
+            3,
+            843,
+            27
+        ],
+        "NAB_official": {
+            "Standard": -91.09,
+            "LowFP": -263.63,
+            "LowFN": -31.1
+        }
+    }
+}

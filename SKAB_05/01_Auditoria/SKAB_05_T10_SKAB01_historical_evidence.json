@@ -1,0 +1,164 @@
+{
+    "session": "SKAB_01",
+    "session_number": 17,
+    "repository": "https://github.com/anacunh/SKAB-C1-AnaLaura",
+    "historical_commit": "1b293efa4dc668d55e73b2f3c95879d94f0429a1",
+    "status": "completed",
+    "completed_tasks": 8,
+    "computationally_completed_tasks": 9,
+    "historical_tasks_registered": 10,
+    "historical_publication_verified": true,
+    "historical_external_delivery_verified": false,
+    "historical_artifacts": {
+        "scientific_report": {
+            "repository_path": "docs/SKAB_01_Relatorio_Cientifico.md",
+            "source_url": "https://raw.githubusercontent.com/anacunh/SKAB-C1-AnaLaura/1b293efa4dc668d55e73b2f3c95879d94f0429a1/docs/SKAB_01_Relatorio_Cientifico.md",
+            "commit_sha": "1b293efa4dc668d55e73b2f3c95879d94f0429a1",
+            "local_path": "01_Auditoria/T10_Historical_Evidence/SKAB_01/docs/SKAB_01_Relatorio_Cientifico.md",
+            "sha256": "f5cc351ad4a7d32524526d676c04f1903a3734b9cb13ebd0200385f58a5701ad",
+            "bytes": 4449,
+            "source_type": "pinned_historical_GitHub_commit"
+        },
+        "task_register": {
+            "repository_path": "docs/SKAB_01_task_register.csv",
+            "source_url": "https://raw.githubusercontent.com/anacunh/SKAB-C1-AnaLaura/1b293efa4dc668d55e73b2f3c95879d94f0429a1/docs/SKAB_01_task_register.csv",
+            "commit_sha": "1b293efa4dc668d55e73b2f3c95879d94f0429a1",
+            "local_path": "01_Auditoria/T10_Historical_Evidence/SKAB_01/docs/SKAB_01_task_register.csv",
+            "sha256": "807a196d63fa010c9e331823da463846dd3ac4b865bfabf8ef8a7941b83c0a16",
+            "bytes": 731,
+            "source_type": "pinned_historical_GitHub_commit"
+        },
+        "partition_lock": {
+            "repository_path": "protocol/SKAB_V1_partition_lock.json",
+            "source_url": "https://raw.githubusercontent.com/anacunh/SKAB-C1-AnaLaura/1b293efa4dc668d55e73b2f3c95879d94f0429a1/protocol/SKAB_V1_partition_lock.json",
+            "commit_sha": "1b293efa4dc668d55e73b2f3c95879d94f0429a1",
+            "local_path": "01_Auditoria/T10_Historical_Evidence/SKAB_01/protocol/SKAB_V1_partition_lock.json",
+            "sha256": "a00238d189aef773654f519a43f43d08462d09af64c00606728683c8e263637e",
+            "bytes": 1057,
+            "source_type": "pinned_historical_GitHub_commit"
+        },
+        "protocol_configuration": {
+            "repository_path": "protocol/SKAB_V1_protocol_config.json",
+            "source_url": "https://raw.githubusercontent.com/anacunh/SKAB-C1-AnaLaura/1b293efa4dc668d55e73b2f3c95879d94f0429a1/protocol/SKAB_V1_protocol_config.json",
+            "commit_sha": "1b293efa4dc668d55e73b2f3c95879d94f0429a1",
+            "local_path": "01_Auditoria/T10_Historical_Evidence/SKAB_01/protocol/SKAB_V1_protocol_config.json",
+            "sha256": "82a0fa406d06e0d449801d2e738f9973b368adc4c0cc5b40b139a3818e0d7a96",
+            "bytes": 5908,
+            "source_type": "pinned_historical_GitHub_commit"
+        },
+        "scenario_B_manifest": {
+            "repository_path": "protocol/SKAB_V1_B_split_manifest.csv",
+            "source_url": "https://raw.githubusercontent.com/anacunh/SKAB-C1-AnaLaura/1b293efa4dc668d55e73b2f3c95879d94f0429a1/protocol/SKAB_V1_B_split_manifest.csv",
+            "commit_sha": "1b293efa4dc668d55e73b2f3c95879d94f0429a1",
+            "local_path": "01_Auditoria/T10_Historical_Evidence/SKAB_01/protocol/SKAB_V1_B_split_manifest.csv",
+            "sha256": "71ea126948cc8f32b16b253ee0430b6bddb8fb8952f2b1a05285313594062c9a",
+            "bytes": 1723,
+            "source_type": "pinned_historical_GitHub_commit"
+        },
+        "evaluation_module": {
+            "repository_path": "evaluation/SKAB_V1_evaluation.py",
+            "source_url": "https://raw.githubusercontent.com/anacunh/SKAB-C1-AnaLaura/1b293efa4dc668d55e73b2f3c95879d94f0429a1/evaluation/SKAB_V1_evaluation.py",
+            "commit_sha": "1b293efa4dc668d55e73b2f3c95879d94f0429a1",
+            "local_path": "01_Auditoria/T10_Historical_Evidence/SKAB_01/evaluation/SKAB_V1_evaluation.py",
+            "sha256": "e45f6f6ce12ebce2dc33b28bdd643126675feb1d313cf7fc25ec6ca533b2711e",
+            "bytes": 8560,
+            "source_type": "pinned_historical_GitHub_commit"
+        },
+        "metric_lock": {
+            "repository_path": "evaluation/SKAB_V1_metric_lock.json",
+            "source_url": "https://raw.githubusercontent.com/anacunh/SKAB-C1-AnaLaura/1b293efa4dc668d55e73b2f3c95879d94f0429a1/evaluation/SKAB_V1_metric_lock.json",
+            "commit_sha": "1b293efa4dc668d55e73b2f3c95879d94f0429a1",
+            "local_path": "01_Auditoria/T10_Historical_Evidence/SKAB_01/evaluation/SKAB_V1_metric_lock.json",
+            "sha256": "fc06fd4e7297bcc4e9172096b54c31cd8cdafe99faeff1c4742b8f559bafa48f",
+            "bytes": 1044,
+            "source_type": "pinned_historical_GitHub_commit"
+        },
+        "metric_tests": {
+            "repository_path": "evaluation/SKAB_V1_metric_tests.csv",
+            "source_url": "https://raw.githubusercontent.com/anacunh/SKAB-C1-AnaLaura/1b293efa4dc668d55e73b2f3c95879d94f0429a1/evaluation/SKAB_V1_metric_tests.csv",
+            "commit_sha": "1b293efa4dc668d55e73b2f3c95879d94f0429a1",
+            "local_path": "01_Auditoria/T10_Historical_Evidence/SKAB_01/evaluation/SKAB_V1_metric_tests.csv",
+            "sha256": "359af052cdb8f635f7fa2999fb011ca092af387e074df2b91be1982eaa2a27ef",
+            "bytes": 295,
+            "source_type": "pinned_historical_GitHub_commit"
+        },
+        "shared_package_reference": {
+            "repository_path": "shared_package_reference/README.md",
+            "source_url": "https://raw.githubusercontent.com/anacunh/SKAB-C1-AnaLaura/1b293efa4dc668d55e73b2f3c95879d94f0429a1/shared_package_reference/README.md",
+            "commit_sha": "1b293efa4dc668d55e73b2f3c95879d94f0429a1",
+            "local_path": "01_Auditoria/T10_Historical_Evidence/SKAB_01/shared_package_reference/README.md",
+            "sha256": "01361fa6cfbfc3e5c2c2187613be6002bca447459892f13f2f79f3299425dc63",
+            "bytes": 185,
+            "source_type": "pinned_historical_GitHub_commit"
+        },
+        "notebook": {
+            "repository_path": "notebooks/SKAB_01_Protocolo_Compartilhado_V1.ipynb",
+            "source_url": "https://raw.githubusercontent.com/anacunh/SKAB-C1-AnaLaura/1b293efa4dc668d55e73b2f3c95879d94f0429a1/notebooks/SKAB_01_Protocolo_Compartilhado_V1.ipynb",
+            "commit_sha": "1b293efa4dc668d55e73b2f3c95879d94f0429a1",
+            "local_path": "01_Auditoria/T10_Historical_Evidence/SKAB_01/notebooks/SKAB_01_Protocolo_Compartilhado_V1.ipynb",
+            "sha256": "5597ffdf5f776bbd3f49a708aa3611536dc1c62813146b9d5556c87aea13bad3",
+            "bytes": 307691,
+            "source_type": "pinned_historical_GitHub_commit"
+        }
+    },
+    "local_protocol_comparison": [
+        {
+            "role": "partition_lock",
+            "filename": "SKAB_V1_partition_lock.json",
+            "historical_sha256": "a00238d189aef773654f519a43f43d08462d09af64c00606728683c8e263637e",
+            "local_path": "/content/drive/MyDrive/Tópicos Especiais IA/00_Dados_e_Protocolos_Comuns_SKAB/03_Protocolos_Experimentais/SKAB_V1/SKAB_V1_partition_lock.json",
+            "local_exists": true,
+            "local_sha256": "a00238d189aef773654f519a43f43d08462d09af64c00606728683c8e263637e",
+            "byte_identical": true
+        },
+        {
+            "role": "protocol_configuration",
+            "filename": "SKAB_V1_protocol_config.json",
+            "historical_sha256": "82a0fa406d06e0d449801d2e738f9973b368adc4c0cc5b40b139a3818e0d7a96",
+            "local_path": "/content/drive/MyDrive/Tópicos Especiais IA/00_Dados_e_Protocolos_Comuns_SKAB/03_Protocolos_Experimentais/SKAB_V1/SKAB_V1_protocol_config.json",
+            "local_exists": true,
+            "local_sha256": "82a0fa406d06e0d449801d2e738f9973b368adc4c0cc5b40b139a3818e0d7a96",
+            "byte_identical": true
+        },
+        {
+            "role": "scenario_B_manifest",
+            "filename": "SKAB_V1_B_split_manifest.csv",
+            "historical_sha256": "71ea126948cc8f32b16b253ee0430b6bddb8fb8952f2b1a05285313594062c9a",
+            "local_path": "/content/drive/MyDrive/Tópicos Especiais IA/00_Dados_e_Protocolos_Comuns_SKAB/03_Protocolos_Experimentais/SKAB_V1/SKAB_V1_B_split_manifest.csv",
+            "local_exists": true,
+            "local_sha256": "71ea126948cc8f32b16b253ee0430b6bddb8fb8952f2b1a05285313594062c9a",
+            "byte_identical": true
+        },
+        {
+            "role": "evaluation_module",
+            "filename": "SKAB_V1_evaluation.py",
+            "historical_sha256": "e45f6f6ce12ebce2dc33b28bdd643126675feb1d313cf7fc25ec6ca533b2711e",
+            "local_path": "/content/drive/MyDrive/Tópicos Especiais IA/00_Dados_e_Protocolos_Comuns_SKAB/03_Protocolos_Experimentais/SKAB_V1/SKAB_V1_evaluation.py",
+            "local_exists": true,
+            "local_sha256": "e45f6f6ce12ebce2dc33b28bdd643126675feb1d313cf7fc25ec6ca533b2711e",
+            "byte_identical": true
+        },
+        {
+            "role": "metric_lock",
+            "filename": "SKAB_V1_metric_lock.json",
+            "historical_sha256": "fc06fd4e7297bcc4e9172096b54c31cd8cdafe99faeff1c4742b8f559bafa48f",
+            "local_path": "/content/drive/MyDrive/Tópicos Especiais IA/00_Dados_e_Protocolos_Comuns_SKAB/03_Protocolos_Experimentais/SKAB_V1/SKAB_V1_metric_lock.json",
+            "local_exists": true,
+            "local_sha256": "fc06fd4e7297bcc4e9172096b54c31cd8cdafe99faeff1c4742b8f559bafa48f",
+            "byte_identical": true
+        }
+    ],
+    "source_type": "pinned_historical_publication",
+    "original_local_session_directory_required": false,
+    "original_task_JSON_records_recovered": false,
+    "historical_task_register_verified": true,
+    "full_historical_product_audit": false,
+    "original_source_files_modified": false,
+    "limitations": [
+        "SKAB_01 was organized differently from later sessions.",
+        "The historical public repository was used at its original commit.",
+        "The historical register and scientific report were recovered instead of inventing a task-level JSON record.",
+        "Published and current local protocol files were compared by SHA-256.",
+        "This is a historical evidence recovery, not a full original SKAB_01 re-audit."
+    ]
+}

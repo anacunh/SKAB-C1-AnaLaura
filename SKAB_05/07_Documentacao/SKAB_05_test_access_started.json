@@ -1,0 +1,16 @@
+{
+    "session": "SKAB_05",
+    "task": 4,
+    "protocol": "SKAB_V1",
+    "scenario": "B",
+    "evaluation_signature": "2d2b0aa27f276a31643a57db47916f574f25124aaa7ac7465fc82becdee93247",
+    "timestamp_utc": "2026-12-07T06:58:39.219823+00:00",
+    "authorized_by": "SKAB_05_T03",
+    "validation_features_reproduced": true,
+    "validation_indices_reproduced": true,
+    "candidate_roster_frozen": true,
+    "test_access_started": true,
+    "test_evaluation_started": false,
+    "model_refitting_authorized": false,
+    "threshold_optimization_authorized": false
+}

@@ -1,0 +1,13 @@
+algorithm,F1,FAR_pct,MAR_pct,theoretical_reference,source,source_section,source_access_date,source_F1_decimal_places,source_FAR_MAR_decimal_places,same_experimental_partition_verified,comparison_type
+Perfect detector,1.0,0.0,0.0,True,https://github.com/waico/SKAB,Proposed Leaderboard / Outlier detection problem,2026-12-07,2,2,False,contextual
+Conv-AE,0.78,13.55,28.02,False,https://github.com/waico/SKAB,Proposed Leaderboard / Outlier detection problem,2026-12-07,2,2,False,contextual
+MSET,0.78,39.73,14.13,False,https://github.com/waico/SKAB,Proposed Leaderboard / Outlier detection problem,2026-12-07,2,2,False,contextual
+T-squared+Q (PCA-based),0.76,26.62,24.92,False,https://github.com/waico/SKAB,Proposed Leaderboard / Outlier detection problem,2026-12-07,2,2,False,contextual
+LSTM-AE,0.74,29.96,25.92,False,https://github.com/waico/SKAB,Proposed Leaderboard / Outlier detection problem,2026-12-07,2,2,False,contextual
+T-squared,0.66,19.21,42.6,False,https://github.com/waico/SKAB,Proposed Leaderboard / Outlier detection problem,2026-12-07,2,2,False,contextual
+LSTM-VAE,0.56,9.13,55.03,False,https://github.com/waico/SKAB,Proposed Leaderboard / Outlier detection problem,2026-12-07,2,2,False,contextual
+Vanilla LSTM,0.54,12.54,59.53,False,https://github.com/waico/SKAB,Proposed Leaderboard / Outlier detection problem,2026-12-07,2,2,False,contextual
+MSCRED,0.36,49.94,69.88,False,https://github.com/waico/SKAB,Proposed Leaderboard / Outlier detection problem,2026-12-07,2,2,False,contextual
+Vanilla AE,0.39,2.59,75.15,False,https://github.com/waico/SKAB,Proposed Leaderboard / Outlier detection problem,2026-12-07,2,2,False,contextual
+Isolation forest,0.29,2.56,82.89,False,https://github.com/waico/SKAB,Proposed Leaderboard / Outlier detection problem,2026-12-07,2,2,False,contextual
+Null detector,0.0,0.0,100.0,True,https://github.com/waico/SKAB,Proposed Leaderboard / Outlier detection problem,2026-12-07,2,2,False,contextual

@@ -1,0 +1,4 @@
+representation,observations,columns,values_compared,maximum_absolute_error,exact_equivalence,approved
+FE09,7661,552,4228872,0.0,True,True
+GAP01,7661,100,766100,0.0,True,True
+GAP02,7661,100,766100,0.0,True,True

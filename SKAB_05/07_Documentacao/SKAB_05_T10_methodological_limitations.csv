@@ -1,0 +1,20 @@
+limitation_id,topic,description
+L01,Experimental sample,Only seven reserved experiments were available for final evaluation.
+L02,Exploratory data analysis,The reserved experiment files were inspected during initial descriptive EDA. The evaluation is therefore not strictly blind.
+L03,Validation reuse,The development-validation partition was reused for multiple model comparisons and improvements.
+L04,Model selection,The highest observed test score must not be interpreted as retrospective authorization to replace the prespecified primary candidate.
+L05,Bootstrap uncertainty,Cluster-bootstrap intervals are conditional on the fitted models and their fixed predictions.
+L06,Multiple comparisons,Paired bootstrap comparisons are exploratory and were not adjusted for multiplicity.
+L07,Training variability,Uncertainty from repeated neural initialization and model retraining is not fully characterized.
+L08,Calibration,Probability calibration may fail to transfer across independent experiments.
+L09,Temporal detection,Changepoint alarms were derived from rising edges of binary anomaly-state predictions.
+L10,Episode detection,Episode detection delay is conditional on detected episodes and must be interpreted alongside the number of missed episodes.
+L11,Predictive uncertainty,Binary predictive entropy does not isolate epistemic uncertainty.
+L12,Selective prediction,Risk-coverage analysis is retrospective and does not define a deployed rejection rule.
+L13,Interpretability,"SHAP explanations are model-specific, depend on the background distribution and do not establish physical causality."
+L14,Robustness scope,"Experimental robustness does not constitute a complete sensor-noise, missing-sensor or distribution-shift stress test."
+L15,External benchmark,External algorithms were not reproduced under the same experimental partition and supervision.
+L16,External source version,"Published benchmark values were archived, but the upstream Git commit was not pinned."
+L17,Application domain,SKAB experimental results do not independently establish performance in field-scale petroleum production systems.
+L18,Joint C1-C2 analysis,A direct supervised-unsupervised comparison requires the verified C2 results under the common experimental protocol.
+L19,Scenario scope,The final C1 results consolidated here refer to Scenario B; they do not constitute an independent final evaluation of Scenario A.

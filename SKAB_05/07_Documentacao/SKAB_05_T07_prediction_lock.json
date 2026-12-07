@@ -1,0 +1,46 @@
+{
+    "session": "SKAB_05",
+    "task": 7,
+    "evaluation_signature": "2d2b0aa27f276a31643a57db47916f574f25124aaa7ac7465fc82becdee93247",
+    "test_preparation_signature": "4631bf0fac1ec0a55b5ccda746f3241fd8dc552b74ca0042898e87ea89b45378",
+    "candidates": [
+        "C04",
+        "C05",
+        "C02",
+        "C03",
+        "C09"
+    ],
+    "prediction_files": {
+        "C04": {
+            "path": "04_Predicoes/T07_Combined/SKAB_05_T07_C04_test.csv",
+            "sha256": "efd130c67a7ef57f398b67b0464d8abf1eef5b20e6e4ee14347777618a641c0f",
+            "observations": 7935
+        },
+        "C05": {
+            "path": "04_Predicoes/T07_Combined/SKAB_05_T07_C05_test.csv",
+            "sha256": "09edee4ccc8970103dc71e589eb81f8413a597686db6e794b7b27922eb3cad94",
+            "observations": 7935
+        },
+        "C02": {
+            "path": "04_Predicoes/T07_Combined/SKAB_05_T07_C02_test.csv",
+            "sha256": "4b27d0c8483af5a3cd01c7a1b3459c822247c3012d4852d44eedd4c7daf9b8d1",
+            "observations": 7935
+        },
+        "C03": {
+            "path": "04_Predicoes/T07_Combined/SKAB_05_T07_C03_test.csv",
+            "sha256": "dcafbd0e21d640ac73b75c1826fab97c6c149aece9719b910fd398dc8588bf98",
+            "observations": 7935
+        },
+        "C09": {
+            "path": "04_Predicoes/T07_Combined/SKAB_05_T07_C09_test.csv",
+            "sha256": "679d1133d9284a425a9c1f88b49b321a3ac9f9e8bb7356d896953a54c649febd",
+            "observations": 7935
+        }
+    },
+    "predictions": 39675,
+    "labels_used_in_inference": false,
+    "model_refitting": false,
+    "calibrator_refitting": false,
+    "ensemble_weight_optimization": false,
+    "threshold_optimization": false
+}

@@ -1,0 +1,13 @@
+finding_id,topic,finding,source
+F01,Generalization,The prespecified Random Forest obtained validation F1=0.901636 and test F1=0.630775. Its reduction demonstrates limited transfer across independent experiments.,T07/T09
+F02,Neural performance,"The optimized CNN1D achieved the highest observed test F1=0.801594, while the prespecified primary candidate remained Random Forest.",T06/T07/T09
+F03,Paired uncertainty,"The CNN1D minus RF F1 difference was 0.170819, with exploratory paired cluster-bootstrap 95% CI [0.044940, 0.317203]. No multiplicity adjustment was applied.",T08
+F04,Experimental robustness,The optimized CNN1D maintained a pooled F1 range after individual experiment exclusion of 0.044885.,T08
+F05,Ensemble complementarity,"ENS04 achieved F1=0.776230, exceeding both constituent classifiers on the same test partition. Its paired comparison with RF remained uncertain, with a 95% interval including zero.",T07/T08
+F06,Probability calibration,"Isotonic calibration did not improve test Brier score, LogLoss or ECE for either RF or LSTM. Changes in binary classification performance depended on the resulting operating point.",T07
+F07,Probabilistic quality,"Weighted LSTM achieved Brier=0.115849, LogLoss=0.370694 and ECE=0.037177.",T07/T09
+F08,Temporal performance,The optimized CNN1D obtained NAB Standard=24.69 using rising edges of anomaly predictions and a 60-second right-sided window.,T08/T09
+F09,Event detection,ENS04 detected all seven observed anomaly episodes within 60 seconds. This episode-level result is distinct from changepoint detection performance.,T08
+F10,Predictive uncertainty,"Predictive entropy was generally higher for incorrect predictions among trained configurations, but error discrimination varied substantially across models.",T08
+F11,External benchmark,The highest observed internal test F1 was numerically above the highest reported external leaderboard F1 by 2.16 pp. No competitive superiority is inferred because protocol equivalence was not established.,T09
+F12,Protocol preservation,All 17 frozen configurations and their 134895 predictions were preserved without test-based reselection or threshold optimization.,T03–T10

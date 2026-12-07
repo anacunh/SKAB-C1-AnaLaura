@@ -1,0 +1,11 @@
+criterion,internal_study,published_benchmark,compatibility,direct_comparison_allowed,notes
+Dataset,SKAB,SKAB,shared_dataset_family,False,Identical release and file hashes not independently established.
+Evaluation partition,Scenario B; seven disjoint reserved experiments,Published test-set leaderboard,not_established,False,Exact matching experiment IDs and evaluated row ranges not verified.
+Training supervision,Supervised binary classification,Algorithm-dependent anomaly detection pipelines,not_equivalent,False,Label access and learning settings may differ across methods.
+Training data,20 labeled experiments; 21805 observations,Method-specific training partition,not_established,False,Training sample equality not verified.
+Validation and optimization,Seven development-validation experiments; frozen configurations,Algorithm-specific reported procedures,not_established,False,Model selection and tuning budgets not harmonized.
+Pointwise metrics,"Anomaly F1, FAR and MAR","F1, FAR and MAR",metric_names_aligned,False,Identical aggregation and evaluated samples not independently established.
+Temporal window,"60 s, right of changepoint","60 s, right of changepoint",aligned,False,Matching temporal window is necessary but not sufficient for equivalence.
+Alarm generation,Rising edges of frozen binary anomaly predictions,Algorithm-specific changepoint predictions,not_established,False,State-to-alarm conversion may affect false positives and detection latency.
+Uncertainty estimates,5000 paired experiment-level bootstrap resamples,Published point estimates,not_available_for_pairing,False,No matched external predictions available for paired inference.
+Numerical precision,Full-precision metrics; six decimals for presentation,F1 reported to two decimals,different_precision,False,External score differences are approximate contextual contrasts.

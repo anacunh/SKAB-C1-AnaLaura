@@ -1,0 +1,17 @@
+metric,optimization_direction,candidate_id,model_name,observed_value,references_excluded,descriptive_only,primary_candidate_reselected
+F1,max,C14,Optimized CNN1D,0.801593625498008,True,True,False
+F1_macro,max,C14,Optimized CNN1D,0.8548981952374832,True,True,False
+MCC,max,C14,Optimized CNN1D,0.7190098214359424,True,True,False
+ROC_AUC,max,C14,Optimized CNN1D,0.90342909961236,True,True,False
+AP,max,C14,Optimized CNN1D,0.8864906298116533,True,True,False
+FAR_pct,min,C07,Weighted LSTM,4.389866563527364,True,True,False
+MAR_pct,min,C05,Isotonic LSTM,12.51808972503618,True,True,False
+Brier,min,C07,Weighted LSTM,0.11584898695249,True,True,False
+LogLoss,min,C07,Weighted LSTM,0.3706940296622676,True,True,False
+ECE,min,C07,Weighted LSTM,0.0371767433330876,True,True,False
+experiment_F1_mean,max,C14,Optimized CNN1D,0.7912003489919878,True,True,False
+experiment_F1_min,max,C14,Optimized CNN1D,0.5355450236966824,True,True,False
+F1_deletion_range,min,C14,Optimized CNN1D,0.0448854041025524,True,True,False
+NAB_Standard,max,C14,Optimized CNN1D,24.69,True,True,False
+NAB_LowFP,max,C07,Weighted LSTM,16.48,True,True,False
+NAB_LowFN,max,C15,InceptionTime,34.9,True,True,False

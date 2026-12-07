@@ -1,0 +1,20 @@
+{
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "processing": "CPU",
+    "timestamp_utc": "2026-12-07T07:44:20.205951+00:00",
+    "packages": {
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "scipy": "1.16.3",
+        "scikit-learn": "1.6.1",
+        "matplotlib": "3.10.0",
+        "torch": "2.14.1+cpu",
+        "joblib": "1.6.0",
+        "shap": "0.54.1",
+        "tsfresh": "0.21.2",
+        "umap-learn": "0.5.12",
+        "xgboost": "3.4.1"
+    }
+}

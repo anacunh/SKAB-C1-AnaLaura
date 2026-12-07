@@ -1,0 +1,299 @@
+{
+    "project": "SKAB-C1-AnaLaura",
+    "study": "Supervised anomaly detection",
+    "protocol": "SKAB_V1",
+    "scenario": "B",
+    "session": "SKAB_05",
+    "session_number": 21,
+    "planned_sessions": 21,
+    "completed_sessions": 21,
+    "session_progress_pct": 100.0,
+    "computational_workflow_progress_pct": 100.0,
+    "status": "computational_workflow_completed",
+    "development_signature": "ba23c444ad7480250efd80cbdcc12ccf7a3933f07c179772814efd6342e4292f",
+    "effective_evaluation_signature": "2d2b0aa27f276a31643a57db47916f574f25124aaa7ac7465fc82becdee93247",
+    "test_preparation_signature": "4631bf0fac1ec0a55b5ccda746f3241fd8dc552b74ca0042898e87ea89b45378",
+    "training": {
+        "experiments": 20,
+        "observations": 21805
+    },
+    "validation": {
+        "experiments": 7,
+        "observations": 7661
+    },
+    "reserved_test": {
+        "experiments": 7,
+        "observations": 7935,
+        "anomalous_observations": 2764,
+        "normal_observations": 5171,
+        "changepoints": 27,
+        "observed_anomaly_episodes": 7
+    },
+    "evaluation": {
+        "frozen_configurations": 17,
+        "prediction_records": 134895,
+        "experiment_evaluations": 119,
+        "bootstrap_draws": 5000,
+        "bootstrap_evaluations": 85000,
+        "confidence_intervals": 119,
+        "paired_metric_comparisons": 112,
+        "external_contextual_comparisons": 340
+    },
+    "primary_candidate": {
+        "candidate_id": "C01",
+        "model": "Random Forest",
+        "validation_F1": 0.9016360331246212,
+        "test_F1": 0.6307751050019091,
+        "F1_CI95": [
+            0.4297423887587822,
+            0.7943218659501504
+        ],
+        "prespecified": true
+    },
+    "highest_observed_test_F1": {
+        "candidate_id": "C14",
+        "model": "Optimized CNN1D",
+        "validation_F1": 0.8366918555835432,
+        "test_F1": 0.801593625498008,
+        "F1_CI95": [
+            0.7249887842081651,
+            0.870691456026739
+        ],
+        "retrospective_reselection": false
+    },
+    "best_observed_ensemble": {
+        "candidate_id": "C09",
+        "model": "ENS04",
+        "test_F1": 0.7762299418092047,
+        "F1_CI95": [
+            0.5662405039836946,
+            0.9121000367782272
+        ]
+    },
+    "best_observed_probabilistic_candidate": {
+        "candidate_id": "C07",
+        "model": "Weighted LSTM",
+        "Brier": 0.11584898695249,
+        "LogLoss": 0.3706940296622676,
+        "ECE": 0.0371767433330876
+    },
+    "paired_C14_minus_C01": {
+        "observed_difference": 0.1708185204960988,
+        "CI95": [
+            0.0449402179550516,
+            0.3172033587685816
+        ],
+        "exploratory": true,
+        "multiplicity_adjusted": false
+    },
+    "external_benchmark": {
+        "source": "https://github.com/waico/SKAB",
+        "best_reported_F1": 0.78,
+        "best_reported_NAB_Standard": 32.42,
+        "equivalence_verified": false,
+        "comparison_type": "contextual",
+        "superiority_claim_allowed": false
+    },
+    "auditing": {
+        "historical_SKAB_sessions_recovered": 5,
+        "SKAB01_evidence_source": "pinned_historical_publication",
+        "SKAB02_to_SKAB05_evidence_source": "local_scientific_records",
+        "SKAB01_external_delivery_verified": false,
+        "previous_SKAB05_tasks_verified": 9,
+        "previous_SKAB05_checks": 338,
+        "T10_checks": 47,
+        "total_SKAB05_checks": 385,
+        "distinct_previous_products": 222,
+        "all_registered_SKAB05_products_verified": true,
+        "historical_full_reaudit_of_all_sessions": false
+    },
+    "scientific_findings": [
+        {
+            "finding_id": "F01",
+            "topic": "Generalization",
+            "finding": "The prespecified Random Forest obtained validation F1=0.901636 and test F1=0.630775. Its reduction demonstrates limited transfer across independent experiments.",
+            "source": "T07/T09"
+        },
+        {
+            "finding_id": "F02",
+            "topic": "Neural performance",
+            "finding": "The optimized CNN1D achieved the highest observed test F1=0.801594, while the prespecified primary candidate remained Random Forest.",
+            "source": "T06/T07/T09"
+        },
+        {
+            "finding_id": "F03",
+            "topic": "Paired uncertainty",
+            "finding": "The CNN1D minus RF F1 difference was 0.170819, with exploratory paired cluster-bootstrap 95% CI [0.044940, 0.317203]. No multiplicity adjustment was applied.",
+            "source": "T08"
+        },
+        {
+            "finding_id": "F04",
+            "topic": "Experimental robustness",
+            "finding": "The optimized CNN1D maintained a pooled F1 range after individual experiment exclusion of 0.044885.",
+            "source": "T08"
+        },
+        {
+            "finding_id": "F05",
+            "topic": "Ensemble complementarity",
+            "finding": "ENS04 achieved F1=0.776230, exceeding both constituent classifiers on the same test partition. Its paired comparison with RF remained uncertain, with a 95% interval including zero.",
+            "source": "T07/T08"
+        },
+        {
+            "finding_id": "F06",
+            "topic": "Probability calibration",
+            "finding": "Isotonic calibration did not improve test Brier score, LogLoss or ECE for either RF or LSTM. Changes in binary classification performance depended on the resulting operating point.",
+            "source": "T07"
+        },
+        {
+            "finding_id": "F07",
+            "topic": "Probabilistic quality",
+            "finding": "Weighted LSTM achieved Brier=0.115849, LogLoss=0.370694 and ECE=0.037177.",
+            "source": "T07/T09"
+        },
+        {
+            "finding_id": "F08",
+            "topic": "Temporal performance",
+            "finding": "The optimized CNN1D obtained NAB Standard=24.69 using rising edges of anomaly predictions and a 60-second right-sided window.",
+            "source": "T08/T09"
+        },
+        {
+            "finding_id": "F09",
+            "topic": "Event detection",
+            "finding": "ENS04 detected all seven observed anomaly episodes within 60 seconds. This episode-level result is distinct from changepoint detection performance.",
+            "source": "T08"
+        },
+        {
+            "finding_id": "F10",
+            "topic": "Predictive uncertainty",
+            "finding": "Predictive entropy was generally higher for incorrect predictions among trained configurations, but error discrimination varied substantially across models.",
+            "source": "T08"
+        },
+        {
+            "finding_id": "F11",
+            "topic": "External benchmark",
+            "finding": "The highest observed internal test F1 was numerically above the highest reported external leaderboard F1 by 2.16 pp. No competitive superiority is inferred because protocol equivalence was not established.",
+            "source": "T09"
+        },
+        {
+            "finding_id": "F12",
+            "topic": "Protocol preservation",
+            "finding": "All 17 frozen configurations and their 134895 predictions were preserved without test-based reselection or threshold optimization.",
+            "source": "T03–T10"
+        }
+    ],
+    "methodological_limitations": [
+        {
+            "id": "L01",
+            "topic": "Experimental sample",
+            "description": "Only seven reserved experiments were available for final evaluation."
+        },
+        {
+            "id": "L02",
+            "topic": "Exploratory data analysis",
+            "description": "The reserved experiment files were inspected during initial descriptive EDA. The evaluation is therefore not strictly blind."
+        },
+        {
+            "id": "L03",
+            "topic": "Validation reuse",
+            "description": "The development-validation partition was reused for multiple model comparisons and improvements."
+        },
+        {
+            "id": "L04",
+            "topic": "Model selection",
+            "description": "The highest observed test score must not be interpreted as retrospective authorization to replace the prespecified primary candidate."
+        },
+        {
+            "id": "L05",
+            "topic": "Bootstrap uncertainty",
+            "description": "Cluster-bootstrap intervals are conditional on the fitted models and their fixed predictions."
+        },
+        {
+            "id": "L06",
+            "topic": "Multiple comparisons",
+            "description": "Paired bootstrap comparisons are exploratory and were not adjusted for multiplicity."
+        },
+        {
+            "id": "L07",
+            "topic": "Training variability",
+            "description": "Uncertainty from repeated neural initialization and model retraining is not fully characterized."
+        },
+        {
+            "id": "L08",
+            "topic": "Calibration",
+            "description": "Probability calibration may fail to transfer across independent experiments."
+        },
+        {
+            "id": "L09",
+            "topic": "Temporal detection",
+            "description": "Changepoint alarms were derived from rising edges of binary anomaly-state predictions."
+        },
+        {
+            "id": "L10",
+            "topic": "Episode detection",
+            "description": "Episode detection delay is conditional on detected episodes and must be interpreted alongside the number of missed episodes."
+        },
+        {
+            "id": "L11",
+            "topic": "Predictive uncertainty",
+            "description": "Binary predictive entropy does not isolate epistemic uncertainty."
+        },
+        {
+            "id": "L12",
+            "topic": "Selective prediction",
+            "description": "Risk-coverage analysis is retrospective and does not define a deployed rejection rule."
+        },
+        {
+            "id": "L13",
+            "topic": "Interpretability",
+            "description": "SHAP explanations are model-specific, depend on the background distribution and do not establish physical causality."
+        },
+        {
+            "id": "L14",
+            "topic": "Robustness scope",
+            "description": "Experimental robustness does not constitute a complete sensor-noise, missing-sensor or distribution-shift stress test."
+        },
+        {
+            "id": "L15",
+            "topic": "External benchmark",
+            "description": "External algorithms were not reproduced under the same experimental partition and supervision."
+        },
+        {
+            "id": "L16",
+            "topic": "External source version",
+            "description": "Published benchmark values were archived, but the upstream Git commit was not pinned."
+        },
+        {
+            "id": "L17",
+            "topic": "Application domain",
+            "description": "SKAB experimental results do not independently establish performance in field-scale petroleum production systems."
+        },
+        {
+            "id": "L18",
+            "topic": "Joint C1-C2 analysis",
+            "description": "A direct supervised-unsupervised comparison requires the verified C2 results under the common experimental protocol."
+        },
+        {
+            "id": "L19",
+            "topic": "Scenario scope",
+            "description": "The final C1 results consolidated here refer to Scenario B; they do not constitute an independent final evaluation of Scenario A."
+        }
+    ],
+    "new_models_trained": 0,
+    "new_model_inferences": 0,
+    "new_calibrator_fits": 0,
+    "thresholds_reoptimized": false,
+    "test_based_model_selection": false,
+    "raw_test_sensor_data_loaded_in_T10": false,
+    "existing_test_predictions_read_in_T10": true,
+    "previous_test_results_used": true,
+    "primary_candidate_unchanged": true,
+    "github_publication_completed": false,
+    "joint_C1_C2_comparison_completed": false,
+    "manuscript_completed": false,
+    "future_deliverables": [
+        "Save final notebook in Google Drive.",
+        "Publish reviewed SKAB_05 scientific artifacts to the individual GitHub repository.",
+        "Integrate supervised results into the scientific manuscript.",
+        "Compare with verified C2 results under the common protocol."
+    ]
+}

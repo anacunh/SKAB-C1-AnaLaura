@@ -1,0 +1,3 @@
+policy,observations,maximum_window,valid_positions,padded_positions,partial_windows,full_windows,minimum_valid_length,maximum_valid_length,mean_valid_length,future_indices,cross_experiment_indices,cross_split_indices,cross_gap_indices,path
+GAP01,7935,100,76373,717127,7935,0,1,24,9.624826717076244,0,0,0,0,02_Dados_Preparados/SKAB_05_B_test_GAP01_indices.npz
+GAP02,7935,100,723757,69743,1202,6733,1,100,91.2107120352867,0,0,0,0,02_Dados_Preparados/SKAB_05_B_test_GAP02_indices.npz

@@ -1,0 +1,27 @@
+{
+    "source_url": "https://github.com/waico/SKAB",
+    "dataset_doi": "https://doi.org/10.34740/KAGGLE/DSV/1693952",
+    "source_section": "Proposed Leaderboard",
+    "source_access_date": "2026-12-07",
+    "collection_method": "manual_transcription_of_verified_public_README",
+    "upstream_commit_sha": null,
+    "upstream_commit_pinned": false,
+    "legacy_v09_table_used": false,
+    "pointwise_rows_including_references": 12,
+    "pointwise_real_algorithms": 10,
+    "temporal_rows_including_references": 12,
+    "temporal_real_algorithms": 10,
+    "temporal_window_seconds": 60,
+    "temporal_window_destination": "righter",
+    "source_F1_precision": 2,
+    "source_NAB_precision": 2,
+    "pointwise_table_sha256": "f4425888f81c6b2b5eef6471d8fbbf1e23745f5b254edc7ba31cf0eb36e641f5",
+    "temporal_table_sha256": "00b4c8f6a17af63230aaf043de4ff74307509e5dfd2a09b90dc9acac920e6143",
+    "limitations": [
+        "The published tables were transcribed rather than recomputed.",
+        "No external algorithms were trained or evaluated in this task.",
+        "No matching external prediction files were recovered.",
+        "The upstream repository commit was not pinned.",
+        "The archived numeric tables preserve the values used in the present comparison."
+    ]
+}

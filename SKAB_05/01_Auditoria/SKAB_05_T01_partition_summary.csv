@@ -1,0 +1,4 @@
+scenario,split,experiments,observations,manifest_verified,raw_sensor_data_loaded
+B,train,20,21805,True,False
+B,validation,7,7661,True,False
+B,test,7,7935,True,False

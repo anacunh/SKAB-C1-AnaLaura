@@ -1,0 +1,28 @@
+candidate_id,model_name,NAB_Standard,NAB_LowFP,NAB_LowFN,source_group,comparison_type
+C14,Optimized CNN1D,24.69,11.36,32.51,C1 — Scenario B,internal_test
+C09,ENS04,20.12,7.07,27.0,C1 — Scenario B,internal_test
+C03,ENS09,9.4,-6.37,16.14,C1 — Scenario B,internal_test
+C05,Isotonic LSTM,17.18,10.81,21.33,C1 — Scenario B,internal_test
+C02,ENS02,10.23,-4.9,16.7,C1 — Scenario B,internal_test
+C06,Historical LSTM,15.96,12.22,19.28,C1 — Scenario B,internal_test
+C08,Optimized LSTM,15.86,11.37,19.21,C1 — Scenario B,internal_test
+C07,Weighted LSTM,19.33,16.48,22.77,C1 — Scenario B,internal_test
+C01,Random Forest,9.9,-9.86,18.94,C1 — Scenario B,internal_test
+C04,Isotonic RF,14.07,-5.28,24.19,C1 — Scenario B,internal_test
+C11,XGBoost,10.48,-4.27,16.86,C1 — Scenario B,internal_test
+C12,Logistic Regression,10.71,-39.06,30.6,C1 — Scenario B,internal_test
+C10,Historical CNN1D,13.01,6.41,16.08,C1 — Scenario B,internal_test
+C15,InceptionTime,15.31,-31.44,34.9,C1 — Scenario B,internal_test
+R02,Reference LR,-59.89,-195.76,-11.53,C1 — Scenario B,internal_test
+R01,Dummy Anomaly,-1.43,-2.85,-0.95,C1 — Scenario B,internal_test
+C13,KNN,-91.09,-263.63,-31.1,C1 — Scenario B,internal_test
+,MSCRED,32.42,16.53,40.28,Published SKAB leaderboard,external_context
+,Isolation forest,26.16,19.5,30.82,Published SKAB leaderboard,external_context
+,T-squared+Q (PCA-based),25.35,14.51,31.33,Published SKAB leaderboard,external_context
+,Conv-AE,23.61,21.54,27.55,Published SKAB leaderboard,external_context
+,LSTM-AE,23.51,20.11,25.91,Published SKAB leaderboard,external_context
+,T-squared,19.54,10.2,24.31,Published SKAB leaderboard,external_context
+,MSET,13.84,10.22,17.37,Published SKAB leaderboard,external_context
+,Vanilla AE,11.41,6.53,13.91,Published SKAB leaderboard,external_context
+,Vanilla LSTM,11.31,-3.8,17.25,Published SKAB leaderboard,external_context
+,ArimaFD,-0.09,-0.17,-0.06,Published SKAB leaderboard,external_context
